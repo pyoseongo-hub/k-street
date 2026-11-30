@@ -4,273 +4,125 @@
   "이번 달 축제 중 날짜가 확정 안 된 곳을 관광공사·서울시 문화포털·공식 누리집에 물어본 결과다.",
   "🚨 여기 적힌 날짜를 그대로 앱에 넣지 않는다 — 이름 맞추기가 느슨해 남의 축제가 걸릴 수 있다. 사람이 보고 정한다."
  ],
- "checkedAt": "2026-11-29T23:24:52.142Z",
- "month": 11,
+ "checkedAt": "2026-11-30T23:24:32.149Z",
+ "month": 12,
  "items": [
   {
-   "id": "fs_668",
-   "name": "성북아트위크",
+   "id": "tour_3439947",
+   "name": "강남 미디어 윈터페스타",
    "city": "seoul",
-   "gu": "성북구",
-   "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=668",
-   "freshness": 1,
-   "found": true,
-   "tour": [],
-   "portal": [],
-   "official": {
-    "url": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=668",
-    "state": "올해 날짜 보임",
-    "snippets": [
-     "2026-06-07 ~ 2026-06-07 장소 성북로 일대 (성북동주민센터 건너편~홍익중고",
-     "2026-10-20 ~ 2026-11-01 장소 성북구립미술관, 성북구 일원 관심 축제 등록",
-     "2026-10-09 ~ 2026-10-09 장소 DDP 어울림광장 관심 축제 등록 기타 강서"
-    ]
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "fs_377",
-   "name": "대한민국 성탄축제",
-   "city": "seoul",
-   "gu": "중구",
-   "officialUrl": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=377",
-   "freshness": 1,
-   "found": true,
-   "tour": [],
-   "portal": [],
-   "official": {
-    "url": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=377",
-    "state": "올해 날짜 보임",
-    "snippets": [
-     "2026-11-16 ~ 2026-11-16 서울광장 홈페이지 관심 있어요 축제 안내 세부정보",
-     "2026-11-16 ~ 2026-11-16 시간 18:00 장소 서울광장 문의 02-6333",
-     "2026년 11월 16일(월) 18:00 장소: 서울광장 특설무대 프로그램: 1부 기념음악회,"
-    ]
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "tour_3021762",
-   "name": "가을 , 명동으로",
-   "city": "seoul",
-   "gu": "중구",
-   "officialUrl": "",
+   "gu": "강남구",
+   "officialUrl": "https://gangnameyes.com/event/festival",
    "freshness": 1,
    "found": false,
    "tour": [],
    "portal": [],
    "official": {
-    "url": "",
-    "state": "없음"
+    "url": "https://gangnameyes.com/event/festival",
+    "state": "이름 없는 페이지"
    },
    "naver": "못 물어봄(열쇠 없음)"
   },
   {
-   "id": "tour_1806376",
-   "name": "강동북페스티벌",
+   "id": "tour_2785797",
+   "name": "겨울, 청계천의 빛",
    "city": "seoul",
-   "gu": "강동구",
-   "officialUrl": "https://www.gdlibrary.or.kr/portal/menu/10/book-festival",
+   "gu": "중구",
+   "officialUrl": "http://www.seoulcl.kr/main/index.html",
+   "freshness": 1,
+   "found": true,
+   "tour": [
+    {
+     "title": "청계천의 빛",
+     "start": "20261211",
+     "end": "20261231",
+     "contentId": "2785797"
+    }
+   ],
+   "portal": [
+    {
+     "title": "2024 겨울, 청계천의 빛",
+     "start": "2024-12-13",
+     "end": "2024-12-31",
+     "org": "기타",
+     "link": "http://www.seoulcl.kr/main/index.html"
+    }
+   ],
+   "official": {
+    "url": "http://www.seoulcl.kr/main/index.html",
+    "state": "이름 없는 페이지"
+   },
+   "naver": "못 물어봄(열쇠 없음)"
+  },
+  {
+   "id": "tour_2778088",
+   "name": "관악별빛산책",
+   "city": "seoul",
+   "gu": "관악구",
+   "officialUrl": "https://gfac.or.kr/site/main/performance/FESTIVAL/view/276",
    "freshness": 1,
    "found": true,
    "tour": [],
-   "portal": [],
+   "portal": [
+    {
+     "title": "[관악문화재단] 2025 관악별빛산책 [WHITE MAGIC]",
+     "start": "2025-12-01",
+     "end": "2025-12-31",
+     "org": "관악문화재단",
+     "link": "https://gfac.or.kr/site/main/performance/%EC%B6%95%EC%A0%9C/view/276"
+    }
+   ],
    "official": {
-    "url": "https://www.gdlibrary.or.kr/portal/menu/10/book-festival",
-    "state": "올해 날짜 보임",
-    "snippets": [
-     "2026.10.24 [제17회 강동북페스티벌] 📸축제 현장 스케치 2. 마시고 2026.1",
-     "2026.10.24 [제17회 강동북페스티벌] 독립출판 부스 소개 2026.10.16 [제1",
-     "2026.10.15 [제17회 강동북페스티벌] 성해나 작가가 전하는 편지 💌 2026.10"
-    ]
+    "url": "https://gfac.or.kr/site/main/performance/FESTIVAL/view/276",
+    "state": "올해 날짜 없음"
    },
    "naver": "못 물어봄(열쇠 없음)"
   },
   {
-   "id": "tour_3572025",
-   "name": "동궐동락",
+   "id": "tour_629742",
+   "name": "제46회 서울무용제",
    "city": "seoul",
    "gu": "종로구",
-   "officialUrl": "https://www.kh.or.kr/cont/view/fest/month/menu/210?thisPage=1&idx=110321&searchCategory1=600&searchCategory2=&searchCategory3=&searchField=all&searchDate=202511&weekSel=undefined&searchType=&searchText=",
+   "officialUrl": "https://sdf1979.koreadanceassociation.org/v2/",
    "freshness": 1,
-   "found": false,
+   "found": true,
    "tour": [],
-   "portal": [],
+   "portal": [
+    {
+     "title": "[서울문화예술교육센터 은평] 서울무용제 홍보대사 워크숍",
+     "start": "2025-11-23",
+     "end": "2025-11-23",
+     "org": "서울문화재단",
+     "link": "https://www.sfac.or.kr/asa/edu/view.do?eduMstSeq=36144"
+    }
+   ],
    "official": {
-    "url": "https://www.kh.or.kr/cont/view/fest/month/menu/210?thisPage=1&idx=110321&searchCategory1=600&searchCategory2=&searchCategory3=&searchField=all&searchDate=202511&weekSel=undefined&searchType=&searchText=",
-    "state": "올해 날짜 없음"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "tour_3563444",
-   "name": "방배카페 골목페스타",
-   "city": "seoul",
-   "gu": "서초구",
-   "officialUrl": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?pageIndex=1&pageUnit=10&cbIdx=59&searchMedia=&bcIdx=405392&searchCondition=subCont&searchKeyword=",
-   "freshness": 1,
-   "found": false,
-   "tour": [],
-   "portal": [],
-   "official": {
-    "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?pageIndex=1&pageUnit=10&cbIdx=59&searchMedia=&bcIdx=405392&searchCondition=subCont&searchKeyword=",
-    "state": "올해 날짜 없음"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "tour_3551526",
-   "name": "용마루 숲길 축제",
-   "city": "seoul",
-   "gu": "용산구",
-   "officialUrl": "https://www.yongsan.go.kr/portal/bbs/B0000041/view.do?nttId=718229&menuNo=200228",
-   "freshness": 1,
-   "found": false,
-   "tour": [],
-   "portal": [],
-   "official": {
-    "url": "https://www.yongsan.go.kr/portal/bbs/B0000041/view.do?nttId=718229&menuNo=200228",
+    "url": "https://sdf1979.koreadanceassociation.org/v2/",
     "state": "못 열림",
     "why": "fetch failed"
    },
    "naver": "못 물어봄(열쇠 없음)"
   },
   {
-   "id": "tour_3524418",
-   "name": "제2회 고메 잇 강남",
+   "id": "tour_2802077",
+   "name": "2025 과학영재교육 페스티벌",
    "city": "seoul",
    "gu": "강남구",
    "officialUrl": "",
-   "freshness": 1,
-   "found": false,
-   "tour": [],
-   "portal": [],
-   "official": {
-    "url": "",
-    "state": "없음"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "tour_3383832",
-   "name": "케미스트릿 강남역 페스티벌",
-   "city": "seoul",
-   "gu": "서초구",
-   "officialUrl": "",
-   "freshness": 1,
-   "found": false,
-   "tour": [],
-   "portal": [],
-   "official": {
-    "url": "",
-    "state": "없음"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "tour_2622167",
-   "name": "2025 경북사과홍보행사",
-   "city": "seoul",
-   "gu": "중구",
-   "officialUrl": "",
    "freshness": 3,
    "found": true,
    "tour": [
     {
-     "title": "2026 경북사과홍보행사",
-     "start": "20261102",
-     "end": "20261104",
-     "contentId": "2622167"
+     "title": "2026 과학영재교육 페스티벌",
+     "start": "20261223",
+     "end": "20261223",
+     "contentId": "2802077"
     }
    ],
    "portal": [],
    "official": {
     "url": "",
     "state": "없음"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "tour_2854855",
-   "name": "2025 대한민국 관광기념품 박람회",
-   "city": "seoul",
-   "gu": "중구",
-   "officialUrl": "https://kto.visitkorea.or.kr/kor/souvenir/main.kto",
-   "freshness": 3,
-   "found": true,
-   "tour": [
-    {
-     "title": "2026 대한민국 관광기념품 박람회",
-     "start": "20261120",
-     "end": "20261122",
-     "contentId": "2854855"
-    }
-   ],
-   "portal": [],
-   "official": {
-    "url": "https://kto.visitkorea.or.kr/kor/souvenir/main.kto",
-    "state": "올해 날짜 보임",
-    "snippets": [
-     "2026/10/02 2026 대한민국 관광기념품 박람회 참가기업 선정 결과 발표 일정 연기",
-     "2026/09/30 SNS 더보기 갤러리 FAQ 1:1문의 2026 대한민국 관광공모전(기념"
-    ]
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "tour_3554794",
-   "name": "2025 대한민국 김장대축제",
-   "city": "seoul",
-   "gu": "서초구",
-   "officialUrl": "https://kimjang-festa.com/default/",
-   "freshness": 3,
-   "found": false,
-   "tour": [],
-   "portal": [],
-   "official": {
-    "url": "https://kimjang-festa.com/default/",
-    "state": "못 열림",
-    "why": "fetch failed"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "tour_2769990",
-   "name": "2025 대한민국 우리술 대축제",
-   "city": "seoul",
-   "gu": "서초구",
-   "officialUrl": "https://thesool.com/front/home/M000000000/index.do",
-   "freshness": 3,
-   "found": true,
-   "tour": [
-    {
-     "title": "2026 대한민국 우리술 대축제",
-     "start": "20261113",
-     "end": "20261115",
-     "contentId": "2769990"
-    }
-   ],
-   "portal": [],
-   "official": {
-    "url": "https://thesool.com/front/home/M000000000/index.do",
-    "state": "못 열림",
-    "why": "HTTP 400"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "tour_2384776",
-   "name": "2025 한강명산트레킹(2차)",
-   "city": "seoul",
-   "gu": "중랑구",
-   "officialUrl": "https://seoulsports.or.kr",
-   "freshness": 3,
-   "found": false,
-   "tour": [],
-   "portal": [],
-   "official": {
-    "url": "https://seoulsports.or.kr",
-    "state": "이름 없는 페이지"
    },
    "naver": "못 물어봄(열쇠 없음)"
   },
