@@ -5303,6 +5303,19 @@
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=409422"
   },
   {
+    "id": "cf_409834",
+    "city": "seoul",
+    "gu": "동대문구",
+    "category": "festival",
+    "name": "[답십리영화미디어아트센터] 2026 키즈 필름 원더랜드",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 12,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=409834"
+  },
+  {
     "id": "cf_407806",
     "city": "seoul",
     "gu": "종로구",
@@ -5314,6 +5327,19 @@
     "endMonth": 12,
     "monthSource": "한국문화정보원 문화정보 창구",
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=407806"
+  },
+  {
+    "id": "cf_409841",
+    "city": "seoul",
+    "gu": "은평구",
+    "category": "festival",
+    "name": "은평, 로컬 기록의 발견: 산(山)을 읽는 밤",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 12,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=409841"
   },
   {
     "id": "cf_409587",
