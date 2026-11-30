@@ -1,6 +1,6 @@
 {
  "설명": "구청·구 문화재단이 서울시 문화포털에 직접 올린 축제 확정 날짜. scripts/fetch-gu-festival-dates.ts 가 받는다. 손으로 고치지 말 것.",
- "받은날": "2026-11-29",
+ "받은날": "2026-11-30",
  "곳": {
   "ks_5b": {
    "start": "2026-08-29",
@@ -16,23 +16,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=158899&menuNo=200010",
    "registered": "2026-07-30",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-11-29"
-  },
-  "fs_485": {
-   "start": "2026-09-18",
-   "end": "2026-11-29",
-   "title": "2026 서울어텀페스타",
-   "gu": "광진구",
-   "place": "서울 전역의 실내외 공연장, 한강공원 일대, 서울문화재단 대학로센터 등",
-   "lat": 37.528445575928004,
-   "lng": 127.06963873769291,
-   "time": "각 공연 / 축제별 상이",
-   "org": "서울문화재단",
-   "orgLink": "https://www.sfac.or.kr/seoulautumnfesta/",
-   "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159120&menuNo=200010",
-   "registered": "2026-08-19",
-   "source": "seoul-culture-portal",
-   "fetchedAt": "2026-11-29"
+   "fetchedAt": "2026-11-30"
   },
   "ks_5i": {
    "start": "2026-12-18",
@@ -48,7 +32,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159961&menuNo=200010",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-11-29"
+   "fetchedAt": "2026-11-30"
   },
   "ks_5h": {
    "start": "2026-12-11",
@@ -64,7 +48,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159958&menuNo=200013",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-11-29"
+   "fetchedAt": "2026-11-30"
   },
   "tour_3035607": {
    "start": "2026-12-11",
@@ -80,7 +64,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159960&menuNo=200013",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-11-29"
+   "fetchedAt": "2026-11-30"
   },
   "tour_3073454": {
    "start": "2026-12-11",
@@ -96,7 +80,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160015&menuNo=200010",
    "registered": "2026-10-27",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-11-29"
+   "fetchedAt": "2026-11-30"
   },
   "ks_5m": {
    "start": "2026-11-26",
@@ -112,7 +96,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160179&menuNo=200009",
    "registered": "2026-11-12",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-11-29"
+   "fetchedAt": "2026-11-30"
   }
  }
 }
