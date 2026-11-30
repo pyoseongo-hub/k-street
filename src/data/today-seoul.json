@@ -12,9 +12,27 @@
     "mailDate 가 사흘 넘게 지나면 팝업이 이 파일을 안 쓴다 — 루틴이 멈춰도 낡은 소식이 남지 않게.",
     "🖼️ images·imageCredit 칸: 사장님이 직접 만든 그림(AI 연출 이미지)만 넣는다. public/news/ 에 둔다 (2026-11-24 디마 특별전)."
   ],
-  "issue": "제5811호",
-  "mailDate": "2026-11-30",
+  "issue": "제5812호",
+  "mailDate": "2026-12-01",
   "cards": [
+    {
+      "title": "Media art lights up the city after dark",
+      "titleKo": "도심 미디어아트 전시 (아뜰리에 광화 · 노들섬 등 5곳)",
+      "when": "Winter evenings · more from 11 Dec",
+      "where": "Gwanghwamun, Nodeul Island and three more spots",
+      "text": "Five spots around the city turn into open-air media art screens at night, including the wall at Gwanghwamun and Nodeul Island. A special show linked to Seoul Light Gwanghwamun joins from 11 December.",
+      "until": "2026-12-08",
+      "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
+    },
+    {
+      "title": "Looking for a toilet in Myeong-dong? Scan a QR code",
+      "titleKo": "명동 화장실 QR 안내",
+      "when": "Now",
+      "where": "Myeong-dong, Jung-gu",
+      "text": "QR codes around Myeong-dong show you the way to the nearest public toilet on your phone.",
+      "until": "2026-12-08",
+      "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
+    },
     {
       "title": "Graduation shows from 50 design schools at DDP",
       "titleKo": "대학 졸업작품 전시 (DDP)",
@@ -22,15 +40,6 @@
       "where": "Dongdaemun Design Plaza (DDP)",
       "text": "Around a thousand graduation works from young designers at 50 universities across Korea, all under one roof. Free to visit.",
       "until": "2026-12-05",
-      "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
-    },
-    {
-      "title": "Bungeoppang and a winter market behind Sejong Center",
-      "titleKo": "커튼 콜 가든 겨울시즌 (세종문화회관)",
-      "when": "Now – 3 Jan · 11 am – 9 pm",
-      "where": "Arts Garden, Sejong Center, Gwanghwamun",
-      "text": "The garden behind Sejong Center has turned into a winter market — warm street snacks, handmade crafts and a big Santa photo spot.",
-      "until": "2027-01-03",
       "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
     },
     {
