@@ -12,9 +12,27 @@
     "mailDate 가 사흘 넘게 지나면 팝업이 이 파일을 안 쓴다 — 루틴이 멈춰도 낡은 소식이 남지 않게.",
     "🖼️ images·imageCredit 칸: 사장님이 직접 만든 그림(AI 연출 이미지)만 넣는다. public/news/ 에 둔다 (2026-11-24 디마 특별전)."
   ],
-  "issue": "제5812호",
-  "mailDate": "2026-12-01",
+  "issue": "제5813호",
+  "mailDate": "2026-12-02",
   "cards": [
+    {
+      "title": "Seoul Plaza ice rink opens for the winter",
+      "titleKo": "서울광장 스케이트장",
+      "when": "From 18 Dec · later hours on Fridays and Saturdays",
+      "where": "Seoul Plaza, in front of City Hall",
+      "text": "The open-air rink in the heart of the city is back, with food stalls and cultural events around it. This year it is made easier for visitors from abroad.",
+      "until": "2027-02-09",
+      "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
+    },
+    {
+      "title": "DDP NEXT DESIGN — graduation shows from design schools",
+      "titleKo": "내일을 여는 디자인전: DDP NEXT DESIGN",
+      "when": "1–5 Dec",
+      "where": "Dongdaemun Design Plaza (DDP)",
+      "text": "Around a thousand graduation works from young designers at 50 universities across Korea, all under one roof. Free to visit.",
+      "until": "2026-12-05",
+      "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
+    },
     {
       "title": "Media art lights up the city after dark",
       "titleKo": "도심 미디어아트 전시 (아뜰리에 광화 · 노들섬 등 5곳)",
@@ -22,24 +40,6 @@
       "where": "Gwanghwamun, Nodeul Island and three more spots",
       "text": "Five spots around the city turn into open-air media art screens at night, including the wall at Gwanghwamun and Nodeul Island. A special show linked to Seoul Light Gwanghwamun joins from 11 December.",
       "until": "2026-12-08",
-      "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
-    },
-    {
-      "title": "Looking for a toilet in Myeong-dong? Scan a QR code",
-      "titleKo": "명동 화장실 QR 안내",
-      "when": "Now",
-      "where": "Myeong-dong, Jung-gu",
-      "text": "QR codes around Myeong-dong show you the way to the nearest public toilet on your phone.",
-      "until": "2026-12-08",
-      "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
-    },
-    {
-      "title": "Graduation shows from 50 design schools at DDP",
-      "titleKo": "대학 졸업작품 전시 (DDP)",
-      "when": "1–5 Dec",
-      "where": "Dongdaemun Design Plaza (DDP)",
-      "text": "Around a thousand graduation works from young designers at 50 universities across Korea, all under one roof. Free to visit.",
-      "until": "2026-12-05",
       "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
     },
     {

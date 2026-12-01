@@ -586,6 +586,23 @@
       ],
       "메모": "🔎 「행사 수집·보고」 루틴(11-27 18시)이 찾았다. 펀서울 매일 받기가 붙이기 전에 오늘부터 확정으로 보이게 여기 적었다.",
       "fetchedAt": "2026-11-27"
+    },
+    "fs_715": {
+      "start": "2026-12-01",
+      "end": "2026-12-05",
+      "title": "내일을 여는 디자인전: DDP NEXT DESIGN",
+      "gu": "중구",
+      "place": "DDP 아트홀 1·2관, 이간수문 전시장",
+      "org": "서울시",
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=715",
+      "source": "펀서울 festacode=715 · 서울시 소식지 제5811·5813호",
+      "근거": [
+        "펀서울 festacode=715 (funseoul-all.json 12-01)",
+        "서울시 소식지 제5813호(2026-12-02)"
+      ],
+      "메모": "펀서울이 이름·날짜를 바꿔 funseoul-dates(11-15)가 낡았다. 관람 무료(제5811호).",
+      "fetchedAt": "2026-12-02",
+      "고정": true
     }
   }
 }
