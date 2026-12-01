@@ -1,5 +1,5 @@
 {
-  "받은날": "2026-11-30",
+  "받은날": "2026-12-01",
   "기간": {
     "부터": "2026-01-01",
     "까지": "2028-01-01"
@@ -5683,6 +5683,18 @@
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=409834"
     },
     {
+      "seq": "410164",
+      "title": "제3회 2026 출판 데이터 마케팅 포럼 <데이터로 보는 2026 출판시장, 2027 출판산업의 전망>",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "place": "한빛미디어 리더스홀",
+      "area": "서울",
+      "sigungu": "서대문구",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/36dfe7f9d92040608f0ffe6f51e19480.png",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=410164"
+    },
+    {
       "seq": "407806",
       "title": "12회 2026 청계천의 빛",
       "start": "2026-12-11",
@@ -5729,6 +5741,18 @@
       "realm": "행사/축제",
       "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/21c7df35762c4b04be8c9596ca4bbd55.jpg",
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=409841"
+    },
+    {
+      "seq": "410236",
+      "title": "2026 독서 격차 해소 포럼 「디지털 시대, 모두에게 닿는 독서」",
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "place": "KT&G 상상마당 B4 CINEMA",
+      "area": "서울",
+      "sigungu": "마포구",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/c4c9ef61a6be40d2b1ba4fc77ffdcf07.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=410236"
     },
     {
       "seq": "409714",
