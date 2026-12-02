@@ -1,6 +1,6 @@
 {
  "설명": "구청·구 문화재단이 서울시 문화포털에 직접 올린 축제 확정 날짜. scripts/fetch-gu-festival-dates.ts 가 받는다. 손으로 고치지 말 것.",
- "받은날": "2026-12-01",
+ "받은날": "2026-12-02",
  "곳": {
   "ks_5i": {
    "start": "2026-12-18",
@@ -16,7 +16,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159961&menuNo=200010",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2026-12-02"
   },
   "ks_5h": {
    "start": "2026-12-11",
@@ -32,7 +32,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159958&menuNo=200013",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2026-12-02"
   },
   "tour_3035607": {
    "start": "2026-12-11",
@@ -48,7 +48,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159960&menuNo=200013",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2026-12-02"
   },
   "tour_3073454": {
    "start": "2026-12-11",
@@ -64,7 +64,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160015&menuNo=200010",
    "registered": "2026-10-27",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2026-12-02"
   },
   "ks_5m": {
    "start": "2026-11-26",
@@ -80,7 +80,39 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160179&menuNo=200009",
    "registered": "2026-11-12",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2026-12-02"
+  },
+  "ks_5j": {
+   "start": "2026-12-17",
+   "end": "2026-12-31",
+   "title": "[서울디자인재단] 서울라이트 DDP 2026 겨울",
+   "gu": "중구",
+   "place": "동대문디자인플라자(DDP) 전면부 및 일대",
+   "lat": 37.56735731522952,
+   "lng": 127.00977973484339,
+   "time": "18:00~22:00 / 금·토 12.24.(목)은 23시까지 연장운영",
+   "org": "서울디자인재단",
+   "orgLink": "https://ddp.or.kr/index.html?menuno=230&siteno=2&bbsno=800&boardno=16&bbstopno=800&act=view",
+   "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160365&menuNo=200009",
+   "registered": "2026-11-27",
+   "source": "seoul-culture-portal",
+   "fetchedAt": "2026-12-02"
+  },
+  "fs_715": {
+   "start": "2026-12-01",
+   "end": "2026-12-05",
+   "title": "[서울디자인재단] 2026 내일을 여는 디자인전: DDP NEXT DESIGN",
+   "gu": "중구",
+   "place": "동대문디자인플라자(DDP)  아트홀 1·2관, 이간수문 전시장",
+   "lat": 37.56735731522952,
+   "lng": 127.00977973484339,
+   "time": "화-금 10:00~20:00 / 토 10:00~18:00 ※ 관람 종료 30분 전 입장 마감",
+   "org": "서울디자인재단",
+   "orgLink": "https://ddp.or.kr/index.html?menuno=240&siteno=2&bbsno=620&boardno=15&bbstopno=620&act=view&subno=2",
+   "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160373&menuNo=200009",
+   "registered": "2026-11-27",
+   "source": "seoul-culture-portal",
+   "fetchedAt": "2026-12-02"
   }
  }
 }
