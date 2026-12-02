@@ -1,5 +1,5 @@
 {
-  "받은날": "2026-12-01",
+  "받은날": "2026-12-02",
   "기간": {
     "부터": "2026-01-01",
     "까지": "2028-01-01"
@@ -5587,6 +5587,18 @@
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=409280"
     },
     {
+      "seq": "410450",
+      "title": "「하남 불교문화유산의 가치와 활용 학술세미나」",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "place": "하남역사박물관 세미나실",
+      "area": "경기",
+      "sigungu": "하남시",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/ce11c62177c0483aa1567bf8b255dd6a.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=410450"
+    },
+    {
       "seq": "409715",
       "title": "2026 성남 시민참여형 문화지도 구축 정책 포럼",
       "start": "2026-12-02",
@@ -5631,7 +5643,7 @@
       "area": "서울",
       "sigungu": "성북구",
       "realm": "행사/축제",
-      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/1dc1251775334013a7f0c316e199c928.jpg",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/9021a148941a40248022484a93dbae70.jpg",
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=409451"
     },
     {
@@ -5791,6 +5803,18 @@
       "lat": 37.48291746536171,
       "lng": 127.01164275193204,
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=406490"
+    },
+    {
+      "seq": "410370",
+      "title": "2026 소공인 페스타",
+      "start": "2026-12-22",
+      "end": "2026-12-23",
+      "place": "SETEC 제3전시실",
+      "area": "서울",
+      "sigungu": "강남구",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/529348c5df604cfaaa6ede08374d0265.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=410370"
     },
     {
       "seq": "405669",

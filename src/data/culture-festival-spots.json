@@ -5355,6 +5355,19 @@
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=409587"
   },
   {
+    "id": "cf_410370",
+    "city": "seoul",
+    "gu": "강남구",
+    "category": "festival",
+    "name": "2026 소공인 페스타",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 12,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=410370"
+  },
+  {
     "id": "cf_405669",
     "city": "chungbuk",
     "gu": "제천시",
