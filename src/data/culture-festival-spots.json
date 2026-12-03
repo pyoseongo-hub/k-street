@@ -5381,6 +5381,19 @@
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=405669"
   },
   {
+    "id": "cf_410582",
+    "city": "gangwon",
+    "gu": "양양군",
+    "category": "festival",
+    "name": "2026 낙산 크리스마스 마켓&축제 <모두의 크리스마스>",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 12,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=410582"
+  },
+  {
     "id": "cf_407374",
     "city": "chungnam",
     "gu": "논산시",
