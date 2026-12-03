@@ -12,9 +12,27 @@
     "mailDate 가 사흘 넘게 지나면 팝업이 이 파일을 안 쓴다 — 루틴이 멈춰도 낡은 소식이 남지 않게.",
     "🖼️ images·imageCredit 칸: 사장님이 직접 만든 그림(AI 연출 이미지)만 넣는다. public/news/ 에 둔다 (2026-11-24 디마 특별전)."
   ],
-  "issue": "제5814호",
-  "mailDate": "2026-12-03",
+  "issue": "제5815호",
+  "mailDate": "2026-12-04",
   "cards": [
+    {
+      "title": "Seoul Light Gwanghwamun — a festival of light",
+      "titleKo": "서울라이트 광화문",
+      "when": "From 11 Dec · evenings",
+      "where": "Gwanghwamun Square",
+      "text": "Media art spills across Gwanghwamun, mixing the palace gate's old lines with new light. The square also hosts the city's New Year countdown.",
+      "until": "2027-01-10",
+      "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
+    },
+    {
+      "title": "Korea's two oldest history books, side by side",
+      "titleKo": "삼국사기·삼국유사 특별전 (한성백제박물관)",
+      "when": "Until 21 Feb 2027",
+      "where": "Seoul Baekje Museum, Olympic Park",
+      "text": "Old editions of Samguk Sagi and Samguk Yusa are shown together for the first time in Korea, including a national-treasure set of Samguk Sagi.",
+      "until": "2027-02-21",
+      "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
+    },
     {
       "title": "Seoul Plaza ice rink opens for the winter",
       "titleKo": "서울광장 스케이트장",
