@@ -711,6 +711,8 @@ export const FESTIVALS_FROM_MAIL: Place[] = [
   { id: id(), gu: "송파구", dong: "잠실동", category: "festival", name: "롯데타운 크리스마스 마켓", startMonth: 11, endMonth: 1, addr: "서울특별시 송파구 잠실 월드파크 야외 잔디광장", note: "19세기 영국풍 크리스마스 시장 — 대형 트리·회전목마·시계탑", monthSource: "연합뉴스 받은 기사 여럿(코리안센터 · 서플) — 2026.11.19–2027.1.3", confirmed: true },
   //    · 언폴드엑스 2026 — 서울시 보도자료 · 코리아타임스 · 연합뉴스가 같은 날짜, 관람 무료(2026-11-23 반영).
   { id: id(), gu: "중구", dong: "봉래동2가", category: "festival", name: "언폴드엑스 2026", startMonth: 11, endMonth: 12, addr: "서울특별시 중구 통일로 1 문화역서울284", note: "옛 서울역에서 열리는 예술·기술 축제 — AI·로봇·미디어아트 전시와 공연", officialUrl: "https://www.seoul.go.kr/news/news_report.do?nttNo=470564", monthSource: "서울시 보도자료 · 코리아타임스 · 연합뉴스 — 2026.11.26–12.9", confirmed: true },
+  //    · 제야의 종 타종행사 — 서울시 보도자료(타종인사 추천, 2026.12.31 보신각) · 서울시 12월 행사계획(2026-12-03 루틴 반영).
+  { id: id(), gu: "종로구", dong: "관철동", category: "festival", name: "제야의 종 타종행사", startMonth: 12, endMonth: 1, addr: "서울특별시 종로구 종로 54 보신각", note: "한 해의 마지막 밤, 보신각 종을 서른세 번 울려 새해를 맞는 서울의 대표 새해맞이", officialUrl: "https://www.seoul.go.kr/news/news_report.do?nttNo=449188", monthSource: "서울시 보도자료 — 2026.12.31 보신각", confirmed: true },
 ];
 
 /**

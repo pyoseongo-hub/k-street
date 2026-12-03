@@ -603,6 +603,22 @@
       "메모": "펀서울이 이름·날짜를 바꿔 funseoul-dates(11-15)가 낡았다. 관람 무료(제5811호).",
       "fetchedAt": "2026-12-02",
       "고정": true
+    },
+    "ks_5n": {
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "title": "제야의 종 타종행사",
+      "gu": "종로구",
+      "place": "보신각",
+      "org": "서울시",
+      "page": "https://www.seoul.go.kr/news/news_report.do?nttNo=449188",
+      "source": "서울시 보도자료 — 루틴이 찾아 반영",
+      "근거": [
+        "https://www.seoul.go.kr/news/news_report.do?nttNo=449188",
+        "https://mediahub.seoul.go.kr/archives/2019920"
+      ],
+      "메모": "🔎 「행사 수집·보고」 루틴이 찾았다. 12월 31일 밤 보신각. 시각·교통통제는 해마다 바뀌어 적지 않았다.",
+      "fetchedAt": "2026-12-03"
     }
   }
 }
