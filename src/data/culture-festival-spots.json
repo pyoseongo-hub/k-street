@@ -5394,6 +5394,58 @@
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=410582"
   },
   {
+    "id": "cf_412174",
+    "city": "ulsan",
+    "gu": "중구",
+    "category": "festival",
+    "name": "제20회 성남동 눈꽃축제",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 12,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=412174"
+  },
+  {
+    "id": "cf_412172",
+    "city": "gyeonggi",
+    "gu": "포천시",
+    "category": "festival",
+    "name": "제22회 하얀 설렘의 시작 포천백운계곡 동장군축제",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 2,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=412172"
+  },
+  {
+    "id": "cf_412171",
+    "city": "chungnam",
+    "gu": "공주시",
+    "category": "festival",
+    "name": "제10회 겨울공주 군밤축제",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 1,
+    "endMonth": 1,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=412171"
+  },
+  {
+    "id": "cf_412173",
+    "city": "chungbuk",
+    "gu": "영동군",
+    "category": "festival",
+    "name": "2027 영동곶감축제",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 1,
+    "endMonth": 1,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=412173"
+  },
+  {
     "id": "cf_407374",
     "city": "chungnam",
     "gu": "논산시",

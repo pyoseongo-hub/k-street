@@ -1,5 +1,5 @@
 {
-  "받은날": "2026-12-03",
+  "받은날": "2026-12-04",
   "기간": {
     "부터": "2026-01-01",
     "까지": "2028-01-01"
@@ -5671,6 +5671,18 @@
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=408655"
     },
     {
+      "seq": "412170",
+      "title": "2026 유성온천 크리스마스축제",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "place": "유림공원 동편광장",
+      "area": "대전",
+      "sigungu": "유성구",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/a8878cff560949a4bb2c54f18f70e780.png",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=412170"
+    },
+    {
       "seq": "408895",
       "title": "2026 찾아가는 소리축제, 소리효과 Vol.1 고창 <미리크리스마스>",
       "start": "2026-12-05",
@@ -5851,6 +5863,54 @@
       "realm": "행사/축제",
       "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/390cf2e5152343bca1bc0f8860d774d9.jpg",
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=410582"
+    },
+    {
+      "seq": "412174",
+      "title": "제20회 성남동 눈꽃축제",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "place": "울산 중구 성남동 젊음의거리 일원",
+      "area": "울산",
+      "sigungu": "중구",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/7706ced920754b9ca0df8df5682c19ed.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=412174"
+    },
+    {
+      "seq": "412172",
+      "title": "제22회 하얀 설렘의 시작 포천백운계곡 동장군축제",
+      "start": "2026-12-24",
+      "end": "2027-02-09",
+      "place": "백운계곡 일원",
+      "area": "경기",
+      "sigungu": "포천시",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/42adda6e271040f8a4dc248f6881b640.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=412172"
+    },
+    {
+      "seq": "412171",
+      "title": "제10회 겨울공주 군밤축제",
+      "start": "2027-01-20",
+      "end": "2027-01-24",
+      "place": "금강신관공원 및 미르섬 일원",
+      "area": "충남",
+      "sigungu": "공주시",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/cb5f3c1e8262407585c761ad798aeb65.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=412171"
+    },
+    {
+      "seq": "412173",
+      "title": "2027 영동곶감축제",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "place": "영동천 하상주차장 일원",
+      "area": "충북",
+      "sigungu": "영동군",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/ee8e4266d872449886c9b3255dd320af.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=412173"
     },
     {
       "seq": "407374",
