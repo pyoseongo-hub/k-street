@@ -569,6 +569,22 @@
       "메모": "🔎 「행사 수집·보고」 루틴이 찾았다. 관람 무료, 휴관 없음.",
       "fetchedAt": "2026-11-23"
     },
+    "fs_167": {
+      "start": "2026-12-07",
+      "end": "2026-12-08",
+      "title": "2026 서울 한국춤 페스티벌",
+      "gu": "중구",
+      "place": "서울남산국악당 · 남산골한옥마을 천우각",
+      "org": "서울남산국악당 · 서울시",
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=167",
+      "source": "펀서울 festacode=167 · 한국관광공사 축제 정보 — 루틴이 찾아 반영",
+      "근거": [
+        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=167",
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=4178037"
+      ],
+      "메모": "🔎 「행사 수집·보고」 루틴(12-05 18시)이 찾았다. 관람 무료. 펀서울에 같은 행사가 code 167·747·748·855 넷으로 올라 있다.",
+      "fetchedAt": "2026-12-05"
+    },
     "fs_333": {
       "start": "2026-11-17",
       "end": "2027-01-03",
