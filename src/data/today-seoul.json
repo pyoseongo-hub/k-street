@@ -12,8 +12,8 @@
     "mailDate 가 사흘 넘게 지나면 팝업이 이 파일을 안 쓴다 — 루틴이 멈춰도 낡은 소식이 남지 않게.",
     "🖼️ images·imageCredit 칸: 사장님이 직접 만든 그림(AI 연출 이미지)만 넣는다. public/news/ 에 둔다 (2026-11-24 디마 특별전)."
   ],
-  "issue": "제5815호",
-  "mailDate": "2026-12-04",
+  "issue": "제5816호",
+  "mailDate": "2026-12-07",
   "cards": [
     {
       "title": "Seoul Light Gwanghwamun — a festival of light",
@@ -22,6 +22,15 @@
       "where": "Gwanghwamun Square",
       "text": "Media art spills across Gwanghwamun, mixing the palace gate's old lines with new light. The square also hosts the city's New Year countdown.",
       "until": "2027-01-10",
+      "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
+    },
+    {
+      "title": "A night sauna by the Han River",
+      "titleKo": "한강 나이트 사우나 (서울윈터페스티벌)",
+      "when": "24–31 Dec · 4–10 pm · sign up from 10 Dec",
+      "where": "Ttukseom Hangang Park, under Cheongdam Bridge",
+      "text": "A Finnish-style outdoor sauna set up right on the riverbank for the winter festival — warm up while the Han River goes dark. Places are booked in advance.",
+      "until": "2026-12-31",
       "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
     },
     {
@@ -40,15 +49,6 @@
       "where": "Seoul Plaza, in front of City Hall",
       "text": "The open-air rink in the heart of the city is back, with food stalls and cultural events around it. This year it is made easier for visitors from abroad.",
       "until": "2027-02-09",
-      "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
-    },
-    {
-      "title": "DDP NEXT DESIGN — graduation shows from design schools",
-      "titleKo": "내일을 여는 디자인전: DDP NEXT DESIGN",
-      "when": "1–5 Dec",
-      "where": "Dongdaemun Design Plaza (DDP)",
-      "text": "Around a thousand graduation works from young designers at 50 universities across Korea, all under one roof. Free to visit.",
-      "until": "2026-12-05",
       "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
     },
     {
