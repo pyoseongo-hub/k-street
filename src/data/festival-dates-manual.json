@@ -569,6 +569,23 @@
       "메모": "🔎 「행사 수집·보고」 루틴이 찾았다. 관람 무료, 휴관 없음.",
       "fetchedAt": "2026-11-23"
     },
+    "fs_354": {
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "title": "2026 서울시향 미라클(美樂Classic) 서울 : 별빛 아래, 우리의 크리스마스",
+      "gu": "강남구",
+      "place": "별마당 도서관 (코엑스몰)",
+      "org": "서울시립교향악단 · 서울시",
+      "time": "20:00",
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=354",
+      "source": "펀서울 festacode=354 · 서울문화포털 12월 문화달력 — 루틴이 찾아 반영",
+      "근거": [
+        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=354",
+        "https://mediahub.seoul.go.kr/archives/2016336"
+      ],
+      "메모": "🔎 「행사 수집·보고」 루틴(12-07 18시)이 찾았다. 관람 무료. 펀서울에 같은 행사가 code 354·358·765·796 넷으로 올라 있다.",
+      "fetchedAt": "2026-12-07"
+    },
     "fs_167": {
       "start": "2026-12-07",
       "end": "2026-12-08",
