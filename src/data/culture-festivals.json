@@ -1,5 +1,5 @@
 {
-  "받은날": "2026-12-06",
+  "받은날": "2026-12-07",
   "기간": {
     "부터": "2026-01-01",
     "까지": "2028-01-01"
@@ -5729,6 +5729,18 @@
       "realm": "행사/축제",
       "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/36dfe7f9d92040608f0ffe6f51e19480.png",
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=410164"
+    },
+    {
+      "seq": "412302",
+      "title": "[참가자 모집] 2026 청년예술인 아트살롱 ART CONNECT｜문화예술 지원사업 심사위원·텀블벅 공동창업자·투자 전문가 초청 특강",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "place": "국립아시아문화전당(ACC)대강의실",
+      "area": "전남광주통합",
+      "sigungu": "동구",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/86799cbdd1a14851a40dbb60bb5f0c19.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=412302"
     },
     {
       "seq": "407806",
