@@ -1,6 +1,6 @@
 {
  "설명": "펀서울(festival.seoul.go.kr)에 서울시가 올려 둔 축제 기간. scripts/fetch-funseoul-dates.ts 가 받는다. 손으로 고치지 말 것 — 손으로 적을 것은 src/data/festival-dates-manual.json 에 적는다.",
- "받은날": "2026-12-07",
+ "받은날": "2026-12-08",
  "곳": {
   "tour_3069470": {
    "start": "2026-12-24",
@@ -12,7 +12,7 @@
    "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=316",
    "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=316",
    "source": "funseoul",
-   "fetchedAt": "2026-12-07"
+   "fetchedAt": "2026-12-08"
   },
   "fs_309": {
    "start": "2026-12-11",
@@ -24,7 +24,7 @@
    "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=309",
    "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=309",
    "source": "funseoul",
-   "fetchedAt": "2026-12-07"
+   "fetchedAt": "2026-12-08"
   },
   "fs_351": {
    "start": "2026-12-29",
@@ -36,7 +36,7 @@
    "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=688",
    "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=688",
    "source": "funseoul",
-   "fetchedAt": "2026-12-07"
+   "fetchedAt": "2026-12-08"
   },
   "fs_564": {
    "start": "2026-12-31",
@@ -47,7 +47,7 @@
    "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=564",
    "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=564",
    "source": "funseoul",
-   "fetchedAt": "2026-12-07"
+   "fetchedAt": "2026-12-08"
   },
   "tour_3073454": {
    "start": "2026-12-11",
@@ -59,7 +59,7 @@
    "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=683",
    "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=683",
    "source": "funseoul",
-   "fetchedAt": "2026-12-07"
+   "fetchedAt": "2026-12-08"
   },
   "ks_5h": {
    "start": "2026-12-11",
@@ -95,7 +95,7 @@
    "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=367",
    "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=367",
    "source": "funseoul",
-   "fetchedAt": "2026-12-07"
+   "fetchedAt": "2026-12-08"
   },
   "fs_333": {
    "start": "2026-11-17",
@@ -107,7 +107,7 @@
    "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=609",
    "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=609",
    "source": "funseoul",
-   "fetchedAt": "2026-12-07"
+   "fetchedAt": "2026-12-08"
   },
   "fs_167": {
    "start": "2026-12-07",
@@ -119,7 +119,7 @@
    "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=855",
    "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=855",
    "source": "funseoul",
-   "fetchedAt": "2026-12-07"
+   "fetchedAt": "2026-12-08"
   }
  }
 }
