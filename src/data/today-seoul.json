@@ -12,8 +12,8 @@
     "mailDate 가 사흘 넘게 지나면 팝업이 이 파일을 안 쓴다 — 루틴이 멈춰도 낡은 소식이 남지 않게.",
     "🖼️ images·imageCredit 칸: 사장님이 직접 만든 그림(AI 연출 이미지)만 넣는다. public/news/ 에 둔다 (2026-11-24 디마 특별전)."
   ],
-  "issue": "제5816호",
-  "mailDate": "2026-12-07",
+  "issue": "제5818호",
+  "mailDate": "2026-12-09",
   "cards": [
     {
       "title": "Seoul Light Gwanghwamun — a festival of light",
@@ -22,6 +22,15 @@
       "where": "Gwanghwamun Square",
       "text": "Media art spills across Gwanghwamun, mixing the palace gate's old lines with new light. The square also hosts the city's New Year countdown.",
       "until": "2027-01-10",
+      "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
+    },
+    {
+      "title": "DDP facade becomes a screen",
+      "titleKo": "2026 넥스트 크리에이티브 서울",
+      "when": "10–13 Dec",
+      "where": "Dongdaemun Design Plaza (DDP), outer wall",
+      "text": "For four nights the curved walls of DDP turn into a giant screen for work by Seoul citizens — winners of the city's first AI video contest — alongside content from Korean virtual idols such as PLAVE.",
+      "until": "2026-12-13",
       "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
     },
     {
@@ -49,15 +58,6 @@
       "where": "Seoul Plaza, in front of City Hall",
       "text": "The open-air rink in the heart of the city is back, with food stalls and cultural events around it. This year it is made easier for visitors from abroad.",
       "until": "2027-02-09",
-      "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
-    },
-    {
-      "title": "Media art lights up the city after dark",
-      "titleKo": "도심 미디어아트 전시 (아뜰리에 광화 · 노들섬 등 5곳)",
-      "when": "Winter evenings · more from 11 Dec",
-      "where": "Gwanghwamun, Nodeul Island and three more spots",
-      "text": "Five spots around the city turn into open-air media art screens at night, including the wall at Gwanghwamun and Nodeul Island. A special show linked to Seoul Light Gwanghwamun joins from 11 December.",
-      "until": "2026-12-08",
       "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
     },
     {
