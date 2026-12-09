@@ -10,7 +10,7 @@
     "",
     "✋ 지우지는 않는다. 그 축제는 **내년에 또 열린다** — 자리는 남기고 상태만 바꾼다."
   ],
-  "받은날": "2026-12-08",
+  "받은날": "2026-12-09",
   "곳": {
     "ks_2": {
       "start": "2026-10-16",
@@ -33,7 +33,7 @@
       "start": "2026-09-19",
       "end": "2026-09-20",
       "title": "2026 구로G페스티벌(아시아문화축제)",
-      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=631"
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=634"
     },
     "ks_8": {
       "start": "2026-10-17",
@@ -144,6 +144,12 @@
       "end": "2026-11-04",
       "title": "2026 서울 웰니스 트래블위크",
       "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=819"
+    },
+    "fs_167": {
+      "start": "2026-12-07",
+      "end": "2026-12-08",
+      "title": "2026 서울 한국춤 페스티벌",
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=855"
     },
     "tour_2618971": {
       "start": "2026-10-17",
