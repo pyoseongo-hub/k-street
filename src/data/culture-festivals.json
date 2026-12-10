@@ -1,5 +1,5 @@
 {
-  "받은날": "2026-12-09",
+  "받은날": "2026-12-10",
   "기간": {
     "부터": "2026-01-01",
     "까지": "2028-01-01"
@@ -5717,6 +5717,18 @@
       "realm": "행사/축제",
       "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/827d07c590cf4ed58b854ad557570e80.png",
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=409834"
+    },
+    {
+      "seq": "412794",
+      "title": "2026 디지털아트 컬처랩 쇼케이스 《오픈 랩》 연계 프로그램 <오픈 랩 크리틱>",
+      "start": "2026-12-10",
+      "end": "2026-12-30",
+      "place": "서울시립 서서울미술관 다목적홀",
+      "area": "전남광주통합",
+      "sigungu": "남구",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/df254f0a28674e8fb9a91f59daa79389.png",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=412794"
     },
     {
       "seq": "410164",
