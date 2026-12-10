@@ -12,8 +12,8 @@
     "mailDate 가 사흘 넘게 지나면 팝업이 이 파일을 안 쓴다 — 루틴이 멈춰도 낡은 소식이 남지 않게.",
     "🖼️ images·imageCredit 칸: 사장님이 직접 만든 그림(AI 연출 이미지)만 넣는다. public/news/ 에 둔다 (2026-11-24 디마 특별전)."
   ],
-  "issue": "제5818호",
-  "mailDate": "2026-12-09",
+  "issue": "제5820호",
+  "mailDate": "2026-12-11",
   "cards": [
     {
       "title": "Seoul Light Gwanghwamun — a festival of light",
@@ -59,15 +59,6 @@
       "text": "The open-air rink in the heart of the city is back, with food stalls and cultural events around it. This year it is made easier for visitors from abroad.",
       "until": "2027-02-09",
       "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
-    },
-    {
-      "title": "UNFOLD X 2026 — art meets technology",
-      "titleKo": "언폴드엑스 2026 (문화역서울284)",
-      "when": "26 Nov – 9 Dec · 11 am – 7 pm",
-      "where": "Culture Station Seoul 284 (old Seoul Station)",
-      "text": "AI, robots and media art from artists in eight countries fill the old station building. Free to enter, open every day.",
-      "until": "2026-12-09",
-      "link": "https://www.seoul.go.kr/news/news_report.do?nttNo=470564"
     },
     {
       "title": "Dima the baby mammoth — an Ice Age exhibition for kids",
