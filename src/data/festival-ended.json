@@ -10,7 +10,7 @@
     "",
     "✋ 지우지는 않는다. 그 축제는 **내년에 또 열린다** — 자리는 남기고 상태만 바꾼다."
   ],
-  "받은날": "2026-12-09",
+  "받은날": "2026-12-10",
   "곳": {
     "ks_2": {
       "start": "2026-10-16",
@@ -33,7 +33,7 @@
       "start": "2026-09-19",
       "end": "2026-09-20",
       "title": "2026 구로G페스티벌(아시아문화축제)",
-      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=634"
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=631"
     },
     "ks_8": {
       "start": "2026-10-17",
@@ -115,6 +115,12 @@
       "end": "2026-10-25",
       "title": "2026 서울디자인위크",
       "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=853"
+    },
+    "ks_5m": {
+      "start": "2026-11-26",
+      "end": "2026-12-09",
+      "title": "언폴드엑스 2026",
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=386"
     },
     "fs_612": {
       "start": "2026-09-06",
