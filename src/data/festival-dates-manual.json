@@ -586,6 +586,23 @@
       "메모": "🔎 「행사 수집·보고」 루틴(12-07 18시)이 찾았다. 관람 무료. 펀서울에 같은 행사가 code 354·358·765·796 넷으로 올라 있다.",
       "fetchedAt": "2026-12-07"
     },
+    "fs_316": {
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "title": "2026 로맨틱한강 크리스마스 마켓",
+      "gu": "광진구",
+      "place": "뚝섬한강공원 한강플플(자벌레) & 청담대교 하부",
+      "org": "서울시 미래한강본부",
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=316",
+      "source": "펀서울 festacode=316 · 한강공원 누리집 — 루틴이 찾아 반영",
+      "근거": [
+        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=316",
+        "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=495&mid=538",
+        "https://www.seoul.go.kr/festa/hangang/files/2026/12/6b11003c9b6147.13695143.pdf"
+      ],
+      "메모": "🔎 「행사 수집·보고」 루틴(12-09 12시)이 찾았다. 입장 무료. 운영 시각은 누리집 13:00–21:00, 서울시 자료 14:00–21:00로 갈려 적지 않았다.",
+      "fetchedAt": "2026-12-09"
+    },
     "fs_167": {
       "start": "2026-12-07",
       "end": "2026-12-08",
