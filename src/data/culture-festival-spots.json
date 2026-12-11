@@ -5368,6 +5368,19 @@
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=409587"
   },
   {
+    "id": "cf_413226",
+    "city": "seoul",
+    "gu": "금천구",
+    "category": "festival",
+    "name": "[무료행사/사전신청] 마스터피스토크-금천예술공장: 원로예술가 &times; 입주작가 멘토링 프로그램 '램프'",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 12,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=413226"
+  },
+  {
     "id": "cf_410370",
     "city": "seoul",
     "gu": "강남구",

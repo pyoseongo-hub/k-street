@@ -1,5 +1,5 @@
 {
-  "받은날": "2026-12-10",
+  "받은날": "2026-12-11",
   "기간": {
     "부터": "2026-01-01",
     "까지": "2028-01-01"
@@ -5803,6 +5803,18 @@
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=409841"
     },
     {
+      "seq": "413175",
+      "title": "[참가자 모집] 제3회 화성시 영아티스트 콩쿠르 (피아노·성악·관현악·실내악·피아노 반주)",
+      "start": "2026-12-12",
+      "end": "2027-03-13",
+      "place": "반석아트홀 (경기 화성시 노작로 134)",
+      "area": "경기",
+      "sigungu": "화성시 동탄구",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/6768929acf19480abf6c20e8f73601aa.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=413175"
+    },
+    {
       "seq": "410236",
       "title": "2026 독서 격차 해소 포럼 「디지털 시대, 모두에게 닿는 독서」",
       "start": "2026-12-14",
@@ -5837,6 +5849,30 @@
       "realm": "행사/축제",
       "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/f26f38bf44084061a721b835e350ac1e.jpg",
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=409587"
+    },
+    {
+      "seq": "413226",
+      "title": "[무료행사/사전신청] 마스터피스토크-금천예술공장: 원로예술가 &times; 입주작가 멘토링 프로그램 '램프'",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "place": "B1 워크숍룸",
+      "area": "서울",
+      "sigungu": "금천구",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/1b9ea78ce2574612be242ec2eaa4efb4.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=413226"
+    },
+    {
+      "seq": "413171",
+      "title": "[전남 장흥] 빠삐용Zip 크리스마스 행사 - 서로살장 장터 · 리스 워크숍 · 마당극 · 하림&times;패치워크로드 콘서트",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "place": "빠삐용Zip 감옥당·영화당 (옛 장흥교도소)",
+      "area": "전남광주통합",
+      "sigungu": "장흥군",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/88e2887e16ba4e2384841361134d7608.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=413171"
     },
     {
       "seq": "406490",
