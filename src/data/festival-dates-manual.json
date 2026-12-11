@@ -59,6 +59,23 @@
     "    근거 주소를 함께 적어 손님이 직접 확인할 수 있게 한다."
   ],
   "곳": {
+    "fs_351": {
+      "start": "2026-12-29",
+      "end": "2027-01-01",
+      "title": "2026 서울콘 (SEOULCon)",
+      "gu": "중구",
+      "place": "동대문디자인플라자(DDP) 일대",
+      "org": "서울시청 (펀서울)",
+      "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=336",
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=336",
+      "source": "서울시 펀서울 공식 안내 (festacode=336, 수동 확인)",
+      "fetchedAt": "2026-12-11",
+      "고정": true,
+      "근거": [
+        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=336"
+      ],
+      "메모": "자동 수집 링크가 다른 행사로 연결되어 공식 서울콘 안내로 고정한다."
+    },
     "ks_1": {
       "start": "2026-10-03",
       "end": "2026-10-05",
