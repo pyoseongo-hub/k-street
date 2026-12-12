@@ -686,6 +686,22 @@
       ],
       "메모": "🔎 「행사 수집·보고」 루틴이 찾았다. 12월 31일 밤 보신각. 시각·교통통제는 해마다 바뀌어 적지 않았다.",
       "fetchedAt": "2026-12-03"
+    },
+    "ks_5o": {
+      "start": "2026-11-28",
+      "end": "2026-12-31",
+      "title": "The GIFT: 크리스마스 소동",
+      "gu": "서초구",
+      "place": "예술의전당 음악광장·미술광장",
+      "org": "예술의전당",
+      "page": "https://www.sac.or.kr/site/main/board/pressrelease/319678",
+      "source": "예술의전당 공지·보도자료 — 루틴이 찾아 반영",
+      "근거": [
+        "https://www.sac.or.kr/site/main/board/pressrelease/319678",
+        "https://www.sac.or.kr/site/main/board/sacnews/319658"
+      ],
+      "메모": "🔎 「행사 수집·보고」 루틴(12-12 12시)이 찾았다. 무료 관람, 매주 월요일 쉼. 야외 공연은 12/5·12·19·25·26 — 라인업이 아직 안 나와 적지 않았다.",
+      "fetchedAt": "2026-12-12"
     }
   }
 }
