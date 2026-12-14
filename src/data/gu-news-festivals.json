@@ -4,121 +4,24 @@
     "사람이 글을 열어 확인한 뒤 festival-dates-manual.json 에 적는다.",
     "이 파일은 화면이 읽지 않는다. 사람이 볼 목록이다."
   ],
-  "받은날": "2026-10-16",
+  "받은날": "2026-12-14",
   "센것": {
-    "모르는것": 35,
-    "아는것": 2,
-    "못읽음": 3
+    "모르는것": 16,
+    "아는것": 1,
+    "못읽음": 8
   },
   "모르는것": [
     {
-      "구": "노원",
-      "자리": "노원구청 공지사항",
-      "제목": "노원놀이마당 「조롱박 한마당」행사 안내",
-      "link": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&amp;q_estnColumn1=11&amp;q_bbscttSn=20261016160947443",
-      "날짜": "2026-10-16"
+      "구": "도봉",
+      "자리": "도봉구 공지사항",
+      "제목": "2026 문화도시도봉 도깨비축제“권선징악(樂)”개최",
+      "link": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12747607&code=10008769"
     },
     {
-      "구": "동작",
-      "자리": "동작구청 알려드립니다",
-      "제목": "동작 빵도동 축제 쇼츠 챌린지 안내",
-      "link": "https://www.dongjak.go.kr/portal//bbs/B0000022/view.do?nttId=10757641&menuNo=200641",
-      "날짜": "2026-10-16"
-    },
-    {
-      "구": "동작",
-      "자리": "동작구청 알려드립니다",
-      "제목": "2026 동작미래과학페스티벌 안내",
-      "link": "https://www.dongjak.go.kr/portal//bbs/B0000022/view.do?nttId=10757640&menuNo=200641",
-      "날짜": "2026-10-16"
-    },
-    {
-      "구": "서대문",
-      "자리": "서대문구 공지사항",
-      "제목": "2026년 남하나동 가재울 축제 개최",
-      "link": "http://www.sdm.go.kr/news/news/notice.do?mode=view&amp;sdmBoardSeq=315939",
-      "날짜": "2026-10-14"
-    },
-    {
-      "구": "서대문",
-      "자리": "서대문구 공지사항",
-      "제목": "축제 개최에 따른 서대문15번 마을버스 우회 알림(10.17.토)",
-      "link": "http://www.sdm.go.kr/news/news/notice.do?mode=view&amp;sdmBoardSeq=315843",
-      "날짜": "2026-10-13"
-    },
-    {
-      "구": "노원",
-      "자리": "노원구청 공지사항",
-      "제목": "[2026년 노원 반려동물 문화축제] 10월 31일(토) 10시 개최",
-      "link": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&amp;q_estnColumn1=11&amp;q_bbscttSn=20261012124845138",
-      "날짜": "2026-10-12"
-    },
-    {
-      "구": "노원",
-      "자리": "노원구청 공지사항",
-      "제목": "2026 불암산 유아숲 가족축제 개최 안내(2026. 10. 17. 불암산 유아숲체험장)",
-      "link": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&amp;q_estnColumn1=11&amp;q_bbscttSn=20260916185906285",
-      "날짜": "2026-09-16"
-    },
-    {
-      "구": "강남",
-      "자리": "강남구청 보도자료",
-      "제목": "강남구, 외국인 관광객 핫플 강남역서 ‘강남 글로벌 페스타’ 연다",
-      "link": "https://www.gangnam.go.kr/board/B_000031/1075481/view.do"
-    },
-    {
-      "구": "강남",
-      "자리": "강남구청 보도자료",
-      "제목": "도곡1동, 주민과 함께하는 ‘도곡1 가을 행복축제’ 개최",
-      "link": "https://www.gangnam.go.kr/board/B_000031/1075477/view.do"
-    },
-    {
-      "구": "강동",
-      "자리": "강동구청 새소식",
-      "제목": "구민과 함께하는 \"2026 사회적경제한마당\" 개최",
-      "link": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/157858"
-    },
-    {
-      "구": "강북",
-      "자리": "강북구청 새소식",
-      "제목": "공예문화축제「2026 핸드메이드in강북」개최",
-      "link": "/portal/bbs/B0000145/view.do?menuNo=&nttId=185687"
-    },
-    {
-      "구": "강북",
-      "자리": "강북구청 새소식",
-      "제목": "강북구 도시농업 축제 「가을 팜(Farm)크닉」 개최",
-      "link": "/portal/bbs/B0000145/view.do?menuNo=&nttId=185677"
-    },
-    {
-      "구": "관악",
-      "자리": "관악구청 새소식",
-      "제목": "「2026년 관악 유아숲 가족축제 개최 안내」",
-      "link": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=210433&parentSeq=210433"
-    },
-    {
-      "구": "관악",
-      "자리": "관악구청 새소식",
-      "제목": "청년정책페스타 「뜬구름 발전소」 공모 참여 안내",
-      "link": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=210287&parentSeq=210287"
-    },
-    {
-      "구": "관악",
-      "자리": "관악구청 새소식",
-      "제목": "2026 관악 청소년 축제(제 5회 청아즐) 개최 안내",
-      "link": "http://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=210105&parentSeq=210105"
-    },
-    {
-      "구": "광진",
-      "자리": "광진구청 보도자료",
-      "제목": "[보도자료] 광진구, “꿈을 잇다, 중곡을 잇다”… ‘제12회 간뎃골 축제’ 개최",
-      "link": "https://www.gwangjin.go.kr/portal/bbs/B0000002/view.do?nttId=6631813&menuNo=200191"
-    },
-    {
-      "구": "금천",
-      "자리": "금천구청 보도자료",
-      "제목": "“별빛 아래 차려진 시장식탁” 금천구 별빛남문시장, 9일 축제",
-      "link": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=271397"
+      "구": "도봉",
+      "자리": "도봉구 공지사항",
+      "제목": "2026 문화도시도봉 도깨비축제 개최",
+      "link": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12747450&code=10008769"
     },
     {
       "구": "도봉",
@@ -133,10 +36,34 @@
       "link": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12746820&code=10008769"
     },
     {
+      "구": "도봉",
+      "자리": "도봉구 공지사항",
+      "제목": "2026년 추석맞이 농축수산물 직거래장터 개장",
+      "link": "https://www.dobong.go.kr/bbs.asp?bmode=D&pcode=12746144&code=10008769"
+    },
+    {
       "구": "영등포",
       "자리": "영등포구청 영등포소식",
-      "제목": "선유도역골목형상점가 제11회 노포페스티벌 개최",
-      "link": "https://www.ydp.go.kr:443/www/selectBbsNttView.do?key=2967&bbsNo=40&nttNo=420511"
+      "제목": "윈터페스타 IN 문래 개최",
+      "link": "https://www.ydp.go.kr:443/www/selectBbsNttView.do?key=2967&bbsNo=40&nttNo=422396"
+    },
+    {
+      "구": "중구",
+      "자리": "중구 공지사항",
+      "제목": "(종료)서울중구사랑상품권 선착순 추가 페이백 지원(코리아 그랜드 페스티벌 연계)",
+      "link": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1485027501"
+    },
+    {
+      "구": "중구",
+      "자리": "중구 공지사항",
+      "제목": "♪ 신당오길 밤마실, 미식으로의 초대 ♬",
+      "link": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1484771562"
+    },
+    {
+      "구": "중구",
+      "자리": "중구 공지사항",
+      "제목": "2026년 해피투개더 반려동물 축제 개최",
+      "link": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1483602596"
     },
     {
       "구": "중구",
@@ -177,66 +104,11 @@
     {
       "구": "중구",
       "자리": "중구 공지사항",
-      "제목": "도심산업 페스타 개막식 -어반런웨이 패션쇼- 개최",
-      "link": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1239911616"
-    },
-    {
-      "구": "중구",
-      "자리": "중구 공지사항",
-      "제목": "제11회 은행나무축제 안내",
-      "link": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1236214078"
-    },
-    {
-      "구": "중구",
-      "자리": "중구 공지사항",
-      "제목": "제20회 백학축제 개최",
-      "link": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1235914623"
-    },
-    {
-      "구": "중구",
-      "자리": "중구 공지사항",
-      "제목": "10월 장충단길 불(不)멍 캠핑 축제 개최",
-      "link": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1235671700"
-    },
-    {
-      "구": "중구",
-      "자리": "중구 공지사항",
-      "제목": "반려견 축제와 함께하는 건강걷기 이벤트",
-      "link": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1232596598"
-    },
-    {
-      "구": "중구",
-      "자리": "중구 공지사항",
-      "제목": "제1회 중구 해피투개더 반려견 축제 개최 안내",
-      "link": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1232551986"
-    },
-    {
-      "구": "중구",
-      "자리": "중구 공지사항",
-      "제목": "신당동 내꿈동 페스티벌 안내",
-      "link": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1211876901"
-    },
-    {
-      "구": "중구",
-      "자리": "중구 공지사항",
-      "제목": "충무로 상인회와 함께하는 '인쇄문화거리 축제' 개최",
-      "link": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1209192408"
-    },
-    {
-      "구": "중구",
-      "자리": "중구 공지사항",
-      "제목": "(장소변경 재공지)동네를 이롭게 하는 지혜롭고 슬기로운 배움축제! 주민참여학교로 오세요.^^",
-      "link": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1068729968"
+      "제목": "추석 농특산물 직거래 중구장터 개최",
+      "link": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1300824987"
     }
   ],
   "아는것": [
-    {
-      "구": "노원",
-      "자리": "노원구청 공지사항",
-      "제목": "[노원천문우주과학관 별빛축제] 천체관측회 개최 및 '별빛초대석' 프로그램 안내",
-      "link": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&amp;q_estnColumn1=11&amp;q_bbscttSn=20261011132302155",
-      "날짜": "2026-10-11"
-    },
     {
       "구": "중구",
       "자리": "중구 공지사항",
