@@ -5368,6 +5368,32 @@
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=409587"
   },
   {
+    "id": "cf_413475",
+    "city": "busan",
+    "gu": "해운대구",
+    "category": "festival",
+    "name": "부산공립미술관 세계화 전략수립을 위한 정책토론회",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 12,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=413475"
+  },
+  {
+    "id": "cf_413351",
+    "city": "seoul",
+    "gu": "중구",
+    "category": "festival",
+    "name": "[남산골한옥마을] 2026 남산골 세시절기 <동지>",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 12,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=413351"
+  },
+  {
     "id": "cf_413226",
     "city": "seoul",
     "gu": "금천구",
