@@ -13,7 +13,7 @@ name: Todo board (오늘 전달사항)
 on:
   # ⏰ 매일 11:40 KST = 02:40 UTC.
   #    🔑 **자료를 받는 작업들보다 뒤에 둔다.** 앞에 두면 어제 자료로 만든 판을 본다
-  #       (구청 00:20 · 구청새소식 00:37 · 전국축제 02:22 — 그 다음이다).
+  #       (구청 00:20 · 전국축제 02:22 — 그 다음이다).
   schedule:
     - cron: "40 2 * * *"
 
@@ -27,7 +27,6 @@ on:
   workflow_run:
     workflows:
       - "Fetch culture festivals (전국 축제 받아 오기)"
-      - "Collect gu news (구청 새소식에서 축제 찾기)"
       - "Check month pending (이번 달 미확정 축제 매일 확인)"
     types: [completed]
   workflow_dispatch:
