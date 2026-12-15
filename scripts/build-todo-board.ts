@@ -13,7 +13,7 @@
 //
 // ── 🧰 그래서 ───────────────────────────────────────────────────────────
 //   이 저장소에서 **잘 돌고 있는 구조가 이미 있다** — 기계(워크플로)가 긁어서
-//   파일로 적는 것이다(collect-gu-news 가 오늘자로 후보 30건을 쌓아 뒀다).
+//   파일로 적는 것이다.
 //   기계는 쓰기 권한이 있고, 파일은 안 사라진다.
 //   → 모아 두기만 하던 것들을 **한 장으로 묶어** 사람이 「고르기만」 하면 되게 한다.
 //      루틴은 이 한 장만 읽으면 된다. 같은 일을 두 번 안 하게 된다.
@@ -51,7 +51,6 @@ const 줄: string[] = [];
 // 🚨 **이게 맨 위다.** 자료가 안 들어오고 있으면 아래 목록은 전부 옛것이다.
 //    「돌았는데 없었다」와 「안 돌았다」를 가를 수 있어야 한다.
 const 지켜볼곳: { 이름: string; 받은날?: string; 한계: number; 누가: string }[] = [
-  { 이름: "구청 새소식 (축제 글)", 받은날: 제이슨("src/data/gu-news-festivals.json")?.받은날, 한계: 2, 누가: "기계 · collect-gu-news" },
   { 이름: "구청 확정 날짜 (문화포털)", 받은날: 제이슨("src/data/gu-festival-dates.json")?.받은날, 한계: 2, 누가: "기계 · fetch-gu-festival-dates" },
   { 이름: "전국 축제 (한국문화정보원)", 받은날: 제이슨("src/data/culture-festivals.json")?.받은날, 한계: 2, 누가: "기계 · fetch-culture-festivals" },
 ];
@@ -80,27 +79,7 @@ if (조용한곳) {
   줄.push("");
 }
 
-// ── ② 구청이 올렸는데 우리에 없는 축제 ──────────────────────────────────
-const 구뉴스 = 제이슨("src/data/gu-news-festivals.json");
-const 모르는것: { 구: string; 제목: string; link: string; 날짜?: string }[] = 구뉴스?.모르는것 ?? [];
-줄.push(`## ② 구청이 올렸는데 우리에 없는 것 — ${모르는것.length}건`);
-줄.push("");
-if (!모르는것.length) 줄.push("새것 없음.");
-else {
-  줄.push("고를 때 보는 기준은 `docs/서울시-소식지-매일-확인.md` 와 같다 —");
-  줄.push("**공모·모집·강좌·주민 대상은 뺀다. 관광객이 갈 수 있는 것만.**");
-  줄.push("");
-  줄.push("| 구 | 제목 | 올린 날 | 공지 |");
-  줄.push("|---|---|---|---|");
-  for (const g of 모르는것.slice(0, 25)) {
-    const t = String(g.제목 ?? "").replace(/\|/g, "·").slice(0, 60);
-    줄.push(`| ${g.구 ?? ""} | ${t} | ${g.날짜 ?? ""} | [열기](${String(g.link ?? "").replace(/&amp;/g, "&")}) |`);
-  }
-  if (모르는것.length > 25) 줄.push(`| … | **그 밖 ${모르는것.length - 25}건** — \`src/data/gu-news-festivals.json\` 에 다 있다 | | |`);
-}
-줄.push("");
-
-// ── ③ 자료에는 있는데 달이 없어 달력에 못 들어가는 축제 ──────────────────
+// ── ② 자료에는 있는데 달이 없어 달력에 못 들어가는 축제 ──────────────────
 // ⏳ 이건 「없는 것」이 아니라 **있는데 안 보이는 것**이다. 날짜만 찾으면 바로 산다.
 const 달없음 = ALL_FESTIVALS.filter((p) => p.startMonth == null);
 const 도시별 = new Map<string, number>();
@@ -108,7 +87,7 @@ for (const p of 달없음) {
   const k = p.city ?? "seoul";
   도시별.set(k, (도시별.get(k) ?? 0) + 1);
 }
-줄.push(`## ③ 날짜가 없어 달력에 못 뜨는 축제 — ${달없음.length}곳`);
+줄.push(`## ② 날짜가 없어 달력에 못 뜨는 축제 — ${달없음.length}곳`);
 줄.push("");
 줄.push("자료에는 있는데 **달이 비어 있어 어느 달을 눌러도 안 나온다.** 공지에서 올해 날짜를");
 줄.push("찾아 `src/data/festival-dates-manual.json` 에 적으면 그날로 달력에 올라온다.");
@@ -131,12 +110,12 @@ for (const p of 쓸만한것.slice(0, 5)) {
 }
 줄.push("");
 
-// ── ④ 월별 — 믿을 만한 최신 자료가 얼마나 되나 ─────────────────────────
+// ── ③ 월별 — 믿을 만한 최신 자료가 얼마나 되나 ─────────────────────────
 // 사장님 (2026-11-05): 「무조건 신뢰할 수 있는 최신 자료 · 지난 자료나 작년 자료는 제일 아래로 ·
 //   매일 루틴화 · 월별로」. 화면(MonthlyFestivalPanel)이 이 잣대(festivalFreshness)로 달마다
 //   줄을 세운다 — 여기는 **그 결과를 날마다 센다.** 작년 자료가 많은 달이 손볼 달이다.
 const 줄칸 = ["올해 확정", "날짜 미정", "올해 끝남", "작년 자료뿐"];
-줄.push("## ④ 월별 — 믿을 만한 최신 자료");
+줄.push("## ③ 월별 — 믿을 만한 최신 자료");
 줄.push("");
 줄.push("달 목록은 **올해 확정 → 날짜 미정 → 올해 끝남 → 작년 자료뿐** 순으로 선다(맨 아래가 작년 자료).");
 줄.push("「작년 자료뿐」이 많은 달은 올해 공지를 찾아 `festival-dates-manual.json` 에 적으면 위로 올라온다.");
@@ -169,7 +148,7 @@ if (작년.length) {
   줄.push("");
 }
 
-// ── ⑤ 이번 달 미확정 축제 — 날마다 세 창구에 물어본 결과 ───────────────────
+// ── ④ 이번 달 미확정 축제 — 날마다 세 창구에 물어본 결과 ───────────────────
 // 사장님 (2026-11-05): 「해당 달의 행사는 날짜 지나기 전까지 날짜 확정 없으면 매일 확인하게
 //   루틴에 넣어 — 관광공사 · 시청 · 구청 확인」. check-month-pending(매일 08:20)이 적은 것을 옮긴다.
 type 창구 = string | { title: string; start?: string; end?: string }[];
@@ -178,11 +157,11 @@ const 미확정 = (() => {
 })() as null | { checkedAt: string; month: number; items: { name: string; gu: string; city: string; freshness: number; found: boolean; tour: 창구; portal: 창구; official: { url: string; state: string; snippets?: string[] }; naver?: 창구 }[] };
 const 창구글 = (c: 창구) => (typeof c === "string" ? c : c.length ? c.map((x) => `${x.title} ${x.start ?? ""}~${x.end ?? ""}`).join(" / ") : "없음");
 if (!미확정) {
-  줄.push("## ⑤ 이번 달 미확정 축제 — 🔴 아직 한 번도 안 돌았다 (check-month-pending)");
+  줄.push("## ④ 이번 달 미확정 축제 — 🔴 아직 한 번도 안 돌았다 (check-month-pending)");
   줄.push("");
 } else {
   const 단서 = 미확정.items.filter((x) => x.found);
-  줄.push(`## ⑤ ${미확정.month}월 미확정 축제 ${미확정.items.length}곳 — 단서 ${단서.length}곳`);
+  줄.push(`## ④ ${미확정.month}월 미확정 축제 ${미확정.items.length}곳 — 단서 ${단서.length}곳`);
   줄.push("");
   줄.push(`관광공사 · 서울시 문화포털 · 공식 누리집(구청·시청) · 네이버 뉴스에 **날마다** 물어본다. 마지막 확인 ${미확정.checkedAt.slice(0, 16).replace("T", " ")} (UTC).`);
   줄.push("🚨 이름 맞추기가 느슨하다 — **단서는 사람이 열어 보고** 같은 축제·올해 날짜일 때만 `festival-dates-manual.json` 에 넣는다.");
@@ -205,4 +184,4 @@ if (!미확정) {
 const 나올곳 = "docs/오늘-전달사항.md";
 writeFileSync(나올곳, 줄.join("\n") + "\n", "utf8");
 console.log(`✅ ${나올곳}`);
-console.log(`   조용한 자리 ${조용한곳} · 구청 후보 ${모르는것.length}건 · 날짜 없는 축제 ${달없음.length}곳`);
+console.log(`   조용한 자리 ${조용한곳} · 날짜 없는 축제 ${달없음.length}곳`);
