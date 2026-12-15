@@ -12,8 +12,8 @@
     "mailDate 가 사흘 넘게 지나면 팝업이 이 파일을 안 쓴다 — 루틴이 멈춰도 낡은 소식이 남지 않게.",
     "🖼️ images·imageCredit 칸: 사장님이 직접 만든 그림(AI 연출 이미지)만 넣는다. public/news/ 에 둔다 (2026-11-24 디마 특별전)."
   ],
-  "issue": "제5820호",
-  "mailDate": "2026-12-11",
+  "issue": "제5822호",
+  "mailDate": "2026-12-15",
   "cards": [
     {
       "title": "Seoul Light Gwanghwamun — a festival of light",
@@ -22,15 +22,6 @@
       "where": "Gwanghwamun Square",
       "text": "Media art spills across Gwanghwamun, mixing the palace gate's old lines with new light. The square also hosts the city's New Year countdown.",
       "until": "2027-01-10",
-      "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
-    },
-    {
-      "title": "DDP facade becomes a screen",
-      "titleKo": "2026 넥스트 크리에이티브 서울",
-      "when": "10–13 Dec",
-      "where": "Dongdaemun Design Plaza (DDP), outer wall",
-      "text": "For four nights the curved walls of DDP turn into a giant screen for work by Seoul citizens — winners of the city's first AI video contest — alongside content from Korean virtual idols such as PLAVE.",
-      "until": "2026-12-13",
       "link": "https://mediahub.seoul.go.kr/newsletter/newsletterList.do"
     },
     {
