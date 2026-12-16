@@ -21,6 +21,7 @@ import { placeName, translateText, hasTranslation } from "../lib/placeText";
 import { FESTIVAL_THEMES, THEME_ICON, themeOf, type FestivalTheme } from "../data/festivalThemes";
 import { pastEditionYear } from "../lib/pastEdition";
 import { galleryOf } from "../lib/tourGallery";
+import { bannerOf } from "../lib/placeBanner";
 import { guFestivalDate, guOfficialLink, formatRange, festivalEndedThisYear, festivalFreshness } from "../lib/guFestival";
 import { whenWindow, overlaps, weekdaysIn, onlyOnWeekdays, spanDays, LONG_RUN_DAYS, type WhenKind } from "../lib/whenWindow";
 
@@ -301,19 +302,12 @@ export default function MonthlyFestivalPanel({
             // 위 정렬과 **같은 함수**를 쓴다 — 잣대가 둘이면 "사진 있다"고 위로
             // 올려 놓고 빈 카드를 그리는 일이 생긴다.
             const photoUrl = festivalPhoto(f);
+            // 사진이 없을 때만 AI 연출 이미지를 사용한다. PlacePhoto가 실제 사진을 우선하고
+            // AI 이미지에는 번역된 'AI 생성 이미지' 출처 칩을 붙인다.
+            const artUrl = photoUrl ? undefined : bannerOf(festivalPlace(f));
             const k = themeOf(f.name);
-            // 🖼️ **사진이 없는 축제는 카드를 작게 만든다** (사용자 지시 2026-09-04:
-            //    "카드도줄이고 공간 낭비하지마").
-            //
-            // 예전에는 사진이 없으면 그 자리에 계절 일러스트를 16:9로 꽉 채워 그렸다.
-            // 그런데 그림은 **그 축제에 대해 아무것도 말해 주지 않는다** — 손님이
-            // 화면을 훑다가 "사진이 없네"라고 읽는 자리를, 카드 높이의 절반을 써서
-            // 만들고 있었던 셈이다(사용자가 캡처로 짚었다). 80곳 중 24곳이 이렇다.
-            //
-            // 그래서 그림을 걷어내고, 대신 **왜 없는지 한 줄로 말한다**(아래
-            // .fc-nophoto). 계절은 위 표지에서 이미 크게 보여 주고 있으므로
-            // 카드에서는 작은 아이콘 하나로 충분하다.
-            const compact = !photoUrl;
+            // 실사진도 AI 연출 이미지도 없다면 종전처럼 공간을 낭비하지 않는 작은 카드.
+            const compact = !photoUrl && !artUrl;
             // 🏛️ **구청이 올린 올해 확정 일정.** 있으면 이 카드의 날짜 칸이 통째로 바뀐다.
             //    없으면(대부분) 지금까지와 똑같이 달만 보여 준다 — 지어내지 않는다.
             const sure = guFestivalDate(f.id);
@@ -334,7 +328,7 @@ export default function MonthlyFestivalPanel({
                 {ended && <p className="fc-ended-tag">⏳ {t.festivalEndedThisYearLabel}</p>}
                 {/* 🤍 저장 단추는 사진 위에 얹는다. 사진이 없는 작은 카드에서는
                     아래 fc-top 줄 끝에 작게 붙는다 — 자리가 하나뿐이라 헷갈리지 않는다. */}
-                {photoUrl && (
+                {(photoUrl || artUrl) && (
                   <div className="pr-photo-wrap">
                     <SaveButton place={f} className="save-btn save-btn--on-photo" />
                     <PlacePhoto place={festivalPlace(f)} />
