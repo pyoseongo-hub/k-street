@@ -1,5 +1,5 @@
 {
-  "받은날": "2026-12-15",
+  "받은날": "2026-12-16",
   "기간": {
     "부터": "2026-01-01",
     "까지": "2028-01-01"
@@ -5575,6 +5575,18 @@
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=408874"
     },
     {
+      "seq": "413344",
+      "title": "[휘경행복도서관] 2026년 연말 행사 「휘경 HAPPY WINTER」",
+      "start": "2026-12-01",
+      "end": "2026-12-20",
+      "place": "휘경행복도서관",
+      "area": "서울",
+      "sigungu": "동대문구",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/rdf/26/12/rdf_2026121121282365193.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=413344"
+    },
+    {
       "seq": "408458",
       "title": "2026 럭키칠곡 크리스마스 마켓",
       "start": "2026-12-01",
@@ -5837,6 +5849,18 @@
       "realm": "행사/축제",
       "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/15ee01446c384e9ba98d950542c78edf.jpg",
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=409714"
+    },
+    {
+      "seq": "413757",
+      "title": "‘국중박’ 현상의 진단과 미래",
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "place": "국립중앙박물관",
+      "area": "서울",
+      "sigungu": "용산구",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/fc399fbcd53145a59b4274df6b043477.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=413757"
     },
     {
       "seq": "409587",

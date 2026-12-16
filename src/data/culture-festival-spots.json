@@ -5225,6 +5225,19 @@
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=408877"
   },
   {
+    "id": "cf_413344",
+    "city": "seoul",
+    "gu": "동대문구",
+    "category": "festival",
+    "name": "[휘경행복도서관] 2026년 연말 행사 「휘경 HAPPY WINTER」",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 12,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=413344"
+  },
+  {
     "id": "cf_408458",
     "city": "gyeongbuk",
     "gu": "칠곡군",
@@ -5353,6 +5366,19 @@
     "endMonth": 12,
     "monthSource": "한국문화정보원 문화정보 창구",
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=409841"
+  },
+  {
+    "id": "cf_413757",
+    "city": "seoul",
+    "gu": "용산구",
+    "category": "festival",
+    "name": "‘국중박’ 현상의 진단과 미래",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 12,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=413757"
   },
   {
     "id": "cf_409587",
