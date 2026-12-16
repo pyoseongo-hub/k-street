@@ -897,7 +897,8 @@ ${
       ? `<br><span class="note">${esc(S.checkedOn(isoLabel(sure.fetchedAt, lang)))}</span>`
       : "";
     const mayChange = `<br><span class="note">${esc(S.datesMayChange)}</span>`;
-    return `<dt>${esc(S.when)}</dt><dd><strong>${esc(when)}</strong> — ${tail}${checked}${mayChange}</dd>`;
+    const hours = p.id === "tour_3439947" && sure.time ? ` · ${esc(sure.time)} KST` : "";
+    return `<dt>${esc(S.when)}</dt><dd><strong>${esc(when)}${hours}</strong> — ${tail}${checked}${mayChange}</dd>`;
   })()
 }
 ${
