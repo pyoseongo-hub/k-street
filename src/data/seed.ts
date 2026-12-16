@@ -715,6 +715,10 @@ export const FESTIVALS_FROM_MAIL: Place[] = [
   { id: id(), gu: "종로구", dong: "관철동", category: "festival", name: "제야의 종 타종행사", startMonth: 12, endMonth: 1, addr: "서울특별시 종로구 종로 54 보신각", note: "한 해의 마지막 밤, 보신각 종을 서른세 번 울려 새해를 맞는 서울의 대표 새해맞이", officialUrl: "https://www.seoul.go.kr/news/news_report.do?nttNo=449188", monthSource: "서울시 보도자료 — 2026.12.31 보신각", confirmed: true },
   //    · The GIFT: 크리스마스 소동 — 루틴(12-12 12시)이 찾았다. 예술의전당 공식 공지·보도자료 — 2026.11.28–12.31, 월요일 쉼, 무료 관람.
   { id: id(), gu: "서초구", dong: "서초동", category: "festival", name: "The GIFT: 크리스마스 소동 (예술의전당)", startMonth: 11, endMonth: 12, addr: "서울특별시 서초구 남부순환로 2406 예술의전당 음악광장·미술광장", note: "예술의전당 바깥 광장이 크리스마스 마을로 — 밤 조명, 산타 소원함, 주말 야외 공연", officialUrl: "https://www.sac.or.kr/site/main/board/pressrelease/319678", monthSource: "예술의전당 공지·보도자료 — 2026.11.28–12.31 (월요일 쉼)", confirmed: true },
+  // 🌃 **서울시 미디어아트 겨울 전시** (2026-12-16 루틴이 찾았다). 서울시 보도자료·서울문화포털이 같은 기간·장소·시간·무료. 서울라이트 광화문과 이어서 보는 동선이다.
+  { id: id(), gu: "종로구", dong: "세종로", category: "festival", name: "아뜰리에 광화 <스미는 빛>", startMonth: 12, endMonth: 3, addr: "서울특별시 종로구 세종대로 175 세종문화회관 외벽", note: "세종문화회관 외벽을 빛의 캔버스로 쓰는 야간 미디어파사드 전시 — 매일 저녁 야외 무료 관람, 서울라이트 광화문 연계 특별전도 함께 상영", officialUrl: "https://news.seoul.go.kr/culture/archives/535498", monthSource: "서울시 보도자료 · 서울문화포털 — 2026.12.1–2027.3.19, 매일 18:00–23:00, 무료", confirmed: true },
+  // 🏛️ **서울역사박물관 기증유물 특별전** (2026-12-16 루틴이 찾았다). 서울문화포털·서울시 12월 문화달력이 같은 기간·장소·무료·휴관일. ✋ 운영 시각은 두 자료가 갈려 적지 않았다.
+  { id: id(), gu: "종로구", category: "festival", name: "기증유물 특별전 《사대부본색 정원용》 (서울역사박물관)", startMonth: 12, endMonth: 3, addr: "서울특별시 종로구 새문안로 55 서울역사박물관 1층 기획전시실", note: "서울역사박물관이 여는 기증유물 특별전 — 무료 관람, 월요일과 1월 1일은 쉼", officialUrl: "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160324&menuNo=200009", monthSource: "서울문화포털 · 서울시 12월 문화달력 — 2026.12.18–2027.3.28, 무료, 월요일·1월 1일 휴관", confirmed: true },
 ];
 
 /**
