@@ -32,6 +32,7 @@ export const 있는배너: ReadonlySet<string> = new Set<배너갈래>([
   "festival-day-1",
   "festival-day-2",
   "festival-day-3",
+  "festival-night",
   // 🍁 단풍길 104곳. 앞쪽 커플의 발·손이 흐릿하게 뭉개진 자리가 있는데
   //    사장님이 보고 *"확대해도 발 정상이야 손이 오히려 이상하지 그냥써"* 로 정하셨다
   //    (2026-10-18). 카드 크기(300x200)에서는 사람이 쌀알만 해 안 보인다.
@@ -77,8 +78,22 @@ export function 배너갈래고르기(p: Place): 배너갈래 | undefined {
   return undefined;
 }
 
-/** 카드에 띄울 그림 주소. 아직 그림이 안 들어온 갈래면 undefined. */
+/** 실사진이 없는 12월 행사에만 쓰는 개별 AI 연출 이미지. 실사진이 생기면 PlacePhoto가 실사진을 우선한다. */
+const 행사전용배너: Readonly<Record<string, string>> = {
+  "서울라이트 DDP 겨울": "event-ddp-winter",
+  "롯데타운 크리스마스 마켓": "event-lotte-market",
+  "제야의 종 타종행사": "event-bell-ringing",
+  "The GIFT: 크리스마스 소동 (예술의전당)": "event-the-gift",
+  "서울윈터페스티벌": "event-winter-festival",
+  "서울콘": "event-seoulcon",
+  "2027 카운트다운": "event-countdown-2027",
+  "커튼 콜 가든 겨울시즌": "event-curtain-garden",
+};
+
+/** 카드에 띄울 AI 연출 이미지 주소. 실제 행사 사진이 아니므로 표시 화면에서 AI 라벨을 붙인다. */
 export function bannerOf(p: Place): string | undefined {
+  if (p.category === "festival" && 행사전용배너[p.name])
+    return `/images/banner/${행사전용배너[p.name]}.jpg`;
   const 갈래 = 배너갈래고르기(p);
   return 갈래 && 있는배너.has(갈래) ? `/images/banner/${갈래}.jpg` : undefined;
 }
