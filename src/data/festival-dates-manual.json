@@ -59,6 +59,25 @@
     "    근거 주소를 함께 적어 손님이 직접 확인할 수 있게 한다."
   ],
   "곳": {
+    "tour_3439947": {
+      "start": "2026-12-03",
+      "end": "2026-12-27",
+      "title": "2026 강남 미디어 윈터페스타",
+      "gu": "강남구",
+      "place": "삼성역 5번 출구·코엑스 일대",
+      "time": "12:00–22:00",
+      "org": "강남구",
+      "orgLink": "https://english.visitseoul.net/events/2026Gangnam-Eyes-Media-Winter-Festa/ENPm1s2m9",
+      "page": "https://english.visitseoul.net/events/2026Gangnam-Eyes-Media-Winter-Festa/ENPm1s2m9",
+      "source": "강남구 공지 · 서울관광재단 Visit Seoul",
+      "fetchedAt": "2026-12-16",
+      "고정": true,
+      "근거": [
+        "https://english.visitseoul.net/events/2026Gangnam-Eyes-Media-Winter-Festa/ENPm1s2m9",
+        "https://www.gangnam.go.kr/board/B_000031/1075661/view.do?mid=ID01_0313"
+      ],
+      "메모": "무료 야외 행사. 12:00–22:00은 축제 운영 시간이며, 미디어 상영 시간과 다르다."
+    },
     "fs_351": {
       "start": "2026-12-29",
       "end": "2027-01-01",
