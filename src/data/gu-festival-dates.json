@@ -1,6 +1,6 @@
 {
  "설명": "구청·구 문화재단이 서울시 문화포털에 직접 올린 축제 확정 날짜. scripts/fetch-gu-festival-dates.ts 가 받는다. 손으로 고치지 말 것.",
- "받은날": "2026-12-15",
+ "받은날": "2026-12-16",
  "곳": {
   "ks_5i": {
    "start": "2026-12-18",
@@ -16,7 +16,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159961&menuNo=200010",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-15"
+   "fetchedAt": "2026-12-16"
   },
   "ks_5h": {
    "start": "2026-12-11",
@@ -32,7 +32,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159958&menuNo=200013",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-15"
+   "fetchedAt": "2026-12-16"
   },
   "tour_3035607": {
    "start": "2026-12-11",
@@ -48,7 +48,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159960&menuNo=200013",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-15"
+   "fetchedAt": "2026-12-16"
   },
   "tour_3073454": {
    "start": "2026-12-11",
@@ -64,7 +64,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160015&menuNo=200010",
    "registered": "2026-10-27",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-15"
+   "fetchedAt": "2026-12-16"
   },
   "ks_5j": {
    "start": "2026-12-17",
@@ -80,7 +80,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160365&menuNo=200009",
    "registered": "2026-11-27",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-15"
+   "fetchedAt": "2026-12-16"
   },
   "ks_5n": {
    "start": "2026-12-31",
@@ -96,7 +96,23 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160382&menuNo=200010",
    "registered": "2026-11-30",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-15"
+   "fetchedAt": "2026-12-16"
+  },
+  "ks_5q": {
+   "start": "2026-12-18",
+   "end": "2027-03-28",
+   "title": "[서울역사박물관] 기증유물 특별전 《사대부본색 정원용》",
+   "gu": "종로구",
+   "place": "서울역사박물관 1층 기획전시실",
+   "lat": 37.570507525011855,
+   "lng": 126.97052372473162,
+   "time": "화,수,금,토,일  9:00~21:00 (입장마감 : 20:30)  목요일  9:00~18:00 (입장마감 : 17:30)",
+   "org": "서울역사박물관",
+   "orgLink": "https://museum.seoul.go.kr/www/board/NR_boardView.do?sortName=&q_listType=THUMBNAIL&searchVal=&bbsCd=1002&endDt=&searchKey=TITLE___1002&sso=ok&regPwd=N&museumCd=&pageType=&sortOrder=&q_exhSttus=next&startDt=&currentPage=&seq=20261130195341129&ctgCd=&showSummaryYn=N",
+   "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160324&menuNo=200009",
+   "registered": "2026-11-25",
+   "source": "seoul-culture-portal",
+   "fetchedAt": "2026-12-16"
   }
  }
 }
