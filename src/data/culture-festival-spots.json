@@ -5407,6 +5407,19 @@
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=413475"
   },
   {
+    "id": "cf_413844",
+    "city": "seoul",
+    "gu": "중구",
+    "category": "festival",
+    "name": "제1회 서울 액터스 나이트",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 12,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=413844"
+  },
+  {
     "id": "cf_413351",
     "city": "seoul",
     "gu": "중구",

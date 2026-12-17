@@ -1,5 +1,5 @@
 {
-  "받은날": "2026-12-16",
+  "받은날": "2026-12-17",
   "기간": {
     "부터": "2026-01-01",
     "까지": "2028-01-01"
@@ -5885,6 +5885,18 @@
       "realm": "행사/축제",
       "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/fad877b5f82042c7b11744d816a3c2bf.png",
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=413475"
+    },
+    {
+      "seq": "413844",
+      "title": "제1회 서울 액터스 나이트",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "place": "서울영화센터 7층, 충무로영상센터 오!재미동, 충무아트센터 충무씨네마",
+      "area": "서울",
+      "sigungu": "중구",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/5a2a4d25935644f7bbb9c82c568a88cb.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=413844"
     },
     {
       "seq": "413351",
