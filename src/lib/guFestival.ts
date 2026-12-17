@@ -139,9 +139,16 @@ function todayYmd(): string {
  */
 export function festivalEndedThisYear(id: string): { end: string; page?: string } | undefined {
   const 올해 = String(new Date().getFullYear());
+  // 🚨 **올해 확정 날짜가 아직 안 끝났으면 끝난 축제가 아니다** (2026-12-17).
+  //    펀서울 수집기를 고쳐 **작년 회차 쪽**(2025 서울빛초롱축제 ~2026.1.18, 2025-2026 서울광장 스케이트장
+  //    ~2026.2.8, 2025 제야의 종 ~2026.1.1)이 제대로 「끝남」 목록에 들어왔다. 그런데 이 함수가
+  //    「끝난 해가 올해」만 보고 있어서, 12월에 막 열린 올해 회차에도 「올해는 끝났어요」가 붙었다.
+  //    지금 열려 있거나 앞으로 열릴 확정 날짜가 있으면 그게 이긴다.
+  if (guFestivalDate(id)) return undefined;
+  // 📆 **시작도 올해여야 「올해 회차」다.** 작년 12월에 시작해 올해 1~2월에 끝난 회차는 올해 것이 아니다.
   const 끝났나 = (start: string, end?: string) => {
     const e = end ?? start;
-    return e.slice(0, 4) === 올해 && e < todayYmd() ? e : undefined;
+    return start.slice(0, 4) === 올해 && e.slice(0, 4) === 올해 && e < todayYmd() ? e : undefined;
   };
   // ① **우리가 아는 확정 날짜가 이미 지났으면 끝난 것이다** (2026-10-10에 넓혔다).
   //    처음엔 펀서울의 「지난 회차」만 봤는데, 그러면 사람이 손으로 확인해 적은
