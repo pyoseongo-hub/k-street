@@ -2,18 +2,6 @@
  "설명": "펀서울(festival.seoul.go.kr)에 서울시가 올려 둔 축제 기간. scripts/fetch-funseoul-dates.ts 가 받는다. 손으로 고치지 말 것 — 손으로 적을 것은 src/data/festival-dates-manual.json 에 적는다.",
  "받은날": "2026-12-17",
  "곳": {
-  "ks_5i": {
-   "start": "2026-12-18",
-   "end": "2027-02-09",
-   "title": "'26~'27 서울 온 아이스(서울광장 스케이트장)",
-   "gu": "중구",
-   "place": "서울광장",
-   "org": "서울시청 (펀서울)",
-   "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=355",
-   "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=355",
-   "source": "funseoul",
-   "fetchedAt": "2026-12-17"
-  },
   "ks_5h": {
    "start": "2026-12-11",
    "end": "2027-01-31",
@@ -23,6 +11,18 @@
    "org": "서울시청 (펀서울)",
    "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=983",
    "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=983",
+   "source": "funseoul",
+   "fetchedAt": "2026-12-17"
+  },
+  "ks_5i": {
+   "start": "2026-12-18",
+   "end": "2027-02-09",
+   "title": "'26~'27 서울 온 아이스(서울광장 스케이트장)",
+   "gu": "중구",
+   "place": "서울광장",
+   "org": "서울시청 (펀서울)",
+   "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=355",
+   "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=355",
    "source": "funseoul",
    "fetchedAt": "2026-12-17"
   },
@@ -59,6 +59,30 @@
    "org": "서울시청 (펀서울)",
    "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=1005",
    "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=1005",
+   "source": "funseoul",
+   "fetchedAt": "2026-12-17"
+  },
+  "ks_5v": {
+   "start": "2026-12-18",
+   "end": "2026-12-27",
+   "title": "2026 한강플플 크리스마스 캔디케인",
+   "gu": "영등포구",
+   "place": "뚝섬한강공원 한강플플",
+   "org": "서울시청 (펀서울)",
+   "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=994",
+   "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=994",
+   "source": "funseoul",
+   "fetchedAt": "2026-12-17"
+  },
+  "ks_5w": {
+   "start": "2026-12-11",
+   "end": "2027-01-10",
+   "title": "서로잇다 온기마켓",
+   "gu": "종로구",
+   "place": "의정부지 (서울시 종로구 세종로 76-14번지 일원)",
+   "org": "서울시청 (펀서울)",
+   "orgLink": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=998",
+   "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=998",
    "source": "funseoul",
    "fetchedAt": "2026-12-17"
   },
