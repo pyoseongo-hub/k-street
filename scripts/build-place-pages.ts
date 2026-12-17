@@ -1293,17 +1293,46 @@ const GU_LIST = [...byGu.keys()].sort((a, b) => guEn(a).localeCompare(guEn(b)));
 //    달별 묶음은 「올해 그 달에 열린다」고 **약속하는 자리**라, 우리가 확인 못 한
 //    것을 여기 올리면 손님이 헛걸음한다. 곳 페이지에는 그대로 남기되(아는 사실이니까)
 //    거기서는 「2025년 회차 기록」이라고 밝힌다.
+/**
+ * 🗓️ **그 달에 걸치는 행사인가** (2026-12-18, 사장님이 영어 12월·1월 달력에서 짚었다).
+ *
+ * 🐞 예전 비교는 `startMonth <= m <= endMonth` 뿐이라 **해를 넘기는 행사(12월→1월, 12월→3월)는
+ *    start > end 라 어느 달에도 안 걸렸다.** 서울광장 스케이트장(12→2)·서울빛초롱축제(12→1)·
+ *    서울윈터페스티벌·제야의 종·아뜰리에 광화가 12월·1월 달력에서 통째로 빠졌다.
+ *    앱 화면(MonthlyFestivalPanel.opensIn)은 이미 해 넘김을 알고 있었다 — 두 곳의 잣대가 갈려 있었다.
+ *
+ * 🏛️ **확정 날짜가 있으면 그 기간이 달 범위보다 앞선 사실이다.** 광화문 마켓은 관광공사 자료의
+ *    달이 작년 것(12→12)이라 올해 확정 기간(12.11–1.10)과 어긋나 1월에서 빠졌다.
+ *    확정 기간이 걸친 달을 쓰고, 없으면 해 넘김을 아는 달 범위를 쓴다.
+ *    (guFestivalDate 는 이미 끝난 회차를 돌려주지 않으므로 그때는 달 범위로 돌아간다.)
+ */
+function coversMonth(p: Place, m: number): boolean {
+  if (p.startMonth == null) return false;
+  const sure = guFestivalDate(p.id);
+  if (sure) {
+    const [sy, sm] = sure.start.split("-").map(Number);
+    const [ey, em] = (sure.end ?? sure.start).split("-").map(Number);
+    const span = (ey - sy) * 12 + (em - sm);
+    if (span >= 0 && span < 12) return (m - sm + 12) % 12 <= span;
+  }
+  const end = p.endMonth ?? p.startMonth;
+  return end < p.startMonth ? m >= p.startMonth || m <= end : m >= p.startMonth && m <= end;
+}
 const festivalsIn = (m: number) =>
-  ALL.filter(
-    (p) =>
-      p.startMonth != null &&
-      m >= p.startMonth &&
-      m <= (p.endMonth ?? p.startMonth) &&
-      !pastEditionYear(p.name)
-  ).sort(
+  ALL.filter((p) => coversMonth(p, m) && !pastEditionYear(p.name)).sort(
     (a, b) => guEn(a.gu).localeCompare(guEn(b.gu)) || translateText(a.name, "en").localeCompare(translateText(b.name, "en"))
   );
 const MONTHS_WITH = [...Array(12).keys()].map((i) => i + 1).filter((m) => festivalsIn(m).length);
+
+// 🧨 **해를 넘기는 행사가 달 묶음에서 다시 빠지면 배포를 멈춘다** (2026-12-18).
+//    확정 날짜가 없는 행사는 달 범위로 가므로, 시작 달과 끝 달 묶음에 **둘 다** 있어야 한다.
+for (const p of ALL) {
+  if (p.startMonth == null || p.endMonth == null || p.endMonth >= p.startMonth) continue;
+  if (pastEditionYear(p.name) || guFestivalDate(p.id)) continue;
+  for (const m of [p.startMonth, p.endMonth]) {
+    if (!festivalsIn(m).includes(p)) throw new Error(`달 묶음에서 빠졌다: ${p.name} (${p.startMonth}→${p.endMonth}월) 가 ${m}월 묶음에 없다`);
+  }
+}
 
 const hubs: { path: string; lang: Language; html: string }[] = [];
 
