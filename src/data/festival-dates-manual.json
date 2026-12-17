@@ -629,10 +629,10 @@
       "gu": "광진구",
       "place": "뚝섬한강공원 한강플플(자벌레) & 청담대교 하부",
       "org": "서울시 미래한강본부",
-      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=316",
-      "source": "펀서울 festacode=316 · 한강공원 누리집 — 루틴이 찾아 반영",
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=415",
+      "source": "펀서울 festacode=415 · 한강공원 누리집 — 루틴이 찾아 반영(2026-12-17 링크를 316→415 로 바로잡음: 316 은 작년 회차 쪽)",
       "근거": [
-        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=316",
+        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=415",
         "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=495&mid=538",
         "https://www.seoul.go.kr/festa/hangang/files/2026/12/6b11003c9b6147.13695143.pdf"
       ],
@@ -721,6 +721,77 @@
       ],
       "메모": "🔎 「행사 수집·보고」 루틴(12-12 12시)이 찾았다. 무료 관람, 매주 월요일 쉼. 야외 공연은 12/5·12·19·25·26 — 라인업이 아직 안 나와 적지 않았다.",
       "fetchedAt": "2026-12-12"
+    },
+    "ks_5p": {
+      "start": "2026-12-01",
+      "end": "2027-03-19",
+      "title": "2026 아뜰리에 광화 네 번째 전시 [스미는 빛]",
+      "gu": "종로구",
+      "place": "세종문화회관 외벽 미디어파사드",
+      "org": "서울특별시 도시경관담당관",
+      "time": "매일 18:00~23:00",
+      "page": "https://news.seoul.go.kr/culture/archives/535498",
+      "source": "서울시 보도자료·서울문화포털 — 루틴이 찾아 반영",
+      "근거": [
+        "https://news.seoul.go.kr/culture/archives/535498",
+        "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160412&menuNo=200009",
+        "https://mediahub.seoul.go.kr/archives/2020202"
+      ],
+      "메모": "🔎 「행사 수집·보고」 루틴이 찾았다(12-16). 문화포털 제목이 「2026 아뜰리에 광화 네 번째 전시 [스미는 빛]」이라 우리 이름과 안 맞아 날짜가 안 붙었다 — 여기 적는다. 무료 야외 관람.",
+      "fetchedAt": "2026-12-17"
+    },
+    "ks_5r": {
+      "start": "2026-12-16",
+      "end": "2027-02-21",
+      "title": "빚음, 이음: 손이 지나간 자리",
+      "gu": "은평구",
+      "place": "삼각산금암미술관",
+      "org": "삼각산금암미술관",
+      "time": "10:00~18:00",
+      "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160433&menuNo=200009",
+      "source": "서울문화포털 — 루틴이 찾아 반영",
+      "근거": [
+        "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160433&menuNo=200009",
+        "https://museum.ep.go.kr/experience/artgallery.asp"
+      ],
+      "메모": "🔎 「행사 수집·보고」 루틴이 찾았다(12-17). 무료, 월요일·1월 1일 휴관.",
+      "fetchedAt": "2026-12-17"
+    },
+    "ks_5s": {
+      "start": "2026-12-19",
+      "end": "2026-12-27",
+      "title": "봄ON한강 - 2026 겨울 한강페스티벌",
+      "gu": "영등포구",
+      "place": "여의도한강공원 이벤트 광장 일대",
+      "org": "서울시 미래한강본부",
+      "time": "13:00~20:00",
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=1004",
+      "source": "서울시 미래한강본부·펀서울 festacode=1004 — 루틴이 찾아 반영",
+      "근거": [
+        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=1004",
+        "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=496&mid=538",
+        "https://mediahub.seoul.go.kr/archives/2020324"
+      ],
+      "메모": "🔎 「행사 수집·보고」 루틴이 찾았다(12-17). 무료·예약 없음, 체험은 현장 선착순.",
+      "fetchedAt": "2026-12-17"
+    },
+    "ks_5t": {
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "title": "한강바람축제 -2026 겨울 한강페스티벌",
+      "gu": "영등포구",
+      "place": "여의도한강공원 한강버스 선착장 옆",
+      "org": "서울시 미래한강본부",
+      "time": "13:00~18:00",
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=1005",
+      "source": "서울시 미래한강본부·펀서울 festacode=1005 — 루틴이 찾아 반영",
+      "근거": [
+        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=1005",
+        "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=499&mid=538",
+        "https://mediahub.seoul.go.kr/archives/2020324"
+      ],
+      "메모": "🔎 「행사 수집·보고」 루틴이 찾았다(12-17). 연 만들기 무료·사전예약(12.22 17:00 마감), 현장 참여는 잔여분에 한함.",
+      "fetchedAt": "2026-12-17"
     }
   }
 }
