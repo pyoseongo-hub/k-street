@@ -25,8 +25,8 @@
 //      다듬기(key)를 쓴다 — 잣대가 둘이면 반쪽 적용이 생긴다.
 //   ② **지난 회차는 안 받는다.** 펀서울에는 작년 회차 페이지가 그대로 남아 있다
 //      (festacode=578 이 「2025 서울숲재즈페스티벌」이다). 끝난 것은 버린다.
-//   ③ **한 쪽에 기간이 여러 개면 안 받는다.** 「축제 히스토리」에 예전 회차가
-//      같이 실린 쪽이 있다. 어느 것이 올해 것인지 기계가 못 가르면 사람에게 넘긴다.
+//   ③ **그 쪽 자신의 기간만 읽는다.** 「축제 히스토리」에는 같은 계열의 다른 축제가
+//      이름·기간과 함께 실려 있다 — 그걸 읽으면 남의 날짜가 붙는다(2026-12-17에 고쳤다).
 //   ④ 받은 것은 **구가 다르면 적어서 사람이 보게 한다.** 깨는 패로는 쓰지 않는다
 //      (한강 축제는 해마다 구가 바뀐다 — guFestival.ts 주석 참고).
 //
@@ -47,8 +47,8 @@ const arg = (name: string, fallback: number) => {
   const hit = process.argv.find((a) => a.startsWith(`--${name}=`));
   return hit ? Number(hit.split("=")[1]) : fallback;
 };
-/** 지금까지 본 가장 큰 festacode 는 753 이다. 넉넉히 둔다. */
-const MAX = arg("max", 900);
+/** 지금까지 본 가장 큰 festacode 는 1005 다(2026-12-17). 넉넉히 둔다 — 900 에서 끊었더니 987·1004·1005 를 못 봤다. */
+const MAX = arg("max", 1200);
 /** 한 번에 몇 쪽을 받나. 서울시 서버를 때리지 않게 적게 둔다. */
 const LANES = arg("lanes", 5);
 
@@ -71,6 +71,22 @@ function key(name: string): string {
     .toLowerCase();
 }
 
+/**
+ * 🔎 **느슨한 대조용 이름.** key() 와 달리 **괄호 안의 글자를 지우지 않는다.**
+ *    「'26~'27 서울 온 아이스(서울광장 스케이트장)」처럼 우리 이름이 괄호 안에 들어 있는 쪽을 찾는다.
+ *    key() 로 꼭 맞은 것이 있으면 이건 쓰지 않는다 — 아래 맞춰 보는 자리 참고.
+ */
+function keyFull(name: string): string {
+  return name
+    .normalize("NFC")
+    .replace(/\[[^\]]*\]/g, " ")
+    .replace(/[()]/g, " ")
+    .replace(/\b(19|20)\d{2}\b/g, " ")
+    .replace(/제\s*\d+\s*회/g, " ")
+    .replace(/[^0-9A-Za-z가-힣]/g, "")
+    .toLowerCase();
+}
+
 interface Found {
   code: number;
   title: string;
@@ -80,69 +96,71 @@ interface Found {
   place?: string;
 }
 
-const DATE_LINE = /^(\d{4}-\d{2}-\d{2})(?:\s*~\s*(\d{4}-\d{2}-\d{2}))?$/;
+/** 「(예정) 2026-12-31 ~ 2026-12-31」처럼 예정 표시가 붙은 쪽도 있다 — 쪽이 스스로 적은 기간이다. */
+const DATE_LINE = /^(?:\(예정\)\s*)?(\d{4}-\d{2}-\d{2})(?:\s*~\s*(\d{4}-\d{2}-\d{2}))?$/;
 
 /**
  * 한 쪽에서 「이름 · 기간 · 구 · 장소」를 캐낸다.
  *
- * 글로 바꾸면 이런 꼴이 된다 —
- *   문화/예술
- *   종로구
- *   제19회 K-Ballet World (서울국제발레축제)
- *   기간
- *   2026-08-25 ~ 2026-10-01
- *   장소 아르코예술극장, 서울아트센터 도암홀
+ * 🚨 **그 쪽 자신의 기간만 읽는다** (2026-12-17에 고쳤다).
+ *    예전에는 쪽 전체에서 「기간」 줄을 다 모았다. 그런데 낱장 아래쪽 「축제 히스토리」에는
+ *    **같은 계열의 다른 축제**(예: 한강페스티벌 가을·겨울, 봄ON한강, 한강플플 …)가 이름·기간과
+ *    함께 줄줄이 실려 있다. 그걸 이 쪽의 것으로 읽어 → 쪽 번호는 A 인데 이름·날짜는 B 인 기록이 생겼다.
+ *      · 로맨틱한강 2026 → 쪽 316(작년 회차)으로 연결, 실제 올해 쪽은 415
+ *      · 커튼 콜 가든 → 쪽 609(전혀 다른 행사)로 연결, 실제 올해 쪽은 987
+ *      · 한강바람축제 → 쪽 348 등으로 15번 연결, 실제 쪽은 1005
+ *    날짜는 맞아도 **공식 링크가 엉뚱한 쪽**으로 갔다.
  *
- * 그래서 「기간」이라고만 적힌 줄을 찾아 **그 다음 줄**에서 날짜를, **그 앞 줄**에서
- * 이름을 읽는다. 자리 이름(class)에 기대지 않는다 — 그건 서울시가 화면을 고치면 깨진다.
+ * 글로 바꾸면 이런 꼴이다 —
+ *   문화/예술                   ← 갈래
+ *   영등포구                    ← 구
+ *   한강바람축제 -2026 겨울 한강페스티벌   ← 이름
+ *   2026-12-26 ~ 2026-12-27     ← **머리말 기간**
+ *   여의도한강공원 한강버스 선착장 옆       ← 장소
+ *   홈페이지 / 예약하기 / 관심 있어요 / 축제 안내 / 세부정보
+ *   기간 / 2026-12-26 ~ 2026-12-27        ← **세부정보 기간**
+ *   …
+ *   축제 히스토리                ← 🚫 여기서부터는 남의 축제다. 읽지 않는다.
+ *
+ * 그래서 「축제 히스토리」 앞에서 첫 「기간」 줄을 찾고, 그 앞의 **머리말 기간 줄**에서
+ * 이름(그 윗줄)·구(그 윗윗줄)·장소(아랫줄)를 읽는다. 머리말과 세부정보의 기간이
+ * 서로 다르면 못 믿는다 — 사람에게 넘긴다. 자리 이름(class)에는 기대지 않는다.
  */
 function parse(code: number, html: string): { ok?: Found; ended?: Found; why?: string } {
   const lines = htmlToText(html).split("\n").map((l) => l.trim());
-  const blocks: Found[] = [];
-  for (let i = 0; i < lines.length; i++) {
-    if (lines[i] !== "기간") continue;
-    const m = DATE_LINE.exec(lines[i + 1] ?? "");
-    if (!m) continue;
-    // 🐞 **「기간」 바로 앞 줄이 이름이 아닐 때가 있다** (2026-10-09에 잡았다).
-    //    사장님이 festacode=542 를 보여 줘서 알았다. 그 쪽의 글 순서는 이렇다 —
-    //      도봉구 / 제15회 도봉한글잔치 / 2026-10-09 ~ 2026-10-09 / 방학동 원당샘공원 /
-    //      홈페이지 / 관심 있어요 / 축제 안내 / **세부정보** / 기간 / 2026-10-09 ~ …
-    //    즉 「기간」 앞 줄이 **「세부정보」**다. 이름을 「세부정보」로 읽어 버렸고,
-    //    그래서 우리 「도봉한글잔치」와 영영 안 맞았다 — **조용히.**
-    //    → 자리 이름 같은 줄은 넘기고 **이름처럼 생긴 줄**까지 거슬러 올라간다.
-    const 자리말 = new Set([
-      "세부정보", "축제 안내", "기간", "시간", "장소", "대상", "요금", "문의",
-      "홈페이지", "관심 있어요", "축제 검색", "상세정보", "첨부파일", "주최", "주관",
-    ]);
-    let t = i - 1;
-    while (t >= 0 && (!lines[t] || 자리말.has(lines[t]) || DATE_LINE.test(lines[t]))) t--;
-    if (i - t > 8) continue; // 너무 멀면 엉뚱한 줄이다 — 지어내지 않는다
-    const title = (lines[t] ?? "").trim();
-    if (!title || title.length > 80) continue;
-    const before = (lines[t - 1] ?? "").trim();
-    const gu = /^[가-힣]{1,4}[구군]$/.test(before) ? before : undefined;
-    const placeLine = lines.slice(i + 2, i + 5).find((l) => l.startsWith("장소"));
-    blocks.push({
-      code,
-      title,
-      start: m[1],
-      ...(m[2] && m[2] !== m[1] ? { end: m[2] } : {}),
-      ...(gu ? { gu } : {}),
-      ...(placeLine ? { place: placeLine.replace(/^장소\s*/, "").trim().slice(0, 120) } : {}),
-    });
+  const cut = lines.findIndex((l) => l === "축제 히스토리");
+  const limit = cut === -1 ? lines.length : cut;
+  let i = -1;
+  for (let k = 0; k < limit; k++) {
+    if (lines[k] === "기간" && DATE_LINE.test(lines[k + 1] ?? "")) { i = k; break; }
   }
-  if (!blocks.length) return { why: "기간이 없다" };
+  if (i < 0) return { why: "기간이 없다" };
+  const m = DATE_LINE.exec(lines[i + 1])!;
+  let hd = -1;
+  for (let k = i - 1; k >= Math.max(0, i - 14); k--) {
+    if (DATE_LINE.test(lines[k])) { hd = k; break; }
+  }
+  if (hd < 1) return { why: "머리말 기간을 못 찾는다" };
+  const hm = DATE_LINE.exec(lines[hd])!;
+  if (hm[1] !== m[1] || (hm[2] ?? hm[1]) !== (m[2] ?? m[1])) return { why: "머리말과 세부정보의 기간이 다르다" };
+  const title = (lines[hd - 1] ?? "").trim();
+  if (!title || title.length > 80) return { why: "이름을 못 찾는다" };
+  const before = (lines[hd - 2] ?? "").trim();
+  const gu = /^[가-힣]{1,4}[구군]$/.test(before) ? before : undefined;
+  const placeLine = (lines[hd + 1] ?? "").trim();
+  const place = placeLine && placeLine !== "홈페이지" && !placeLine.startsWith("예약") ? placeLine.slice(0, 120) : undefined;
+  const block: Found = {
+    code,
+    title,
+    start: m[1],
+    ...(m[2] && m[2] !== m[1] ? { end: m[2] } : {}),
+    ...(gu ? { gu } : {}),
+    ...(place ? { place } : {}),
+  };
   // ⏳ 끝난 회차는 **날짜로는** 안 쓴다 — 작년 페이지가 그대로 남아 있다.
-  //    🚨 다만 **버리지는 않는다** (2026-10-09에 고쳤다). 사장님이 festacode=542 를
-  //       보여 줬다 — 「제15회 도봉한글잔치 2026-10-09 하루」. **어제 끝난 축제**다.
-  //       그런데 우리 앱은 그 축제를 아직 「10월 축제」로 띄우면서 날짜는 비워 뒀다.
-  //       끝난 것을 **알고 있었는데 버렸기 때문**이다. 손님이 헛걸음하는 쪽이 더 나쁘다.
-  const live = blocks.filter((b) => (b.end ?? b.start) >= TODAY);
-  if (!live.length) return { ended: blocks[blocks.length - 1], why: `지난 회차 (${blocks[0].start})` };
-  // 🚨 올해 것이 여럿이면 기계가 못 가른다 → 사람에게 넘긴다.
-  const uniq = new Map(live.map((b) => [`${b.title}|${b.start}|${b.end ?? ""}`, b]));
-  if (uniq.size > 1) return { why: `기간이 ${uniq.size}개라 못 가른다` };
-  return { ok: [...uniq.values()][0] };
+  //    🚨 다만 **버리지는 않는다** (2026-10-09). 「끝났다」는 사실로 쓴다(festival-ended).
+  if ((block.end ?? block.start) < TODAY) return { ended: block, why: `지난 회차 (${block.start})` };
+  return { ok: block };
 }
 
 // ── 받아 온다 ────────────────────────────────────────────────────────────
@@ -164,21 +182,24 @@ let empty = 0;
  */
 const emptyCodes: number[] = [];
 const broke: string[] = [];
+/** 🧱 못 받았거나 못 읽은 쪽 번호 — 어제 저장한 날짜를 **이 쪽들 것만** 그대로 둔다(맨 아래 합치는 자리). */
+const brokeCodes = new Set<number>();
 
 async function one(code: number) {
   try {
     const r = await fetchHtml(URL_OF(code), { timeoutMs: 20000 });
-    if (r.status !== 200) { broke.push(`${code} → HTTP ${r.status}`); return; }
+    if (r.status !== 200) { broke.push(`${code} → HTTP ${r.status}`); brokeCodes.add(code); return; }
     got++;
     const { ok, ended, why } = parse(code, r.html);
     if (ok) found.push(ok);
     else if (ended) endedList.push(ended);
     else if (why === "기간이 없다") { empty++; emptyCodes.push(code); }
-    else if (why?.startsWith("기간이")) broke.push(`${code} → ${why}`);
+    else if (why) { broke.push(`${code} → ${why}`); brokeCodes.add(code); }
   } catch (e) {
     // 🚨 왜 멈추지 않나 — 900쪽 중 한 쪽이 느린 것으로 전체를 버릴 이유가 없다.
     //    다만 **몇 개가 깨졌는지는 끝에 적는다.** 조용히 넘기지 않는다.
     broke.push(`${code} → ${(e as Error)?.message ?? "알 수 없는 오류"}`);
+    brokeCodes.add(code);
   }
 }
 
@@ -194,6 +215,7 @@ console.log(
 
 // ── 🔁 **기간 없던 쪽을 한 쪽씩 천천히 다시 본다** ─────────────────────────
 let 되살림 = 0;
+const stillEmpty = new Set(emptyCodes);
 if (emptyCodes.length) {
   console.log(`\n🔁 기간 없던 쪽 ${emptyCodes.length}개를 한 쪽씩 다시 두드린다 (0.8초 간격)`);
   for (const code of emptyCodes) {
@@ -202,13 +224,14 @@ if (emptyCodes.length) {
       const r = await fetchHtml(URL_OF(code), { timeoutMs: 20000 });
       if (r.status !== 200) continue;
       const { ok, ended } = parse(code, r.html);
-      if (ok) { found.push(ok); 되살림++; }
-      else if (ended) { endedList.push(ended); 되살림++; }
+      if (ok) { found.push(ok); 되살림++; stillEmpty.delete(code); }
+      else if (ended) { endedList.push(ended); 되살림++; stillEmpty.delete(code); }
     } catch {
       // 두 번째도 안 되면 정말 못 받는 쪽이다 — 조용히 넘기되 숫자로 남는다
     }
   }
   empty -= 되살림;
+  for (const c of stillEmpty) brokeCodes.add(c);
   console.log(`   ↳ 다시 받아 ${되살림}곳을 되살렸다 · 정말 기간 없는 쪽 ${empty}개`);
 }
 if (broke.length) {
@@ -261,12 +284,31 @@ for (const f of ALL_FESTIVALS) {
       (byKey.get(k) ?? []).map((c) => [`${c.start}|${c.end ?? ""}|${c.gu ?? ""}`, c]),
     ).values(),
   ];
-  const exact =
+  const strict =
     cands.length === 1
       ? cands[0]
       : cands.filter((c) => c.gu === f.gu).length === 1
         ? cands.find((c) => c.gu === f.gu)
         : undefined;
+  // 🔎 **우리 이름이 펀서울 이름 안에 통째로 들어 있으면 받는다** (2026-12-17).
+  //    「서울광장 스케이트장」 ⊂ 「'26~'27 서울 온 아이스(서울광장 스케이트장)」,
+  //    「한강바람축제」 ⊂ 「한강바람축제 -2026 겨울 한강페스티벌」 — 꼭 맞는 이름이 없어서
+  //    날짜가 안 붙던 것들이다. 그래도 **지어내지 않는다**: ① 우리 이름이 6글자 이상이고
+  //    ② 꼭 맞는 후보가 하나도 없으며 ③ 구가 같거나 한쪽이 비었고 ④ 후보가 **딱 하나**일 때만.
+  const loose =
+    !strict && cands.length === 0 && k.length >= 6
+      ? (() => {
+          const hit = [
+            ...new Map(
+              found
+                .filter((c) => keyFull(c.title).includes(k) && (!c.gu || c.gu === f.gu))
+                .map((c) => [`${c.start}|${c.end ?? ""}|${c.gu ?? ""}`, c]),
+            ).values(),
+          ];
+          return hit.length === 1 ? hit[0] : undefined;
+        })()
+      : undefined;
+  const exact = strict ?? loose;
   if (!exact) {
     // 비슷한 것은 **저장하지 않는다.** 사람이 볼 후보로만 낸다.
     for (const [kk, arr] of byKey) {
@@ -454,7 +496,14 @@ const prev: Record<string, Hit> = existsSync(OUT)
   ? (JSON.parse(readFileSync(OUT, "utf-8")).곳 ?? {})
   : {};
 const merged: Record<string, Hit> = {};
-for (const [id, h] of Object.entries(prev)) if ((h.end ?? h.start) >= TODAY) merged[id] = h;
+// 🧹 **어제 것을 그대로 믿지 않는다** (2026-12-17). 예전에는 안 지난 것을 전부 남겼는데, 틀린 쪽으로
+//    연결된 기록(로맨틱한강→316, 커튼 콜 가든→609)이 **영영 안 지워졌다.** 이제는 그 쪽을
+//    오늘 **못 받았거나 못 읽은 경우에만**(서버가 지친 날) 남긴다. 받았는데 맞는 게 없으면 지운다.
+for (const [id, h] of Object.entries(prev)) {
+  if ((h.end ?? h.start) < TODAY) continue;
+  const code = Number(h.page.split("=").pop());
+  if (brokeCodes.has(code) || code > MAX) merged[id] = h;
+}
 Object.assign(merged, hits);
 
 writeFileSync(
