@@ -4,29 +4,9 @@
   "이번 달 축제 중 날짜가 확정 안 된 곳을 관광공사·서울시 문화포털·공식 누리집에 물어본 결과다.",
   "🚨 여기 적힌 날짜를 그대로 앱에 넣지 않는다 — 이름 맞추기가 느슨해 남의 축제가 걸릴 수 있다. 사람이 보고 정한다."
  ],
- "checkedAt": "2026-12-16T23:24:08.430Z",
+ "checkedAt": "2026-12-17T23:25:00.316Z",
  "month": 12,
  "items": [
-  {
-   "id": "ks_5p",
-   "name": "아뜰리에 광화 <스미는 빛>",
-   "city": "seoul",
-   "gu": "종로구",
-   "officialUrl": "https://news.seoul.go.kr/culture/archives/535498",
-   "freshness": 1,
-   "found": true,
-   "tour": [],
-   "portal": [],
-   "official": {
-    "url": "https://news.seoul.go.kr/culture/archives/535498",
-    "state": "올해 날짜 보임",
-    "snippets": [
-     "2026.12.1.~2027.3.19. 전시시간 : 18:00~23:00 전시장소 : 세",
-     "2026-11-30 --> 2026 아뜰리에 광화 전시 &lt;스미 는 빛 &gt; 전시일시"
-    ]
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
   {
    "id": "tour_2785797",
    "name": "겨울, 청계천의 빛",
@@ -78,30 +58,6 @@
    ],
    "official": {
     "url": "https://gfac.or.kr/site/main/performance/FESTIVAL/view/276",
-    "state": "올해 날짜 없음"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "tour_629742",
-   "name": "제46회 서울무용제",
-   "city": "seoul",
-   "gu": "종로구",
-   "officialUrl": "https://sdf1979.koreadanceassociation.org/v2/",
-   "freshness": 1,
-   "found": true,
-   "tour": [],
-   "portal": [
-    {
-     "title": "[서울문화예술교육센터 은평] 서울무용제 홍보대사 워크숍",
-     "start": "2025-11-23",
-     "end": "2025-11-23",
-     "org": "서울문화재단",
-     "link": "https://www.sfac.or.kr/asa/edu/view.do?eduMstSeq=36144"
-    }
-   ],
-   "official": {
-    "url": "https://sdf1979.koreadanceassociation.org/v2/",
     "state": "못 열림",
     "why": "fetch failed"
    },
@@ -213,6 +169,54 @@
    "portal": "서울 아님",
    "official": {
     "url": "https://www.culture.go.kr/wday/detailView.do?seq=364755",
+    "state": "이름 없는 페이지"
+   },
+   "naver": "못 물어봄(열쇠 없음)"
+  },
+  {
+   "id": "cf_361807",
+   "name": "강릉 하슬라아트월드 연말연시 특별 행사 [Winter Greeting:기억을 기록하며]",
+   "city": "gangwon",
+   "gu": "강릉시",
+   "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=361807",
+   "freshness": 1,
+   "found": false,
+   "tour": [],
+   "portal": "서울 아님",
+   "official": {
+    "url": "https://www.culture.go.kr/wday/detailView.do?seq=361807",
+    "state": "이름 없는 페이지"
+   },
+   "naver": "못 물어봄(열쇠 없음)"
+  },
+  {
+   "id": "cf_359173",
+   "name": "제13회 거창크리스마스 트리문화축제",
+   "city": "gyeongnam",
+   "gu": "거창군",
+   "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=359173",
+   "freshness": 1,
+   "found": false,
+   "tour": [],
+   "portal": "서울 아님",
+   "official": {
+    "url": "https://www.culture.go.kr/wday/detailView.do?seq=359173",
+    "state": "이름 없는 페이지"
+   },
+   "naver": "못 물어봄(열쇠 없음)"
+  },
+  {
+   "id": "cf_363860",
+   "name": "2026 인천수봉문화회관 기획공연 & 기획전시 공모",
+   "city": "incheon",
+   "gu": "미추홀구",
+   "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=363860",
+   "freshness": 1,
+   "found": false,
+   "tour": [],
+   "portal": "서울 아님",
+   "official": {
+    "url": "https://www.culture.go.kr/wday/detailView.do?seq=363860",
     "state": "이름 없는 페이지"
    },
    "naver": "못 물어봄(열쇠 없음)"
