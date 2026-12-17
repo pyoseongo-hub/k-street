@@ -792,6 +792,59 @@
       ],
       "메모": "🔎 「행사 수집·보고」 루틴이 찾았다(12-17). 연 만들기 무료·사전예약(12.22 17:00 마감), 현장 참여는 잔여분에 한함.",
       "fetchedAt": "2026-12-17"
+    },
+    "ks_5u": {
+      "start": "2026-12-05",
+      "end": "2027-02-21",
+      "title": "만국박람회, 세계 앞에 선 조선과 대한제국",
+      "gu": "종로구",
+      "place": "국립고궁박물관 2층 기획전시실",
+      "org": "국립고궁박물관",
+      "time": "월~금·일 09:30~17:30, 토 09:30~21:00",
+      "page": "https://www.gogung.go.kr/gogung/bbs/BMSR00002/view.do?boardId=7041&menuNo=800040",
+      "source": "국립고궁박물관 누리집·국가유산청 보도자료 — 루틴이 찾아 반영",
+      "근거": [
+        "https://www.gogung.go.kr/gogung/bbs/BMSR00002/view.do?boardId=7041&menuNo=800040",
+        "https://www.khs.go.kr/newsBbz/selectNewsBbzView.do?mn=NS_01_02&newsItemId=155706534&sectionId=b_sec_1",
+        "https://www.gogung.go.kr/gogung/main/contents.do?menuNo=800011"
+      ],
+      "메모": "🔎 「행사 수집·보고」 루틴이 찾았다(12-17). 무료, 매월 마지막 월요일(12.28·1.25) 휴관.",
+      "fetchedAt": "2026-12-18"
+    },
+    "ks_5v": {
+      "start": "2026-12-18",
+      "end": "2026-12-27",
+      "title": "한강플플 크리스마스 캔디케인 - 2026 겨울 한강페스티벌",
+      "gu": "광진구",
+      "place": "뚝섬한강공원 한강플플 1·3층",
+      "org": "서울시 미래한강본부",
+      "time": "화~목 10:00~19:00 / 금·토 10:00~22:00 / 일 10:00~20:00",
+      "page": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=494&mid=538",
+      "source": "서울시 미래한강본부 — 루틴이 찾아 반영",
+      "근거": [
+        "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=494&mid=538",
+        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=994"
+      ],
+      "메모": "🔎 12-18 반영. 무료, 12.21(월) 휴관, 12.24·27은 21시까지 연장. 펀서울 994 쪽이 구를 영등포구로 적어 「고정」으로 광진구를 지킨다. 만들기 체험은 현장 선착순.",
+      "fetchedAt": "2026-12-18",
+      "고정": true
+    },
+    "ks_5w": {
+      "start": "2026-12-11",
+      "end": "2027-01-10",
+      "title": "서로잇다 온기마켓",
+      "gu": "종로구",
+      "place": "의정부지 (서울시 종로구 세종로 76-14번지 일원)",
+      "org": "서울시",
+      "time": "금·토·일 16:00~21:00",
+      "page": "https://news.seoul.go.kr/gov/archives/582323",
+      "source": "서울시 소식·펀서울 festacode=998 — 루틴이 찾아 반영",
+      "근거": [
+        "https://news.seoul.go.kr/gov/archives/582323",
+        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=998"
+      ],
+      "메모": "🔎 12-18 반영. 입장료는 공식 안내에 적혀 있지 않아 적지 않았다.",
+      "fetchedAt": "2026-12-18"
     }
   }
 }
