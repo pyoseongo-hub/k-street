@@ -5381,6 +5381,19 @@
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=413757"
   },
   {
+    "id": "cf_414145",
+    "city": "gyeongnam",
+    "gu": "진주시",
+    "category": "festival",
+    "name": "음악으로 이어지는 우리마을 \"우리마을 솔리스트\"",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 12,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=414145"
+  },
+  {
     "id": "cf_409587",
     "city": "jeonnam",
     "gu": "함평군",

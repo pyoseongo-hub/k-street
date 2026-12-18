@@ -1,5 +1,5 @@
 {
-  "받은날": "2026-12-17",
+  "받은날": "2026-12-18",
   "기간": {
     "부터": "2026-01-01",
     "까지": "2028-01-01"
@@ -5861,6 +5861,18 @@
       "realm": "행사/축제",
       "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/fc399fbcd53145a59b4274df6b043477.jpg",
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=413757"
+    },
+    {
+      "seq": "414145",
+      "title": "음악으로 이어지는 우리마을 \"우리마을 솔리스트\"",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "place": "카페 백송",
+      "area": "경남",
+      "sigungu": "진주시",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/rdf/26/12/rdf_2026121721271848011.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=414145"
     },
     {
       "seq": "409587",
