@@ -1,6 +1,6 @@
 {
  "설명": "구청·구 문화재단이 서울시 문화포털에 직접 올린 축제 확정 날짜. scripts/fetch-gu-festival-dates.ts 가 받는다. 손으로 고치지 말 것.",
- "받은날": "2026-12-17",
+ "받은날": "2026-12-18",
  "곳": {
   "ks_5i": {
    "start": "2026-12-18",
@@ -16,7 +16,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159961&menuNo=200010",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-17"
+   "fetchedAt": "2026-12-18"
   },
   "ks_5h": {
    "start": "2026-12-11",
@@ -32,7 +32,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159958&menuNo=200013",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-17"
+   "fetchedAt": "2026-12-18"
   },
   "tour_3035607": {
    "start": "2026-12-11",
@@ -48,7 +48,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159960&menuNo=200013",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-17"
+   "fetchedAt": "2026-12-18"
   },
   "tour_3073454": {
    "start": "2026-12-11",
@@ -64,7 +64,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160015&menuNo=200010",
    "registered": "2026-10-27",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-17"
+   "fetchedAt": "2026-12-18"
   },
   "ks_5j": {
    "start": "2026-12-17",
@@ -80,7 +80,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160365&menuNo=200009",
    "registered": "2026-11-27",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-17"
+   "fetchedAt": "2026-12-18"
   },
   "ks_5n": {
    "start": "2026-12-31",
@@ -96,7 +96,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160382&menuNo=200010",
    "registered": "2026-11-30",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-17"
+   "fetchedAt": "2026-12-18"
   },
   "ks_5q": {
    "start": "2026-12-18",
@@ -112,7 +112,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160324&menuNo=200009",
    "registered": "2026-11-25",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-17"
+   "fetchedAt": "2026-12-18"
   },
   "ks_5r": {
    "start": "2026-12-16",
@@ -128,7 +128,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160433&menuNo=200009",
    "registered": "2026-12-03",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-17"
+   "fetchedAt": "2026-12-18"
   },
   "ks_5v": {
    "start": "2026-12-18",
@@ -144,7 +144,23 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160378&menuNo=200010",
    "registered": "2026-11-27",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-17"
+   "fetchedAt": "2026-12-18"
+  },
+  "ks_5y": {
+   "start": "2026-12-17",
+   "end": "2027-03-21",
+   "title": "[서울시립미술관 서소문본관] 송수련컬렉션 기증기획전 《관조―추상》",
+   "gu": "중구",
+   "place": "서울시립미술관 서소문본관 2층 가나아트컬렉션 전시실/상설 전시실",
+   "lat": 37.5641060692766,
+   "lng": 126.973699316136,
+   "time": "화-목 10:00~20:00 / 금 10:00~21:00 *상세 시간은 홈페이지 참고",
+   "org": "서울시립미술관",
+   "orgLink": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616",
+   "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160274&menuNo=200009",
+   "registered": "2026-11-19",
+   "source": "seoul-culture-portal",
+   "fetchedAt": "2026-12-18"
   }
  }
 }
