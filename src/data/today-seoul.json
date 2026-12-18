@@ -12,9 +12,54 @@
     "mailDate 가 사흘 넘게 지나면 팝업이 이 파일을 안 쓴다 — 루틴이 멈춰도 낡은 소식이 남지 않게.",
     "🖼️ images·imageCredit 칸: 사장님이 직접 만든 그림(AI 연출 이미지)만 넣는다. public/news/ 에 둔다 (2026-11-24 디마 특별전)."
   ],
-  "issue": "제5822호",
-  "mailDate": "2026-12-15",
+  "issue": "제5825호",
+  "mailDate": "2026-12-18",
   "cards": [
+    {
+      "title": "A winter festival along the Han River",
+      "titleKo": "2026 한강페스티벌 겨울",
+      "when": "19–27 Dec 2026",
+      "where": "Yeouido, Banpo, Ttukseom and Mangwon Hangang Parks",
+      "text": "A nine-day winter festival on the river and in four Han River parks. Times differ by program; entry is free, though a few programs are paid.",
+      "until": "2026-12-27",
+      "link": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=401"
+    },
+    {
+      "title": "Candy-cane Christmas at Ttukseom",
+      "titleKo": "한강플플 크리스마스 캔디케인",
+      "when": "18–27 Dec 2026 · closed Mon 21 Dec",
+      "where": "Hangang Play Place, Ttukseom Hangang Park",
+      "text": "The Hangang Play Place turns into a Christmas candy village with photo spots, craft sessions and carol performances on 19 and 20 December. Free; crafts are first come, first served.",
+      "until": "2026-12-27",
+      "link": "https://hangang.seoul.go.kr/www/eventMng/detail.do?evntSn=494&mid=538"
+    },
+    {
+      "title": "A history quest around Gwanghwamun",
+      "titleKo": "광화문 역사탐험대",
+      "when": "Saturdays, 26 Dec 2026 – 27 Feb 2027 · six sessions from 10 am",
+      "where": "Gwanghwamun Square",
+      "text": "A mission game for primary-school-age children: follow clues around the square and solve history quizzes. Booking on Seoul's public service reservation site opens 18 December at 2 pm, first come, first served.",
+      "until": "2027-02-27",
+      "link": "https://mediahub.seoul.go.kr/archives/2020395"
+    },
+    {
+      "title": "Winter projections on DDP",
+      "titleKo": "서울라이트 DDP 2026 겨울",
+      "when": "17–31 Dec 2026 · 6–10 pm",
+      "where": "Dongdaemun Design Plaza",
+      "text": "Media-art light show across DDP's 222 m facade, with Christmas decorations and a countdown with performances and fireworks on New Year's Eve. Free; open until 11 pm on 24 December.",
+      "until": "2026-12-31",
+      "link": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452"
+    },
+    {
+      "title": "Lanterns along Cheonggyecheon",
+      "titleKo": "2026 서울빛초롱축제",
+      "when": "11 Dec 2026 – 31 Jan 2027 · 6–11 pm",
+      "where": "Cheonggyecheon, Cheonggye Plaza to Samil Bridge",
+      "text": "Seoul's long-running winter lantern festival, themed 'Symphony of Light', in four zones along the stream. Free.",
+      "until": "2027-01-31",
+      "link": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=983"
+    },
     {
       "title": "Seoul Light Gwanghwamun — a festival of light",
       "titleKo": "서울라이트 광화문",
