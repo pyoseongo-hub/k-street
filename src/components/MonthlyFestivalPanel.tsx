@@ -71,6 +71,16 @@ const hasPhoto = (f: (typeof ALL_FESTIVALS)[number]) => Boolean(festivalPhoto(f)
 /** 그 달에 열리는 축제인가. 여러 달에 걸치는 축제는 걸친 달 전부에서 보인다. */
 function opensIn(f: (typeof ALL_FESTIVALS)[number], month: number): boolean {
   if (f.startMonth == null) return false;
+  // 🏛️ 확정 날짜가 있으면 그 기간이 달 범위보다 앞선 사실이다 (정적 달력 build-place-pages 의 coversMonth 와 같은 잣대).
+  //    광화문 마켓은 관광공사 자료의 달이 작년 것(12→12)이라 올해 확정 기간(12.11–1.10)과 어긋나 앱 1월에서 빠졌고,
+  //    서울라이트 DDP는 달 범위(12→1)가 확정 기간(12.17–12.31)보다 넓어 앱 1월에 잘못 걸렸다.
+  const sure = guFestivalDate(f.id);
+  if (sure) {
+    const [sy, sm] = sure.start.split("-").map(Number);
+    const [ey, em] = (sure.end ?? sure.start).split("-").map(Number);
+    const span = (ey - sy) * 12 + (em - sm);
+    if (span >= 0 && span < 12) return (month - sm + 12) % 12 <= span;
+  }
   const end = f.endMonth ?? f.startMonth;
   // 12월 → 1월처럼 해를 넘기는 축제. 그냥 비교하면 start > end라 아무 달에도 안 걸린다.
   if (end < f.startMonth) return month >= f.startMonth || month <= end;
