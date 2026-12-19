@@ -817,6 +817,7 @@ function pageFor(p: Place, sameGu: Place[], lang: Language = "en"): string {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}${showKo ? ` (${esc(p.name)})` : ""} — ${esc(guName)}, ${esc(S.seoul)} | K-Street</title>
+<script defer src="/visitor-count.js" data-detail></script>
 <meta name="description" content="${esc(desc)}">
 ${ROBOTS}
 <link rel="canonical" href="${url}">
@@ -1181,6 +1182,7 @@ function hubPage(o: {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(o.title)}</title>
+<script defer src="/visitor-count.js"></script>
 <meta name="description" content="${esc(o.desc)}">
 ${ROBOTS}
 <link rel="canonical" href="${url}">

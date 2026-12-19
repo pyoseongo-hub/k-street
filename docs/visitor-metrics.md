@@ -1,0 +1,7 @@
+# K-Street visitor counts
+Daily estimates use Asia/Seoul. The site counts a browser at most once per day when usable browser storage is available, and counts displayed individual place/festival detail pages. Ordinary outbound links, district/list views, filters and navigation are not detail views. Search is not currently offered and is not counted.
+The site sends only two small counters to an owner-operated Render collector with a separate KSTREET_METRIC prefix, never the name, IP, route, language, terms, location, cookies or place IDs as analytics payload. The browser retains only its last KST date. Public reads are not supported. Browser resets, blockers, unsupported cross-tab locking and noninteractive bots can affect estimates; this is not a people count.
+The collector shares K-Food's existing Render availability and existing billing, with no new paid resources. It receives a simple POST with a three-byte body and returns an empty 204; request headers still have overhead. No preflight or repeated retry. If Render is unavailable or the browser blocks the request, those events are lost.
+Use the existing private Render service application Logs and filter KSTREET_METRIC; export a complete nonoverlapping time period, then:
+`node scripts/visitor-metrics.mjs render-app.log`
+Only KSTREET_METRIC is included; KFOOD_METRIC is ignored. Retention is the current Render workspace log window; previously unexported expired records cannot be recovered. To keep longer history, save only totals privately and never share raw operational logs. No backfill.
