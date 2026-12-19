@@ -4,40 +4,9 @@
   "이번 달 축제 중 날짜가 확정 안 된 곳을 관광공사·서울시 문화포털·공식 누리집에 물어본 결과다.",
   "🚨 여기 적힌 날짜를 그대로 앱에 넣지 않는다 — 이름 맞추기가 느슨해 남의 축제가 걸릴 수 있다. 사람이 보고 정한다."
  ],
- "checkedAt": "2026-12-18T23:24:19.579Z",
+ "checkedAt": "2026-12-19T23:24:20.509Z",
  "month": 12,
  "items": [
-  {
-   "id": "tour_2785797",
-   "name": "겨울, 청계천의 빛",
-   "city": "seoul",
-   "gu": "중구",
-   "officialUrl": "http://www.seoulcl.kr/main/index.html",
-   "freshness": 1,
-   "found": true,
-   "tour": [
-    {
-     "title": "청계천의 빛",
-     "start": "20261211",
-     "end": "20261231",
-     "contentId": "2785797"
-    }
-   ],
-   "portal": [
-    {
-     "title": "2024 겨울, 청계천의 빛",
-     "start": "2024-12-13",
-     "end": "2024-12-31",
-     "org": "기타",
-     "link": "http://www.seoulcl.kr/main/index.html"
-    }
-   ],
-   "official": {
-    "url": "http://www.seoulcl.kr/main/index.html",
-    "state": "이름 없는 페이지"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
   {
    "id": "tour_2778088",
    "name": "관악별빛산책",
@@ -58,7 +27,8 @@
    ],
    "official": {
     "url": "https://gfac.or.kr/site/main/performance/FESTIVAL/view/276",
-    "state": "올해 날짜 없음"
+    "state": "못 열림",
+    "why": "fetch failed"
    },
    "naver": "못 물어봄(열쇠 없음)"
   },
