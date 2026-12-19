@@ -912,6 +912,22 @@
       ],
       "메모": "🔎 12-18 반영. 요금은 공식 안내에 적혀 있지 않아 적지 않았다.",
       "fetchedAt": "2026-12-18"
+    },
+    "tour_2785797": {
+      "start": "2026-12-11",
+      "end": "2026-12-31",
+      "title": "2026 청계천의 빛",
+      "gu": "중구",
+      "place": "청계광장",
+      "org": "서울시",
+      "time": "18:00~22:00",
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=1000",
+      "source": "펀서울 festacode=1000 · 관광공사 contentId 2785797 — 루틴이 찾아 반영",
+      "근거": [
+        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=1000"
+      ],
+      "메모": "🔎 12-19 반영. 관광공사 항목 2785797의 올해 날짜(2026-12-11~31)와 펀서울 1000이 같다. 이름이 「겨울, 청계천의 빛」으로 달라 수집기 이름 맞추기에서 빠졌다.",
+      "fetchedAt": "2026-12-19"
     }
   }
 }
