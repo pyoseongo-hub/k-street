@@ -928,6 +928,73 @@
       ],
       "메모": "🔎 12-19 반영. 관광공사 항목 2785797의 올해 날짜(2026-12-11~31)와 펀서울 1000이 같다. 이름이 「겨울, 청계천의 빛」으로 달라 수집기 이름 맞추기에서 빠졌다.",
       "fetchedAt": "2026-12-19"
+    },
+    "ks_60": {
+      "start": "2026-12-10",
+      "end": "2027-03-21",
+      "title": "국제교류전 《사운드는 언제나 살아있다》",
+      "gu": "노원구",
+      "place": "서울시립 북서울미술관 1·2층",
+      "org": "서울시립미술관",
+      "time": "화~목 10:00~20:00 / 금 10:00~21:00 / 토·일·공휴일 10:00~18:00 (3월부터 19:00)",
+      "page": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1597141",
+      "source": "서울시립미술관 누리집 — 루틴이 찾아 반영",
+      "근거": [
+        "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1597141"
+      ],
+      "메모": "🔎 12-19 반영. 무료, 월요일(공휴일이면 개관)·1월 1일 휴관. 입장은 종료 1시간 전까지.",
+      "fetchedAt": "2026-12-19"
+    },
+    "ks_61": {
+      "start": "2026-12-01",
+      "end": "2027-03-19",
+      "title": "해치마당 미디어월 《빛으로 살아나는 풍경》",
+      "gu": "종로구",
+      "place": "해치마당 경사로 (광화문역 9번 출구)",
+      "org": "서울시",
+      "time": "매일 08:00~22:00",
+      "page": "https://news.seoul.go.kr/culture/archives/535473",
+      "source": "서울시 문화 소식·내 손안에 서울 — 루틴이 찾아 반영",
+      "근거": [
+        "https://news.seoul.go.kr/culture/archives/535473",
+        "https://mediahub.seoul.go.kr/archives/2020202"
+      ],
+      "메모": "🔎 12-19 반영. 무료(내 손안에 서울 2020269: 모든 전시 관람료 없음).",
+      "fetchedAt": "2026-12-19"
+    },
+    "ks_62": {
+      "start": "2026-12-01",
+      "end": "2027-02-28",
+      "title": "서울로 미디어캔버스 겨울 전시",
+      "gu": "중구",
+      "place": "만리재로 215 우리은행 중림동금융센터 상층부",
+      "org": "서울시",
+      "time": "매일 18:00~23:00",
+      "page": "https://mediahub.seoul.go.kr/archives/2020269",
+      "source": "내 손안에 서울 — 루틴이 찾아 반영",
+      "근거": [
+        "https://mediahub.seoul.go.kr/archives/2020269",
+        "https://mediahub.seoul.go.kr/archives/2020202"
+      ],
+      "메모": "🔎 12-19 반영. 무료.",
+      "fetchedAt": "2026-12-19"
+    },
+    "ks_63": {
+      "start": "2026-09-01",
+      "end": "2027-02-28",
+      "title": "오간수교 미디어파사드 《청계 리브: 금빛 플로우》",
+      "gu": "종로구",
+      "place": "오간수교 하부",
+      "org": "서울시",
+      "time": "매일 18:00~23:00",
+      "page": "https://mediahub.seoul.go.kr/archives/2020269",
+      "source": "내 손안에 서울 — 루틴이 찾아 반영",
+      "근거": [
+        "https://mediahub.seoul.go.kr/archives/2020269",
+        "https://mediahub.seoul.go.kr/archives/2020202"
+      ],
+      "메모": "🔎 12-19 반영. 무료.",
+      "fetchedAt": "2026-12-19"
     }
   }
 }
