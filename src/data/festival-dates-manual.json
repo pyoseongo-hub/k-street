@@ -507,36 +507,46 @@
       "fetchedAt": "2026-10-24"
     },
     "ks_5j": {
-      "start": "2026-12-11",
-      "end": "2027-01-31",
-      "title": "서울라이트 DDP",
+      "start": "2026-12-17",
+      "end": "2026-12-31",
+      "title": "서울라이트 DDP 겨울",
       "gu": "중구",
-      "place": "DDP",
+      "place": "동대문디자인플라자(DDP) 전면부 및 일대",
+      "lat": 37.56735731522952,
+      "lng": 127.00977973484339,
       "org": "서울시 · 서울윈터페스티벌",
-      "orgLink": "https://www.winta.co.kr/",
-      "page": "https://www.winta.co.kr/",
-      "source": "서울윈터페스티벌 공식 누리집 winta.co.kr 「세부 축제」 (사람이 확인)",
+      "time": "18:00~22:00 (금·토, 12.24~25는 23:00까지)",
+      "orgLink": "https://news.seoul.go.kr/culture/archives/535603",
+      "page": "https://news.seoul.go.kr/culture/archives/535603",
+      "source": "서울시 2026 서울윈터페스티벌 안내 — 메인 미디어파사드 기간",
       "근거": [
-        "https://www.winta.co.kr/"
+        "https://news.seoul.go.kr/culture/archives/535603",
+        "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452"
       ],
-      "메모": "❄️ 서울윈터페스티벌 공식 누리집 「세부 축제」 표에서 읽었다(2026-10-24, read-page). 사장님이 보여 준 SNS 카드와 날짜가 같다 — 다만 그 카드는 근거로 쓰지 않았다(「AI 콘텐츠」 표시). 펀서울은 아직 「(예정)」이다 — 확정이 올라오면 펀서울이 이긴다.",
-      "fetchedAt": "2026-10-24"
+      "메모": "🔁 12-20 고쳤다. 서울시 안내는 서울라이트 DDP 전체를 12.11–1.31로 적되 「메인 12.17–12.31 미디어파사드 / 애프터 1.1–1.31 365라이트쇼」로 나눈다. 이 카드는 메인(12.17–12.31)만이고 애프터는 ks_64 카드가 맡는다. 문화포털 시간 글이 「금·토 12.24.(목)은 23시까지」로 섞여 읽혀 서울시 안내의 시간으로 바꾸려고 「고정」을 달았다.",
+      "fetchedAt": "2026-12-20",
+      "고정": true
     },
     "tour_3035607": {
       "start": "2026-12-11",
       "end": "2027-01-10",
       "title": "광화문 마켓",
       "gu": "종로구",
-      "place": "광화문광장",
+      "place": "광화문광장 및 세종로공원 일대",
       "org": "서울시 · 서울윈터페스티벌",
-      "orgLink": "https://www.winta.co.kr/",
-      "page": "https://www.winta.co.kr/",
-      "source": "서울윈터페스티벌 공식 누리집 winta.co.kr 「세부 축제」 (사람이 확인)",
+      "orgLink": "https://stolantern.com/itc/market/about?menuId=8",
+      "page": "https://stolantern.com/itc/market/about?menuId=8",
+      "source": "서울시 2026 서울윈터페스티벌 안내 · 광화문마켓 공식 누리집(stolantern.com) — 12-20 확인",
       "근거": [
-        "https://www.winta.co.kr/"
+        "https://news.seoul.go.kr/culture/archives/535603",
+        "https://stolantern.com/itc/market/about?menuId=8"
       ],
-      "메모": "🔁 우리 자료(관광공사)는 **작년 회차**(2025.12.12–31)였다. ❄️ 서울윈터페스티벌 공식 누리집 「세부 축제」 표에서 읽었다(2026-10-24, read-page). 사장님이 보여 준 SNS 카드와 날짜가 같다 — 다만 그 카드는 근거로 쓰지 않았다(「AI 콘텐츠」 표시). 펀서울은 아직 「(예정)」이다 — 확정이 올라오면 펀서울이 이긴다.",
-      "fetchedAt": "2026-10-24"
+      "메모": "🔁 12-20 고쳤다. 공식 안내 링크가 빛초롱축제 누리집 첫 화면으로 가서, 올해 마켓 소개 페이지(stolantern.com/itc/market/about?menuId=8)로 바꾸려고 「고정」을 달았다. 날짜(12.11–1.10)는 서울시 안내·마켓 누리집과 같다.",
+      "fetchedAt": "2026-12-20",
+      "lat": 37.5718478584908,
+      "lng": 126.976168275947,
+      "time": "(일-목) 17:30~22:00 / (금-토) 17:30~22:30 (12.31은 다음날 00:30까지)",
+      "고정": true
     },
     "tour_3073454": {
       "start": "2026-12-11",
@@ -995,6 +1005,137 @@
       ],
       "메모": "🔎 12-19 반영. 무료.",
       "fetchedAt": "2026-12-19"
+    },
+    "ks_64": {
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "title": "서울라이트 DDP 365라이트쇼 애프터",
+      "gu": "중구",
+      "place": "동대문디자인플라자(DDP)",
+      "org": "서울시 · 서울윈터페스티벌",
+      "page": "https://news.seoul.go.kr/culture/archives/535603",
+      "source": "서울시 2026 서울윈터페스티벌 안내 — 루틴이 찾아 반영",
+      "근거": [
+        "https://news.seoul.go.kr/culture/archives/535603"
+      ],
+      "메모": "🔎 12-20 반영. 서울시 안내가 「(애프터) 2027.1.1~1.31 365라이트쇼」로 메인(12.17~12.31)과 나눠 적었다. 요금과 이 기간만의 시간은 따로 적혀 있지 않아 비웠다.",
+      "fetchedAt": "2026-12-20"
+    },
+    "ks_65": {
+      "start": "2026-12-03",
+      "end": "2027-02-28",
+      "title": "《셰자드 다우드: 미래의 기억》",
+      "gu": "금천구",
+      "place": "서울시립 서서울미술관 B1",
+      "org": "서울시립미술관",
+      "time": "화~금 10:00~20:00 / 토·일·공휴일 10:00~18:00",
+      "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160262&menuNo=200009",
+      "source": "서울문화포털 · 서울시립미술관 서서울미술관 누리집 — 루틴이 찾아 반영",
+      "근거": [
+        "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160262&menuNo=200009",
+        "https://sema.seoul.go.kr/kr/visit/seoseoul"
+      ],
+      "메모": "🔎 12-20 반영. 서울문화포털이 요금 무료로 적었다. 월요일(공휴일이면 개관)·1월 1일 휴관.",
+      "fetchedAt": "2026-12-20"
+    },
+    "ks_66": {
+      "start": "2026-10-21",
+      "end": "2027-02-21",
+      "title": "《린 허쉬만 리슨: 나의 [나]들》",
+      "gu": "중구",
+      "place": "서울시립미술관 서소문본관 2·3층",
+      "org": "서울시립미술관",
+      "time": "화~목 10:00~20:00 / 금 10:00~21:00 / 토·일·공휴일 10:00~18:00",
+      "page": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068",
+      "source": "서울시립미술관 누리집 — 루틴이 찾아 반영",
+      "근거": [
+        "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068"
+      ],
+      "메모": "🔎 12-20 반영. 이 전시 관람료 무료, 월요일(공휴일이면 개관)·1월 1일 휴관. 입장은 종료 1시간 전까지.",
+      "fetchedAt": "2026-12-20"
+    },
+    "ks_67": {
+      "start": "2026-06-25",
+      "end": "2027-04-11",
+      "title": "유휴공간 전시 《보편타당한 당신 ― 심이다은》",
+      "gu": "노원구",
+      "place": "서울시립 북서울미술관 2층 유휴공간",
+      "org": "서울시립미술관",
+      "time": "화~목 10:00~20:00 / 금 10:00~21:00 / 토·일·공휴일 10:00~18:00 (3월부터 19:00)",
+      "page": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1549929",
+      "source": "서울시립미술관 누리집 — 루틴이 찾아 반영",
+      "근거": [
+        "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1549929"
+      ],
+      "메모": "🔎 12-20 반영. 관람료 무료, 월요일(공휴일이면 개관)·1월 1일 휴관. 기존 ks_60 북서울미술관 사운드 전시와는 다른 전시.",
+      "fetchedAt": "2026-12-20"
+    },
+    "ks_68": {
+      "start": "2026-12-18",
+      "end": "2027-04-04",
+      "title": "《눈을 감으면》",
+      "gu": "도봉구",
+      "place": "서울시립 사진미술관 3층",
+      "org": "서울시립미술관",
+      "time": "화~금 10:00~20:00 / 토·일·공휴일 10:00~18:00 (3월부터 19:00)",
+      "page": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1616117",
+      "source": "서울시립미술관 누리집 — 루틴이 찾아 반영",
+      "근거": [
+        "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1616117"
+      ],
+      "메모": "🔎 12-20 반영. 관람료 무료, 월요일(공휴일이면 개관)·1월 1일 휴관.",
+      "fetchedAt": "2026-12-20"
+    },
+    "ks_69": {
+      "start": "2026-12-22",
+      "end": "2027-02-21",
+      "title": "선사고대기획전 《다시, 한성 Hanseong, Once Again》",
+      "gu": "송파구",
+      "place": "한성백제박물관 상설전시실 안 특별전 공간",
+      "org": "한성백제박물관",
+      "page": "https://baekjemuseum.seoul.go.kr/",
+      "source": "서울시 한성백제박물관 보도자료를 실은 연합뉴스·세계타임즈 — 루틴이 찾아 반영",
+      "근거": [
+        "https://www.yna.co.kr/view/AKR20261218049000004",
+        "https://thesegye.com/news/view/1065576433674559"
+      ],
+      "메모": "🔎 12-20 반영. 두 매체가 같은 날짜(12.22 화~2.21 일, 요일이 2026 달력과 맞음). 박물관 누리집은 관람료 무료라고 적지만 특별·기획전은 따로일 수 있어 이 전시 요금은 적지 않았고, 누리집 안내(09–18시)와 다른 자료의 운영시간이 달라 시간도 비웠다.",
+      "fetchedAt": "2026-12-20"
+    },
+    "ks_6a": {
+      "start": "2026-12-08",
+      "end": "2027-02-28",
+      "title": "서울책보고 겨울 팝업 《겨울밤 책방》",
+      "gu": "송파구",
+      "place": "서울책보고",
+      "org": "서울책보고",
+      "time": "화~목 10:00~19:00 / 금·토 10:00~20:00 / 일·공휴일 10:00~18:00",
+      "page": "https://www.seoulbookbogo.kr/front/index.php?D_IDX=19&act=View&day=20261218&g_page=books&m_page=books01_02",
+      "source": "서울책보고 누리집 — 루틴이 찾아 반영",
+      "근거": [
+        "https://www.seoulbookbogo.kr/front/index.php?D_IDX=19&act=View&day=20261218&g_page=books&m_page=books01_02",
+        "https://www.seoulbookbogo.kr/front/index.php?g_page=intro&m_page=intro05",
+        "https://seoulzine.com/15830"
+      ],
+      "메모": "🔎 12-20 반영. 전시기간은 서울책보고 누리집, 운영시간·휴관(월요일·1월 1일·설 추석 연휴)은 「찾아오시는 길」 안내, 무료는 서울시 웹진 서울진.",
+      "fetchedAt": "2026-12-20"
+    },
+    "ks_6b": {
+      "start": "2026-12-18",
+      "end": "2027-02-28",
+      "title": "서울아트책보고 겨울방학 기획전 《책마을, 마을책》",
+      "gu": "구로구",
+      "place": "서울아트책보고(고척스카이돔 지하 1층)",
+      "org": "서울아트책보고",
+      "time": "화~금 10:00~19:00 / 주말·공휴일 10:00~20:00",
+      "page": "https://artbookbogo.kr/seoul/menu/10002/contents/40001/contents.do",
+      "source": "서울시 웹진 서울진 · 서울아트책보고 누리집 — 루틴이 찾아 반영",
+      "근거": [
+        "https://seoulzine.com/15830",
+        "https://artbookbogo.kr/seoul/menu/10002/contents/40001/contents.do"
+      ],
+      "메모": "🔎 12-20 반영. 전시기간·무료는 서울진, 운영시간·휴관(월요일·1월 1일·설 추석 연휴)은 서울아트책보고 누리집.",
+      "fetchedAt": "2026-12-20"
     }
   }
 }
