@@ -4,7 +4,7 @@
   "이번 달 축제 중 날짜가 확정 안 된 곳을 관광공사·서울시 문화포털·공식 누리집에 물어본 결과다.",
   "🚨 여기 적힌 날짜를 그대로 앱에 넣지 않는다 — 이름 맞추기가 느슨해 남의 축제가 걸릴 수 있다. 사람이 보고 정한다."
  ],
- "checkedAt": "2026-12-19T23:24:20.509Z",
+ "checkedAt": "2026-12-20T23:25:22.467Z",
  "month": 12,
  "items": [
   {
@@ -15,7 +15,7 @@
    "officialUrl": "https://gfac.or.kr/site/main/performance/FESTIVAL/view/276",
    "freshness": 1,
    "found": true,
-   "tour": [],
+   "tour": "못 물어봄",
    "portal": [
     {
      "title": "[관악문화재단] 2025 관악별빛산책 [WHITE MAGIC]",
@@ -39,15 +39,8 @@
    "gu": "강남구",
    "officialUrl": "",
    "freshness": 3,
-   "found": true,
-   "tour": [
-    {
-     "title": "2026 과학영재교육 페스티벌",
-     "start": "20261223",
-     "end": "20261223",
-     "contentId": "2802077"
-    }
-   ],
+   "found": false,
+   "tour": "못 물어봄",
    "portal": [],
    "official": {
     "url": "",
@@ -63,7 +56,7 @@
    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=350954",
    "freshness": 3,
    "found": false,
-   "tour": [],
+   "tour": "못 물어봄",
    "portal": "서울 아님",
    "official": {
     "url": "https://www.culture.go.kr/wday/detailView.do?seq=350954",
@@ -79,7 +72,7 @@
    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=359654",
    "freshness": 3,
    "found": false,
-   "tour": [],
+   "tour": "못 물어봄",
    "portal": "서울 아님",
    "official": {
     "url": "https://www.culture.go.kr/wday/detailView.do?seq=359654",
@@ -95,7 +88,7 @@
    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=359656",
    "freshness": 3,
    "found": false,
-   "tour": [],
+   "tour": "못 물어봄",
    "portal": "서울 아님",
    "official": {
     "url": "https://www.culture.go.kr/wday/detailView.do?seq=359656",
@@ -111,7 +104,7 @@
    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=359657",
    "freshness": 3,
    "found": false,
-   "tour": [],
+   "tour": "못 물어봄",
    "portal": "서울 아님",
    "official": {
     "url": "https://www.culture.go.kr/wday/detailView.do?seq=359657",
@@ -126,15 +119,8 @@
    "gu": "함평군",
    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=364755",
    "freshness": 3,
-   "found": true,
-   "tour": [
-    {
-     "title": "함평 겨울빛축제",
-     "start": "20261218",
-     "end": "20261231",
-     "contentId": "3432658"
-    }
-   ],
+   "found": false,
+   "tour": "못 물어봄",
    "portal": "서울 아님",
    "official": {
     "url": "https://www.culture.go.kr/wday/detailView.do?seq=364755",
@@ -150,7 +136,7 @@
    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=361807",
    "freshness": 1,
    "found": false,
-   "tour": [],
+   "tour": "못 물어봄",
    "portal": "서울 아님",
    "official": {
     "url": "https://www.culture.go.kr/wday/detailView.do?seq=361807",
@@ -166,7 +152,7 @@
    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=359173",
    "freshness": 1,
    "found": false,
-   "tour": [],
+   "tour": "못 물어봄",
    "portal": "서울 아님",
    "official": {
     "url": "https://www.culture.go.kr/wday/detailView.do?seq=359173",
@@ -182,7 +168,7 @@
    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=363860",
    "freshness": 1,
    "found": false,
-   "tour": [],
+   "tour": "못 물어봄",
    "portal": "서울 아님",
    "official": {
     "url": "https://www.culture.go.kr/wday/detailView.do?seq=363860",
