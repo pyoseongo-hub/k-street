@@ -1,6 +1,6 @@
 {
  "설명": "구청·구 문화재단이 서울시 문화포털에 직접 올린 축제 확정 날짜. scripts/fetch-gu-festival-dates.ts 가 받는다. 손으로 고치지 말 것.",
- "받은날": "2026-12-20",
+ "받은날": "2026-12-21",
  "곳": {
   "ks_5i": {
    "start": "2026-12-18",
@@ -16,7 +16,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159961&menuNo=200010",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-20"
+   "fetchedAt": "2026-12-21"
   },
   "ks_5h": {
    "start": "2026-12-11",
@@ -32,7 +32,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159958&menuNo=200013",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-20"
+   "fetchedAt": "2026-12-21"
   },
   "tour_3035607": {
    "start": "2026-12-11",
@@ -48,7 +48,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159960&menuNo=200013",
    "registered": "2026-10-23",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-20"
+   "fetchedAt": "2026-12-21"
   },
   "tour_3073454": {
    "start": "2026-12-11",
@@ -64,7 +64,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160015&menuNo=200010",
    "registered": "2026-10-27",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-20"
+   "fetchedAt": "2026-12-21"
   },
   "ks_5j": {
    "start": "2026-12-17",
@@ -80,7 +80,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160365&menuNo=200009",
    "registered": "2026-11-27",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-20"
+   "fetchedAt": "2026-12-21"
   },
   "ks_5n": {
    "start": "2026-12-31",
@@ -96,7 +96,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160382&menuNo=200010",
    "registered": "2026-11-30",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-20"
+   "fetchedAt": "2026-12-21"
   },
   "ks_5q": {
    "start": "2026-12-18",
@@ -112,7 +112,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160324&menuNo=200009",
    "registered": "2026-11-25",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-20"
+   "fetchedAt": "2026-12-21"
   },
   "ks_5r": {
    "start": "2026-12-16",
@@ -128,7 +128,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160433&menuNo=200009",
    "registered": "2026-12-03",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-20"
+   "fetchedAt": "2026-12-21"
   },
   "ks_5v": {
    "start": "2026-12-18",
@@ -144,7 +144,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160378&menuNo=200010",
    "registered": "2026-11-27",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-20"
+   "fetchedAt": "2026-12-21"
   },
   "ks_5y": {
    "start": "2026-12-17",
@@ -160,7 +160,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160274&menuNo=200009",
    "registered": "2026-11-19",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-20"
+   "fetchedAt": "2026-12-21"
   },
   "ks_60": {
    "start": "2026-12-10",
@@ -176,7 +176,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160273&menuNo=200009",
    "registered": "2026-11-19",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-20"
+   "fetchedAt": "2026-12-21"
   },
   "ks_66": {
    "start": "2026-10-21",
@@ -192,7 +192,7 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159756&menuNo=200009",
    "registered": "2026-10-07",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-20"
+   "fetchedAt": "2026-12-21"
   },
   "ks_68": {
    "start": "2026-12-18",
@@ -208,7 +208,23 @@
    "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160489&menuNo=200009",
    "registered": "2026-12-10",
    "source": "seoul-culture-portal",
-   "fetchedAt": "2026-12-20"
+   "fetchedAt": "2026-12-21"
+  },
+  "ks_5u": {
+   "start": "2026-10-27",
+   "end": "2026-12-27",
+   "title": "[국립고궁박물관] 만국박람회, 세계 앞에 선 조선과 대한제국",
+   "gu": "종로구",
+   "place": "국립고궁박물관 2층 기획전시실Ⅱ",
+   "lat": 37.5765916191985,
+   "lng": 126.974974825074,
+   "time": "월-금,일 9:30~17:30 (입장 마감 17:00) 토 9:30~21:00 (입장 마감 20:30)",
+   "org": "기타",
+   "orgLink": "https://www.gogung.go.kr/gogung/bbs/BMSR00002/view.do?boardId=7041&nextBoardId=&preBoardId=&menuNo=800040&gubunCd=&pageIndex=1",
+   "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160614&menuNo=200009",
+   "registered": "2026-12-21",
+   "source": "seoul-culture-portal",
+   "fetchedAt": "2026-12-21"
   }
  }
 }
