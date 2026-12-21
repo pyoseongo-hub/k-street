@@ -2825,5 +2825,49 @@
     "source": "한국관광공사 관광사진갤러리(포토코리아)",
     "license": "공공누리 제1유형",
     "fetchedAt": "2026-11-15"
+  },
+  "강남구|가로수길": {
+    "name": "가로수길",
+    "gu": "강남구",
+    "photos": [
+      {
+        "url": "https://tong.visitkorea.or.kr/cms2/website/51/4181751.jpg",
+        "title": "전남광주통합특별시 산림연구원 메타세쿼이아 가로수길",
+        "photographer": "이용선",
+        "createdAt": "20261201080523",
+        "contentId": "4181751"
+      },
+      {
+        "url": "https://tong.visitkorea.or.kr/cms2/website/52/4181752.jpg",
+        "title": "전남광주통합특별시 산림연구원 메타세쿼이아 가로수길",
+        "photographer": "이용선",
+        "createdAt": "20261201080929",
+        "contentId": "4181752"
+      },
+      {
+        "url": "https://tong.visitkorea.or.kr/cms2/website/53/4181753.jpg",
+        "title": "전남광주통합특별시 산림연구원 메타세쿼이아 가로수길",
+        "photographer": "이용선",
+        "createdAt": "20261201081337",
+        "contentId": "4181753"
+      },
+      {
+        "url": "https://tong.visitkorea.or.kr/cms2/website/56/4181756.jpg",
+        "title": "전남광주통합특별시 산림연구원 메타세쿼이아 가로수길",
+        "photographer": "이용선",
+        "createdAt": "20261201081743",
+        "contentId": "4181756"
+      },
+      {
+        "url": "https://tong.visitkorea.or.kr/cms2/website/59/4181759.jpg",
+        "title": "전남광주통합특별시 산림연구원 메타세쿼이아 가로수길",
+        "photographer": "이용선",
+        "createdAt": "20261201082149",
+        "contentId": "4181759"
+      }
+    ],
+    "source": "한국관광공사 관광사진갤러리(포토코리아)",
+    "license": "공공누리 제1유형",
+    "fetchedAt": "2026-12-21"
   }
 }
