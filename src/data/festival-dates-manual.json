@@ -555,15 +555,16 @@
       "gu": "종로구",
       "place": "광화문광장",
       "org": "서울시 · 서울윈터페스티벌",
-      "orgLink": "https://www.winta.co.kr/",
-      "page": "https://www.winta.co.kr/",
-      "source": "서울윈터페스티벌 공식 누리집 winta.co.kr 「세부 축제」 (사람이 확인)",
+      "orgLink": "https://news.seoul.go.kr/culture/archives/535691",
+      "page": "https://news.seoul.go.kr/culture/archives/535691",
+      "source": "서울시 문화 새소식 「서울라이트 광화문」 행사 상세 — 12-22 사용자 승인으로 링크 교체",
       "근거": [
+        "https://news.seoul.go.kr/culture/archives/535691",
         "https://www.winta.co.kr/"
       ],
       "고정": true,
-      "메모": "📌 사장님 지시 (2026-10-24): 「공식으로 바꾸고」. 펀서울(festacode=683)은 끝날을 2027-01-03 으로, 축제 공식 누리집은 2027-01-10 으로 적었다. 같은 누리집의 광화문 마켓도 1.10 이라 공식 쪽을 따른다. 「고정」이 펀서울보다 위에 깔린다.",
-      "fetchedAt": "2026-10-24"
+      "메모": "📌 10-24 사장님 지시로 winta.co.kr 고정 → 12-22 사장님 승인으로 공식 링크를 서울시 행사 상세로 교체. 전체 기간은 12.11~1.10 그대로. 서울시 상세: 광화문 미디어파사드만 2027.1.3 종료, 광장 행사는 1.10까지. 펀서울(683)은 끝날을 1.3으로 적었으나 공식 누리집·서울시 상세는 1.10 이라 1.10 유지.",
+      "fetchedAt": "2026-12-22"
     },
     "ks_5k": {
       "start": "2026-11-14",
@@ -990,21 +991,20 @@
       "fetchedAt": "2026-12-19"
     },
     "ks_63": {
-      "start": "2026-09-01",
+      "start": "2026-12-01",
       "end": "2027-02-28",
-      "title": "오간수교 미디어파사드 《청계 리브: 금빛 플로우》",
+      "title": "오간수교 미디어파사드 《청계 리브(LIVE): 프리즘》",
       "gu": "종로구",
-      "place": "오간수교 하부",
+      "place": "오간수교 상·하부",
       "org": "서울시",
-      "time": "매일 18:00~23:00",
-      "page": "https://mediahub.seoul.go.kr/archives/2020269",
-      "source": "내 손안에 서울 — 루틴이 찾아 반영",
+      "page": "https://news.seoul.go.kr/culture/archives/535718",
+      "source": "서울시 문화 새소식 — 12-22 사용자 승인 후 수정",
       "근거": [
-        "https://mediahub.seoul.go.kr/archives/2020269",
-        "https://mediahub.seoul.go.kr/archives/2020202"
+        "https://news.seoul.go.kr/culture/archives/535718",
+        "https://mediahub.seoul.go.kr/archives/2020269"
       ],
-      "메모": "🔎 12-19 반영. 무료.",
-      "fetchedAt": "2026-12-19"
+      "메모": "🔎 12-22 수정. 이번 회차 《프리즘》 2026.12.1~2027.2.28 (서울시 상세, 12.21 수정본). 개별 안내 20~23시와 종합 안내 18~23시가 달라 시간을 비웠고, 상세에 요금이 없어 무료 표기도 뺐다.",
+      "fetchedAt": "2026-12-22"
     },
     "ks_64": {
       "start": "2027-01-01",
@@ -1091,16 +1091,17 @@
       "end": "2027-02-21",
       "title": "선사고대기획전 《다시, 한성 Hanseong, Once Again》",
       "gu": "송파구",
-      "place": "한성백제박물관 상설전시실 안 특별전 공간",
+      "place": "한성백제박물관 상설전시실 2존 내 기획전시실",
       "org": "한성백제박물관",
-      "page": "https://baekjemuseum.seoul.go.kr/",
-      "source": "서울시 한성백제박물관 보도자료를 실은 연합뉴스·세계타임즈 — 루틴이 찾아 반영",
+      "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160638&menuNo=200009",
+      "source": "서울문화포털 전시 상세 — 12-22 사용자 승인 후 수정",
       "근거": [
-        "https://www.yna.co.kr/view/AKR20261218049000004",
-        "https://thesegye.com/news/view/1065576433674559"
+        "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160638&menuNo=200009",
+        "https://www.yna.co.kr/view/AKR20261218049000004"
       ],
-      "메모": "🔎 12-20 반영. 두 매체가 같은 날짜(12.22 화~2.21 일, 요일이 2026 달력과 맞음). 박물관 누리집은 관람료 무료라고 적지만 특별·기획전은 따로일 수 있어 이 전시 요금은 적지 않았고, 누리집 안내(09–18시)와 다른 자료의 운영시간이 달라 시간도 비웠다.",
-      "fetchedAt": "2026-12-20"
+      "메모": "🔎 12-22 수정. 서울문화포털 상세에서 장소(상설전시실 2존 내 기획전시실)·09:00~18:00·무료 확인. 날짜는 그대로(12.22~2.21).",
+      "fetchedAt": "2026-12-22",
+      "time": "09:00~18:00"
     },
     "ks_6a": {
       "start": "2026-12-08",
@@ -1136,6 +1137,156 @@
       ],
       "메모": "🔎 12-20 반영. 전시기간·무료는 서울진, 운영시간·휴관(월요일·1월 1일·설 추석 연휴)은 서울아트책보고 누리집.",
       "fetchedAt": "2026-12-20"
+    },
+    "ks_6c": {
+      "start": "2026-12-09",
+      "end": "2027-04-11",
+      "title": "《적응의 역학》",
+      "gu": "관악구",
+      "place": "서울시립 남서울미술관 2층",
+      "org": "서울시립미술관",
+      "page": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1614453",
+      "source": "서울시립미술관 — 12-22 사용자 승인 후 반영",
+      "근거": [
+        "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1614453"
+      ],
+      "메모": "🔎 12-22 반영. 날짜는 공식 페이지 대조. 무료·월요일/1월 1일 휴관·평일 10~20시, 주말 10~18시(미술관 상세).",
+      "fetchedAt": "2026-12-22"
+    },
+    "ks_6d": {
+      "start": "2026-11-25",
+      "end": "2027-03-21",
+      "title": "《확산의 물결》",
+      "gu": "도봉구",
+      "place": "서울시립 사진미술관 2층",
+      "org": "서울시립미술관",
+      "page": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607817",
+      "source": "서울시립미술관 — 12-22 사용자 승인 후 반영",
+      "근거": [
+        "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607817"
+      ],
+      "메모": "🔎 12-22 반영. 날짜는 공식 페이지 대조. 무료·월요일/1월 1일 휴관(미술관 상세).",
+      "fetchedAt": "2026-12-22"
+    },
+    "ks_6e": {
+      "start": "2026-11-17",
+      "end": "2027-03-28",
+      "title": "《도시의 경계, 중랑천》",
+      "gu": "성동구",
+      "place": "청계천박물관 기획전시실",
+      "org": "청계천박물관",
+      "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160328&menuNo=200009",
+      "source": "서울문화포털 — 12-22 사용자 승인 후 반영",
+      "근거": [
+        "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160328&menuNo=200009"
+      ],
+      "메모": "🔎 12-22 반영. 날짜는 공식 페이지 대조. 무료·화~일 9~18시·월요일/1월 1일 휴관(문화포털 상세).",
+      "fetchedAt": "2026-12-22"
+    },
+    "ks_6f": {
+      "start": "2026-11-20",
+      "end": "2027-02-28",
+      "title": "《서울탐험대》",
+      "gu": "중구",
+      "place": "서울시청 지하 1층 내친구서울관 1·2관 사이 로비",
+      "org": "서울갤러리",
+      "page": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160249&menuNo=200010",
+      "source": "서울문화포털 — 12-22 사용자 승인 후 반영",
+      "근거": [
+        "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160249&menuNo=200010"
+      ],
+      "메모": "🔎 12-22 반영. 날짜는 공식 페이지 대조. 무료·월~목 9~19시, 금~토 9~21시(문화포털 상세).",
+      "fetchedAt": "2026-12-22"
+    },
+    "ks_6g": {
+      "start": "2026-11-07",
+      "end": "2027-02-28",
+      "title": "BIG 기획전 《MATERIALISM》",
+      "gu": "중구",
+      "place": "서울도시건축전시관",
+      "org": "서울도시건축전시관",
+      "page": "https://sca.seoul.go.kr/seoulhour/site/urbanArch/exhibition/exhibitNow/1329",
+      "source": "서울도시건축전시관 — 12-22 사용자 승인 후 반영",
+      "근거": [
+        "https://sca.seoul.go.kr/seoulhour/site/urbanArch/exhibition/exhibitNow/1329"
+      ],
+      "메모": "🔎 12-22 반영. 날짜는 공식 페이지 대조. 무료(전시관 상세). 문화포털의 2.26 표기와 달라 전시관 자체 안내의 2.28 을 따름.",
+      "fetchedAt": "2026-12-22"
+    },
+    "ks_6h": {
+      "start": "2026-12-22",
+      "end": "2027-03-11",
+      "title": "《서울의 공원, 그 이후》",
+      "gu": "중구",
+      "place": "서울시청 본관 8층 하늘광장 갤러리",
+      "org": "서울시",
+      "page": "https://www.seoul.go.kr/news/news_report.do?nttNo=472607",
+      "source": "서울시 보도자료 — 12-22 사용자 승인 후 반영",
+      "근거": [
+        "https://www.seoul.go.kr/news/news_report.do?nttNo=472607"
+      ],
+      "메모": "🔎 12-22 반영. 날짜는 공식 페이지 대조. 평일 10~17시(보도자료). 요금 문구는 못 찾아 적지 않음.",
+      "fetchedAt": "2026-12-22"
+    },
+    "ks_6i": {
+      "start": "2026-12-16",
+      "end": "2027-01-31",
+      "title": "《Souvenirs: 장소의 기억들》",
+      "gu": "종로구",
+      "place": "서울공예박물관 전시3동 1층 쇼윈도 갤러리",
+      "org": "서울공예박물관",
+      "page": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/207",
+      "source": "서울공예박물관 — 12-22 사용자 승인 후 반영",
+      "근거": [
+        "https://craftmuseum.seoul.go.kr/exhibit/plan/view/207"
+      ],
+      "메모": "🔎 12-22 반영. 날짜는 공식 페이지 대조. 요금 문구는 전시 상세에 없어 적지 않음.",
+      "fetchedAt": "2026-12-22"
+    },
+    "ks_6j": {
+      "start": "2026-12-01",
+      "end": "2027-06-27",
+      "title": "《딜쿠샤 앳 홈》",
+      "gu": "종로구",
+      "place": "딜쿠샤 2층 기획전시실",
+      "org": "서울역사박물관",
+      "page": "https://museum.seoul.go.kr/www/board/NR_boardView.do?bbsCd=1002&q_exhSttus=next&seq=20261120192459446",
+      "source": "서울역사박물관 — 12-22 사용자 승인 후 반영",
+      "근거": [
+        "https://museum.seoul.go.kr/www/board/NR_boardView.do?bbsCd=1002&q_exhSttus=next&seq=20261120192459446"
+      ],
+      "메모": "🔎 12-22 반영. 날짜는 공식 페이지 대조. 무료·화~일 9~18시·월요일/1월 1일 휴관. 박물관 누리집은 로그인이 걸려 서울시 내 손안에 서울·연합뉴스로 확인.",
+      "fetchedAt": "2026-12-22"
+    },
+    "ks_6k": {
+      "start": "2026-11-27",
+      "end": "2027-02-21",
+      "title": "《삼국사기, 삼국유사 - 백제를 기록하다》",
+      "gu": "송파구",
+      "place": "한성백제박물관 기획전시실 1·2",
+      "org": "한성백제박물관",
+      "page": "https://baekjemuseum.seoul.go.kr/module/index.jsp?boardid=a&code=DP&mmode=content&mpid=SBM0203000000&pid=23715",
+      "source": "한성백제박물관 — 12-22 사용자 승인 후 반영",
+      "근거": [
+        "https://baekjemuseum.seoul.go.kr/module/index.jsp?boardid=a&code=DP&mmode=content&mpid=SBM0203000000&pid=23715"
+      ],
+      "메모": "🔎 12-22 반영. 날짜는 공식 페이지 대조. 요금 문구는 전시 상세에 없어 적지 않음.",
+      "fetchedAt": "2026-12-22"
+    },
+    "ks_6l": {
+      "start": "2026-12-01",
+      "end": "2027-02-28",
+      "title": "《씨앗을 큐레이팅하다》",
+      "gu": "강서구",
+      "place": "서울식물원 식물문화센터 1층 씨앗도서관",
+      "org": "서울식물원",
+      "page": "https://mediahub.seoul.go.kr/archives/2020265",
+      "source": "서울시 내 손안에 서울(시민기자 기사) — 12-22 사용자 승인 후 반영",
+      "근거": [
+        "https://mediahub.seoul.go.kr/archives/2020265"
+      ],
+      "메모": "🔎 12-22 반영. 날짜는 공식 페이지 대조. 요금 안내는 없어 적지 않음. 같은 건물 전시온실은 유료라 별개.",
+      "fetchedAt": "2026-12-22"
     }
   }
 }
