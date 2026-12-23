@@ -818,6 +818,7 @@ function pageFor(p: Place, sameGu: Place[], lang: Language = "en"): string {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}${showKo ? ` (${esc(p.name)})` : ""} — ${esc(guName)}, ${esc(S.seoul)} | K-Street</title>
 <script defer src="/visitor-count.js" data-detail></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b6d6c54f928a4fccb49fe1c4cb96f22e"}'></script>
 <meta name="description" content="${esc(desc)}">
 ${ROBOTS}
 <link rel="canonical" href="${url}">
@@ -1183,6 +1184,7 @@ function hubPage(o: {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(o.title)}</title>
 <script defer src="/visitor-count.js"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b6d6c54f928a4fccb49fe1c4cb96f22e"}'></script>
 <meta name="description" content="${esc(o.desc)}">
 ${ROBOTS}
 <link rel="canonical" href="${url}">
