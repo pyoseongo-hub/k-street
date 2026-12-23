@@ -1,5 +1,5 @@
 {
-  "받은날": "2026-12-22",
+  "받은날": "2026-12-23",
   "기간": {
     "부터": "2026-01-01",
     "까지": "2028-01-01"
@@ -5945,6 +5945,18 @@
       "realm": "행사/축제",
       "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/88e2887e16ba4e2384841361134d7608.jpg",
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=413171"
+    },
+    {
+      "seq": "414506",
+      "title": "진도 차없는거리 삼락문화로 「삼락판」",
+      "start": "2026-12-19",
+      "end": "2026-12-26",
+      "place": "진도읍 옥주길 1~29 일대 / 옥주골창작소 맞은편 주차장 및 수협 맞은편 주차장",
+      "area": "전남광주통합",
+      "sigungu": "진도군",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/375108e6538343a78ac36cc8cfdb75b1.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=414506"
     },
     {
       "seq": "406490",

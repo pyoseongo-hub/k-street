@@ -5459,6 +5459,19 @@
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=413226"
   },
   {
+    "id": "cf_414506",
+    "city": "jeonnam",
+    "gu": "진도군",
+    "category": "festival",
+    "name": "진도 차없는거리 삼락문화로 「삼락판」",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 12,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=414506"
+  },
+  {
     "id": "cf_410370",
     "city": "seoul",
     "gu": "강남구",
