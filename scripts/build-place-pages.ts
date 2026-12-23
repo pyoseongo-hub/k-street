@@ -26,7 +26,7 @@
 import { mkdirSync, writeFileSync, readFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { ALL_PLACES, ALL_FESTIVALS, type Place } from "../src/data/seed";
+import { ALL_PLACES, ALL_FESTIVALS, ARCHIVED_FESTIVALS, isArchivedFestival, type Place } from "../src/data/seed";
 import { translateText, loadAllPlaceTranslations } from "../src/lib/placeText";
 import { getMapLinks } from "../src/lib/mapLinks";
 import { galleryShotsFor } from "../src/lib/photoGallery";
@@ -236,6 +236,8 @@ const HUBS = Object.fromEntries(
 const ALL: Place[] = [
   ...new Map([...ALL_PLACES, ...ALL_FESTIVALS].map((p) => [p.id, p])).values(),
 ].filter((p) => (p.city ?? "seoul") === PAGE_CITY);
+
+const DETAIL_PAGES = [...ALL, ...ARCHIVED_FESTIVALS.filter((p) => (p.city ?? "seoul") === PAGE_CITY)];
 
 // ── 주소(slug) ────────────────────────────────────────────────────────────
 //
@@ -608,6 +610,22 @@ function stationHtml(p: Place, lang: Language): string {
   );
 }
 
+const COUNTDOWN_WARNING: Partial<Record<Language, string>> = {
+  "ko": "마포구의회 2026년 9월 15일 회의록에 따르면 구청은 공공 카운트다운 사업을 폐지했습니다. 서울시 펀서울에는 여전히 ‘예정’으로 표시되어 있지만 실제 개최는 확인되지 않았습니다. 주최 측이 공식 확인하기 전에는 이 행사를 기준으로 방문 일정을 잡지 마세요.",
+  "en": "Mapo District discontinued its public countdown project, according to its council minutes of September 15, 2026. Seoul’s Fun Seoul listing still says “planned,” but the event has not been confirmed. Do not plan a visit around it unless the organizer confirms it.",
+  "ja": "麻浦区は公共カウントダウン事業を廃止しました。ソウル市は「予定」としていますが、開催は未確認です。主催者の確認前に訪問を計画しないでください。",
+  "zh": "麻浦区已停止公共倒计时项目。首尔市仍标为计划中，但尚未确认举办。请在主办方确认后再安排出行。",
+  "zh-TW": "麻浦區已停止公共倒數計時計畫。首爾市仍標示為預定，但尚未確認舉辦。請在主辦方確認後再安排出行。",
+  "vi": "Quận Mapo đã dừng chương trình đếm ngược công cộng. Seoul vẫn ghi dự kiến nhưng chưa xác nhận. Hãy chờ ban tổ chức xác nhận trước khi lên lịch.",
+  "es": "Mapo puso fin al programa público de cuenta atrás. Seúl aún lo lista como previsto, pero no está confirmado. Espera confirmación antes de planear la visita.",
+  "fr": "Mapo a arrêté son programme public de compte à rebours. Séoul l’indique toujours comme prévu, mais sa tenue n’est pas confirmée. Attendez la confirmation de l’organisateur.",
+  "de": "Mapo hat das öffentliche Countdown-Programm eingestellt. Seoul führt es noch als geplant, aber die Veranstaltung ist nicht bestätigt. Warten Sie auf die Bestätigung des Veranstalters.",
+  "ru": "Мапхо прекратил программу публичного обратного отсчёта. Сеул всё ещё указывает её как запланированную, но проведение не подтверждено. Дождитесь подтверждения организатора.",
+  "id": "Mapo menghentikan program hitung mundur publik. Seoul masih mencantumkannya sebagai rencana, tetapi acara belum dikonfirmasi. Tunggu konfirmasi penyelenggara.",
+  "th": "เขตมาโพยุติโครงการนับถอยหลังสาธารณะ กรุงโซลยังระบุว่าอยู่ในแผน แต่ยังไม่ยืนยันการจัดงาน โปรดรอการยืนยันจากผู้จัด"
+};
+const COUNTDOWN_COUNCIL = "https://council.mapo.go.kr/record/recordView.do?key=b15fd755841587b105830503fb9d1af255cd953170c5473056561a3cf14e77a345ca390e8790e3cc";
+
 function pageFor(p: Place, sameGu: Place[], lang: Language = "en"): string {
   const slug = savedSlugs[p.id];
   const S = STRINGS[lang];
@@ -622,7 +640,8 @@ function pageFor(p: Place, sameGu: Place[], lang: Language = "en"): string {
   // 구 이름도 앱과 **같은 표**를 쓴다 — 「종로구」/「Jongno-gu」/「鍾路区」.
   const guName = districtFullName(p.gu, lang);
   const title = translateText(p.name, lang);
-  const note = p.note ? translateText(p.note, lang) : "";
+  const archived = isArchivedFestival(p.id);
+  const note = archived ? (COUNTDOWN_WARNING[lang] ?? COUNTDOWN_WARNING.en ?? "") : p.note ? translateText(p.note, lang) : "";
   // 갈래 이름 — 영어는 곳 페이지에 어울리는 단수형(「Traditional market」)을 쓰고,
   // 나머지 언어는 앱이 이미 가진 딱지를 그대로 쓴다(시장·축제·박물관…).
   const kind =
@@ -743,7 +762,7 @@ function pageFor(p: Place, sameGu: Place[], lang: Language = "en"): string {
   //    ⏳ 오늘 기준으로 해당되는 축제는 **0곳**이다(관광공사에 2026년 회차가 아직 없다).
   //       올라오는 순간 `fetch-festival-dates` 의 「🆕 화면에 없는 새 축제」 알림이 울리고,
   //       그 뒤 이 코드가 저절로 Festival 로 내보낸다. 손댈 것이 없다.
-  const ev = p.category === "festival" ? upcomingEventDates(p) : undefined;
+  const ev = p.category === "festival" && !isArchivedFestival(p.id) ? upcomingEventDates(p) : undefined;
 
   const jsonLd: Record<string, unknown> = ev
     ? {
@@ -853,7 +872,7 @@ ${
     : ""
 }
 
-${note ? `<p class="note">${esc(note)}</p>` : ""}
+${archived ? `<aside class="note" aria-label="${lang === "ko" ? "개최 미확인" : "Event not confirmed"}"><strong>⚠ ${esc(note)}</strong><br><a href="${esc(COUNTDOWN_COUNCIL)}" rel="noopener">${lang === "ko" ? "마포구의회 회의록" : "Mapo District Council minutes"}</a></aside>` : note ? `<p class="note">${esc(note)}</p>` : ""}
 
 <dl>
 <dt>${esc(S.what)}</dt><dd>${esc(kind)}</dd>
@@ -1000,7 +1019,7 @@ for (const p of ALL) {
 //    (`/ja/place/…/`) — 이미 낸 주소는 안 바꾼다(page-strings.ts 주석).
 let written = 0;
 for (const lang of PAGE_LANGS) {
-  for (const p of ALL) {
+  for (const p of DETAIL_PAGES) {
     const dir = join(DIST, ...langPath(lang, `place/${savedSlugs[p.id]}`).split("/"));
     mkdirSync(dir, { recursive: true });
     writeFileSync(join(dir, "index.html"), pageFor(p, byGu.get(p.gu) ?? [], lang));
@@ -1799,7 +1818,7 @@ const urls = [
   // 🌏 12개 언어판을 다 적는다. 언어판끼리는 hreflang 으로 묶여 있으므로
   //    구글이 「같은 페이지 12장」이 아니라 「한 페이지의 12개 언어」로 읽는다.
   ...PAGE_LANGS.flatMap((lang) =>
-    ALL.map(
+    DETAIL_PAGES.map(
       (p) =>
         `  <url><loc>${SITE}/${langPath(lang, `place/${savedSlugs[p.id]}/`)}</loc>` +
         `<changefreq>weekly</changefreq><priority>${lang === "en" ? "0.7" : "0.6"}</priority></url>`

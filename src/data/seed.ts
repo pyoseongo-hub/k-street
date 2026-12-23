@@ -884,6 +884,10 @@ export const FESTIVALS_NIGHT_MARKET: Place[] = [
   { id: "nm_9", gu: "구로구", category: "festival", name: "개봉중앙골목시장 야식축제", startMonth: 10, endMonth: 10, note: "제3회. 개봉중앙 골목형상점가, 16~20시. 공연·체험·먹거리", monthSource: "구로구 보도자료 — 웹이코노미·산경일보·G밸리타임스가 같이 전함", confirmed: true },
 ];
 
+// Keep the disputed event's detail URL, not a recommendation.
+export const isArchivedFestival = (id: string) => id === "fs_564";
+export const ARCHIVED_FESTIVALS = FESTIVALS_FROM_FUNSEOUL.filter((p) => isArchivedFestival(p.id));
+
 const ALL_PLACES_RAW: Place[] = [
   ...FESTIVALS,
   ...MARKETS,
@@ -1195,7 +1199,7 @@ function withTextOnlyPlaces(list: Place[]): Place[] {
 }
 /** 🙈 사람이 「관광 앱에 안 맞다」고 정한 곳 — place-hide-list.json (이유가 거기 적혀 있다). */
 const HIDE = (hiddenPlaces as { 곳?: Record<string, string> })["곳"] ?? {};
-export const ALL_PLACES: Place[] = withTextOnlyPlaces(ALL_PLACES_PREP.filter((p) => !HIDE[p.id])).map(withOverview);
+export const ALL_PLACES: Place[] = withTextOnlyPlaces(ALL_PLACES_PREP.filter((p) => !HIDE[p.id] && !isArchivedFestival(p.id))).map(withOverview);
 const SHOWN_IDS = new Set(ALL_PLACES.map((p) => p.id));
 
 /** 사진이 없어 가려진 곳 — 2026-10-26 부터는 이름이 겹쳐 빠진 쌍둥이만 남는다. */
@@ -1290,7 +1294,7 @@ export const ALL_FESTIVALS: Place[] = (() => {
     ...서울밖축제.filter((p) => !이미있음.has(p.id)),
   ];
 })()
-  .filter((p) => !isPlaceholder(p))
+  .filter((p) => !isPlaceholder(p) && !isArchivedFestival(p.id))
   // 🙈 사람이 "이건 안 내보낸다"고 정한 것(Place.hidden). 자료는 남아 있지만
   //    어느 화면에도 안 나온다 — 이유는 그 항목의 hidden에 적혀 있다.
   .filter((p) => !p.hidden)
