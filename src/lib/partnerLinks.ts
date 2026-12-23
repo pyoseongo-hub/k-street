@@ -6,6 +6,7 @@
 // 🚨 주소를 코드 여기저기에 박지 않는다. **이 파일 하나만** 고치면 되게 둔다 —
 //    저쪽이 주소를 바꾸는 날, 어디를 고쳐야 하는지 찾아다니지 않으려고.
 import { districtFullName } from "../data/districtNamesEn";
+import { SEOUL_DISTRICTS } from "../data/districts";
 import type { Language } from "./translations";
 
 /** 저쪽 주소의 뿌리. */
@@ -70,6 +71,8 @@ export function partnerLang(lang: Language): string {
  */
 export function eatNearbyUrl(gu: string, lang: Language = "en"): string | null {
   if (!PARTNER_READY) return null;
+  // 서울 25개 구만 저쪽(Kfood)에 페이지가 있다. 그 밖은 404 라 링크를 그리지 않는다 (2026-12-23).
+  if (!SEOUL_DISTRICTS.includes(gu)) return null;
   const slug = partnerSlug(gu);
   if (!slug) return null;
   return `${BASE}/seoul/${slug}?hl=${partnerLang(lang)}`;
