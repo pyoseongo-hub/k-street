@@ -626,6 +626,45 @@ const COUNTDOWN_WARNING: Partial<Record<Language, string>> = {
 };
 const COUNTDOWN_COUNCIL = "https://council.mapo.go.kr/record/recordView.do?key=b15fd755841587b105830503fb9d1af255cd953170c5473056561a3cf14e77a345ca390e8790e3cc";
 
+// Five existing festival URLs with independently verified English detail copy; no change to slug generation.
+const REVIEWED_EVENT_EN: Record<string, { slug: string; title: string; note: string; meta: string; source: string }> = {
+  "cf_409451": {
+    "slug": "2026-58",
+    "title": "Seongbuk Generations Together Festival 2026",
+    "note": "The December 4, 2026 event at Dongduk Women’s University’s centennial hall and Wolgok Moonlight Square brought local residents and the university together for an arts exhibition, performances and activity booths. This edition has ended.",
+    "meta": "A December 4, 2026 community arts festival at Dongduk Women’s University and Wolgok Moonlight Square in Seongbuk-gu, Seoul. This edition has ended.",
+    "source": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=990"
+  },
+  "cf_409834": {
+    "slug": "2026-59",
+    "title": "Dapsimni Kids Film Wonderland 2026",
+    "note": "On December 6, 2026, the Dapsimni Film and Media Arts Center scheduled a family event in Dongdaemun-gu with children’s movie screenings, media and arts education, craft-making and play activities. This edition has ended.",
+    "meta": "December 6, 2026 family film day in Seoul’s Dongdaemun-gu, with movie screenings and creative media activities at Dapsimni. This edition has ended.",
+    "source": "https://ddmac.or.kr/sub04/sub01.php?type=view&uid=9713"
+  },
+  "cf_413351": {
+    "slug": "2026-60",
+    "title": "Namsangol Winter Solstice Festival 2026",
+    "note": "The December 19, 2026 Dongji program at Namsangol Hanok Village explored Korean winter solstice traditions associated with red beans and wishes for the new year. The schedule included a children’s Korean musical and a red-bean-themed craft activity. This edition has ended.",
+    "meta": "A December 19, 2026 celebration of Korean Dongji winter solstice traditions at Namsangol Hanok Village, Jung-gu, Seoul. This edition has ended.",
+    "source": "https://www.kculture.or.kr/brd/board/399/L/menu/498?bbIdx=17436&brdType=R"
+  },
+  "cf_410370": {
+    "slug": "2026-61",
+    "title": "Korean Small Manufacturers Festa 2026 at SETEC",
+    "note": "The December 22–23, 2026 exhibition at SETEC in Gangnam showcased products by small Korean manufacturers, from fashion, beauty and food to home goods and technology, with demonstrations, talks and hands-on programs. This edition has ended.",
+    "meta": "December 22–23, 2026 at SETEC, Gangnam-gu: a small manufacturers showcase featuring Korean fashion, food, beauty and making demonstrations. Ended.",
+    "source": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2309&searchCondition=0"
+  },
+  "cf_406032": {
+    "slug": "2026-62",
+    "title": "Busan Citizens’ Courtyard Festival 2026",
+    "note": "Busan Cultural Center’s autumn performance series was scheduled on selected dates from September 19 to November 14, 2026. Performances were listed for Busan Citizens’ Hall plaza in Dong-gu and Lotte Mall East Busan in Gijang-gun, including music, dance, magic and juggling. This edition has ended.",
+    "meta": "Busan’s autumn arts series, September 19–November 14, 2026, at Citizens’ Hall in Dong-gu and Lotte Mall East Busan in Gijang. This edition has ended.",
+    "source": "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6372&menuCd=DOM_000000204012000000"
+  }
+};
+
 function pageFor(p: Place, sameGu: Place[], lang: Language = "en"): string {
   const slug = savedSlugs[p.id];
   const S = STRINGS[lang];
@@ -639,9 +678,10 @@ function pageFor(p: Place, sameGu: Place[], lang: Language = "en"): string {
   const HS = HUBS[HL] as HubStrings;
   // 구 이름도 앱과 **같은 표**를 쓴다 — 「종로구」/「Jongno-gu」/「鍾路区」.
   const guName = districtFullName(p.gu, lang);
-  const title = translateText(p.name, lang);
+  const reviewed = lang === "en" ? REVIEWED_EVENT_EN[p.id] : undefined;
+  const title = reviewed?.title ?? translateText(p.name, lang);
   const archived = isArchivedFestival(p.id);
-  const note = archived ? (COUNTDOWN_WARNING[lang] ?? COUNTDOWN_WARNING.en ?? "") : p.note ? translateText(p.note, lang) : "";
+  const note = archived ? (COUNTDOWN_WARNING[lang] ?? COUNTDOWN_WARNING.en ?? "") : reviewed?.note ?? (p.note ? translateText(p.note, lang) : "");
   // 갈래 이름 — 영어는 곳 페이지에 어울리는 단수형(「Traditional market」)을 쓰고,
   // 나머지 언어는 앱이 이미 가진 딱지를 그대로 쓴다(시장·축제·박물관…).
   const kind =
@@ -685,7 +725,7 @@ function pageFor(p: Place, sameGu: Place[], lang: Language = "en"): string {
   // 검색 결과는 160자쯤에서 자른다. 우리가 먼저 **낱말 경계에서** 자르는 편이
   // 말 중간에 잘려 나가는 것보다 낫다.
   const desc =
-    raw.length <= 160 ? raw : raw.slice(0, 160).replace(/\s+\S*$/, "") + "…";
+    reviewed?.meta ?? (raw.length <= 160 ? raw : raw.slice(0, 160).replace(/\s+\S*$/, "") + "…");
 
   const when = whenLabel(p, lang);
 
@@ -835,7 +875,7 @@ function pageFor(p: Place, sameGu: Place[], lang: Language = "en"): string {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)}${showKo ? ` (${esc(p.name)})` : ""} — ${esc(guName)}, ${esc(S.seoul)} | K-Street</title>
+<title>${esc(title)}${showKo && !reviewed ? ` (${esc(p.name)})` : ""} — ${esc(guName)}, ${esc(S.seoul)} | K-Street</title>
 <script defer src="/visitor-count.js" data-detail></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b6d6c54f928a4fccb49fe1c4cb96f22e"}'></script>
 <meta name="description" content="${esc(desc)}">
@@ -874,6 +914,7 @@ ${
 
 ${archived ? `<aside class="note" aria-label="${lang === "ko" ? "개최 미확인" : "Event not confirmed"}"><strong>⚠ ${esc(note)}</strong><br><a href="${esc(COUNTDOWN_COUNCIL)}" rel="noopener">${lang === "ko" ? "마포구의회 회의록" : "Mapo District Council minutes"}</a></aside>` : note ? `<p class="note">${esc(note)}</p>` : ""}
 
+${reviewed ? `<p class="note">Source: <a href="${esc(reviewed.source)}" rel="nofollow noopener">Official program announcement</a></p>` : ""}
 <dl>
 <dt>${esc(S.what)}</dt><dd>${esc(kind)}</dd>
 ${
