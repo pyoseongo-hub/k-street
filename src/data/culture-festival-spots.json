@@ -5576,6 +5576,32 @@
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=412173"
   },
   {
+    "id": "cf_414845",
+    "city": "gangwon",
+    "gu": "평창군",
+    "category": "festival",
+    "name": "2027 대관령 눈꽃축제",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 1,
+    "endMonth": 2,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=414845"
+  },
+  {
+    "id": "cf_414826",
+    "city": "gangwon",
+    "gu": "태백시",
+    "category": "festival",
+    "name": "제34회 태백산 눈축제",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 1,
+    "endMonth": 2,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=414826"
+  },
+  {
     "id": "cf_407374",
     "city": "chungnam",
     "gu": "논산시",
