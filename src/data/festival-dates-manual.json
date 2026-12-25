@@ -704,18 +704,42 @@
     "ks_5n": {
       "start": "2026-12-31",
       "end": "2027-01-01",
-      "title": "제야의 종 타종행사",
+      "title": "2026 제야의 종 타종행사",
       "gu": "종로구",
-      "place": "보신각",
+      "place": "서울 보신각 일대",
       "org": "서울시",
-      "page": "https://www.seoul.go.kr/news/news_report.do?nttNo=449188",
-      "source": "서울시 보도자료 — 루틴이 찾아 반영",
+      "page": "https://www.seoul.go.kr/story/bell/mobile.html",
+      "source": "서울시 공식 제야의 종 안내",
       "근거": [
         "https://www.seoul.go.kr/news/news_report.do?nttNo=449188",
-        "https://mediahub.seoul.go.kr/archives/2019920"
+        "https://mediahub.seoul.go.kr/archives/2019920",
+        "https://www.seoul.go.kr/story/bell/mobile.html",
+        "https://topis.seoul.go.kr/"
       ],
-      "메모": "🔎 「행사 수집·보고」 루틴이 찾았다. 12월 31일 밤 보신각. 시각·교통통제는 해마다 바뀌어 적지 않았다.",
-      "fetchedAt": "2026-12-03"
+      "메모": "2026-12-25 공식 교통대책 확인. 종각역 무정차·출입구 통제, 대체역과 연장운행 안내는 행사 설명에 반영.",
+      "fetchedAt": "2026-12-25",
+      "lat": 37.5697673859634,
+      "lng": 126.983677617361,
+      "time": "2026.12.31. 23:15 ~ 2027.1.1. 00:25",
+      "고정": true
+    },
+    "3434800": {
+      "start": "2026-12-18",
+      "end": "2027-02-10",
+      "title": "제4회 온천천 빛 축제",
+      "gu": "동래구",
+      "place": "동래역 4번 출구 ~ 수안초등학교",
+      "time": "17:00–23:00 KST",
+      "org": "동래구",
+      "page": "https://www.dongnae.go.kr/index.dongnae?menuCd=DOM_000000403007000000",
+      "source": "동래구 공식 안내 · 한국관광공사 축제 3434800",
+      "근거": [
+        "https://www.dongnae.go.kr/index.dongnae?menuCd=DOM_000000403007000000",
+        "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cmsCntntsId=3434800"
+      ],
+      "메모": "제4회 온천천 빛 축제는 2026년 12월 18일~2027년 2월 10일 매일 17:00~23:00 무료 관람. 동래역 4번 출구에서 수안초등학교까지 이어집니다. 푸드트럭(14:00~22:00)과 체험 행사는 12월 31일까지만 운영합니다.",
+      "fetchedAt": "2026-12-25",
+      "고정": true
     },
     "ks_5o": {
       "start": "2026-11-28",

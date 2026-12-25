@@ -33,4 +33,12 @@
 import type { Place } from "./seed";
 import raw from "./busan-places.json";
 
-export const BUSAN_PLACES: Place[] = raw as Place[];
+// 2026–27 동래구 공식 일정: 관광공사 생성 파일의 비어 있는 달을 해당 ID만 보완한다.
+export const BUSAN_PLACES: Place[] = (raw as Place[]).map((p) => p.id === "3434800" ? {
+  ...p,
+  startMonth: 12,
+  endMonth: 2,
+  monthSource: "동래구 공식 안내 · 한국관광공사 축제 3434800 (2026.12.18–2027.2.10)",
+  note: "제4회 온천천 빛 축제는 2026년 12월 18일~2027년 2월 10일 매일 17:00~23:00 무료 관람. 동래역 4번 출구에서 수안초등학교까지 이어집니다. 푸드트럭(14:00~22:00)과 체험 행사는 12월 31일까지만 운영합니다.",
+  officialUrl: "https://www.dongnae.go.kr/index.dongnae?menuCd=DOM_000000403007000000",
+} : p);
