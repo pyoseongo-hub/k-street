@@ -10,7 +10,7 @@
     "",
     "✋ 지우지는 않는다. 그 축제는 **내년에 또 열린다** — 자리는 남기고 상태만 바꾼다."
   ],
-  "받은날": "2026-12-27",
+  "받은날": "2026-12-28",
   "곳": {
     "ks_1": {
       "start": "2026-10-03",
@@ -199,6 +199,12 @@
       "title": "2025 제야의 종 타종행사",
       "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=323"
     },
+    "ks_5v": {
+      "start": "2026-12-18",
+      "end": "2026-12-27",
+      "title": "2026 한강플플 크리스마스 캔디케인",
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=994"
+    },
     "fs_612": {
       "start": "2026-09-06",
       "end": "2026-10-25",
@@ -268,6 +274,12 @@
       "end": "2026-12-08",
       "title": "2026 서울 한국춤 페스티벌",
       "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=991"
+    },
+    "fs_316": {
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "title": "2026 로맨틱한강 크리스마스 마켓",
+      "page": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=415"
     },
     "tour_2618971": {
       "start": "2026-10-17",
