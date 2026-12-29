@@ -2869,5 +2869,49 @@
     "source": "한국관광공사 관광사진갤러리(포토코리아)",
     "license": "공공누리 제1유형",
     "fetchedAt": "2026-12-21"
+  },
+  "종로구|수성동계곡": {
+    "name": "수성동계곡",
+    "gu": "종로구",
+    "photos": [
+      {
+        "url": "https://tong.visitkorea.or.kr/cms2/website/18/4149418.jpg",
+        "title": "수성동계곡",
+        "photographer": "고요한",
+        "createdAt": "20261109134616",
+        "contentId": "4149418"
+      },
+      {
+        "url": "https://tong.visitkorea.or.kr/cms2/website/20/4149420.jpg",
+        "title": "수성동계곡",
+        "photographer": "고요한",
+        "createdAt": "20261109134737",
+        "contentId": "4149420"
+      },
+      {
+        "url": "https://tong.visitkorea.or.kr/cms2/website/22/4149422.jpg",
+        "title": "수성동계곡",
+        "photographer": "고요한",
+        "createdAt": "20261109134901",
+        "contentId": "4149422"
+      },
+      {
+        "url": "https://tong.visitkorea.or.kr/cms2/website/24/4149424.jpg",
+        "title": "수성동계곡",
+        "photographer": "고요한",
+        "createdAt": "20261109135022",
+        "contentId": "4149424"
+      },
+      {
+        "url": "https://tong.visitkorea.or.kr/cms2/website/32/4149432.jpg",
+        "title": "수성동계곡",
+        "photographer": "고요한",
+        "createdAt": "20261109135144",
+        "contentId": "4149432"
+      }
+    ],
+    "source": "한국관광공사 관광사진갤러리(포토코리아)",
+    "license": "공공누리 제1유형",
+    "fetchedAt": "2026-12-29"
   }
 }
