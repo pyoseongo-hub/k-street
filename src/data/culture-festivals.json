@@ -1,5 +1,5 @@
 {
-  "받은날": "2026-12-27",
+  "받은날": "2026-12-29",
   "기간": {
     "부터": "2026-01-01",
     "까지": "2028-01-01"
@@ -5611,6 +5611,18 @@
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=409280"
     },
     {
+      "seq": "415038",
+      "title": "2026년 크리스마스 리스 포토존 & 초콜릿 뽑기 행사",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "place": "반기문 평화기념관 평화홀",
+      "area": "충북",
+      "sigungu": "음성군",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/rdf/26/12/rdf_2026122421245352760.jpg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=415038"
+    },
+    {
       "seq": "410450",
       "title": "「하남 불교문화유산의 가치와 활용 학술세미나」",
       "start": "2026-12-02",
@@ -5861,6 +5873,18 @@
       "realm": "행사/축제",
       "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/fc399fbcd53145a59b4274df6b043477.jpg",
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=413757"
+    },
+    {
+      "seq": "415055",
+      "title": "《피벗 제주: 사진으로 살아가기》 연계 프로그램 김린성 작가와 함께하는 ‘궤짝 카메라 퍼포먼스’",
+      "start": "2026-12-17",
+      "end": "2027-01-09",
+      "place": "산지천갤러리",
+      "area": "제주",
+      "sigungu": "제주시",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/964fc51c9d904022a0d6a7fb74db8922.jpeg",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=415055"
     },
     {
       "seq": "414145",

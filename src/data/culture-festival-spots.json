@@ -5264,6 +5264,19 @@
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=409280"
   },
   {
+    "id": "cf_415038",
+    "city": "chungbuk",
+    "gu": "음성군",
+    "category": "festival",
+    "name": "2026년 크리스마스 리스 포토존 & 초콜릿 뽑기 행사",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 12,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=415038"
+  },
+  {
     "id": "cf_409451",
     "city": "seoul",
     "gu": "성북구",
@@ -5379,6 +5392,19 @@
     "endMonth": 12,
     "monthSource": "한국문화정보원 문화정보 창구",
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=413757"
+  },
+  {
+    "id": "cf_415055",
+    "city": "jeju",
+    "gu": "제주시",
+    "category": "festival",
+    "name": "《피벗 제주: 사진으로 살아가기》 연계 프로그램 김린성 작가와 함께하는 ‘궤짝 카메라 퍼포먼스’",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 1,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=415055"
   },
   {
     "id": "cf_414145",
