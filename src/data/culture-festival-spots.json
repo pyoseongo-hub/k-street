@@ -5381,6 +5381,19 @@
     "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=409841"
   },
   {
+    "id": "cf_415404",
+    "city": "busan",
+    "gu": "금정구",
+    "category": "festival",
+    "name": "[부산] 2027 MERGE? 개인전 지원 작가 공모",
+    "confirmed": true,
+    "nameOnly": true,
+    "startMonth": 12,
+    "endMonth": 2,
+    "monthSource": "한국문화정보원 문화정보 창구",
+    "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=415404"
+  },
+  {
     "id": "cf_413757",
     "city": "seoul",
     "gu": "용산구",

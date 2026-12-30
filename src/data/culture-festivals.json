@@ -1,5 +1,5 @@
 {
-  "받은날": "2026-12-29",
+  "받은날": "2026-12-30",
   "기간": {
     "부터": "2026-01-01",
     "까지": "2028-01-01"
@@ -5837,6 +5837,18 @@
       "realm": "행사/축제",
       "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/6768929acf19480abf6c20e8f73601aa.jpg",
       "page": "https://www.culture.go.kr/wday/detailView.do?seq=413175"
+    },
+    {
+      "seq": "415404",
+      "title": "[부산] 2027 MERGE? 개인전 지원 작가 공모",
+      "start": "2026-12-13",
+      "end": "2027-02-05",
+      "place": "복합문화예술공간 MERGE?",
+      "area": "부산",
+      "sigungu": "금정구",
+      "realm": "행사/축제",
+      "thumb": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/0bf8aa2a477846959888ae25b9005b54.png",
+      "page": "https://www.culture.go.kr/wday/detailView.do?seq=415404"
     },
     {
       "seq": "410236",
