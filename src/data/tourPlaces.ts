@@ -126,6 +126,7 @@ function toPlace(category: Category, p: RawPlace): Place {
     gu: p.gu ?? "",
     category,
     name: displayName(p.name),
+    ...(category === "festival" && idOf(p) === "tour_3073454" ? { note: "광화문 문루 미디어파사드는 2026년 12월 11일~2027년 1월 3일 18:00~23:00에 상영하며 광장 전체 축제는 1월 10일까지 이어집니다. 12월 31일 광화문광장 북측 야외무대에서 22:00~1월 1일 00:30 신년 카운트다운이 열립니다." } : {}),
     addr: p.addr,
     // 관광공사가 등록해 둔 공식 홈페이지. 없으면 이름을 눌렀을 때 네이버 검색으로 간다.
     // 블로그·SNS는 여기서 걸린다(isOfficialSite 주석 참고).

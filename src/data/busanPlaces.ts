@@ -41,4 +41,18 @@ export const BUSAN_PLACES: Place[] = (raw as Place[]).map((p) => p.id === "34348
   monthSource: "동래구 공식 안내 · 한국관광공사 축제 3434800 (2026.12.18–2027.2.10)",
   note: "제4회 온천천 빛 축제는 2026년 12월 18일~2027년 2월 10일 매일 17:00~23:00 무료 관람. 동래역 4번 출구에서 수안초등학교까지 이어집니다. 푸드트럭(14:00~22:00)과 체험 행사는 12월 31일까지만 운영합니다.",
   officialUrl: "https://www.dongnae.go.kr/index.dongnae?menuCd=DOM_000000403007000000",
+} : p.id === "3576410" ? {
+  ...p,
+  startMonth: 12,
+  endMonth: 1,
+  monthSource: "비짓부산 공식 행사 안내 (2026.12.4–2027.1.31)",
+  note: "2026년 12월 4일~2027년 1월 31일, 17:30~22:30. 부산 중구 광복로·광복중앙로의 대형 크리스마스트리, 거리 조명과 빛 조형물을 감상하는 겨울 축제입니다.",
+  officialUrl: "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6505&menuCd=DOM_000000204019000000",
+} : p.id === "2048902" ? {
+  ...p,
+  startMonth: 11,
+  endMonth: 1,
+  monthSource: "비짓부산 공식 행사 안내 (2026.11.28–2027.1.10)",
+  note: "제13회 해운대 빛축제는 2026년 11월 28일~2027년 1월 10일, 18:00~23:00 점등합니다. 해운대해수욕장과 해운대스퀘어(구남로)에서 바다를 주제로 한 빛 조형물과 미디어아트를 만날 수 있습니다.",
+  officialUrl: "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6503&menuCd=DOM_000000204019000000",
 } : p);
