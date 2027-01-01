@@ -40,6 +40,8 @@ export interface GuFestivalDate {
   start: string;
   /** YYYY-MM-DD. 하루짜리면 없다 */
   end?: string;
+  /** Discrete event days, not a continuous run (only when verified). */
+  occurrences?: string[];
   /** 문화포털에 올라온 제목 그대로 — 「[서울시청] 2026 서울라이트 …」 */
   title: string;
   /** 그해 열리는 구. 우리 자료와 다를 수 있고, 다르면 **이쪽이 맞다** */
@@ -224,6 +226,7 @@ export function formatRange(d: GuFestivalDate, locale: string): string {
       new Date(y, m - 1, day),
     );
   };
+  if (d.occurrences?.length) return d.occurrences.map(fmt).join(" · ");
   const from = fmt(d.start);
   if (!d.end || d.end === d.start) return from;
   // 끝나는 날이 같은 달이면 「10월 2일 ~ 11일」처럼 달을 한 번만 적는다.

@@ -59,6 +59,28 @@
     "    근거 주소를 함께 적어 손님이 직접 확인할 수 있게 한다."
   ],
   "곳": {
+    "cf_414484": {
+      "start": "2027-01-16",
+      "end": "2027-01-24",
+      "occurrences": [
+        "2027-01-16",
+        "2027-01-24"
+      ],
+      "title": "2027 국립경찰박물관 겨울방학 문화행사 '마술쇼와 드로잉 서커스쇼'",
+      "gu": "종로구",
+      "place": "국립경찰박물관 4층 폴리스홀",
+      "time": "14:00 KST",
+      "org": "국립경찰박물관",
+      "page": "https://www.policemuseum.go.kr/pm_promotion_new/notice_view.asp?board_type=N&idx=3731",
+      "source": "국립경찰박물관 공식 공지(3731)",
+      "근거": [
+        "https://www.policemuseum.go.kr/pm_promotion_new/notice_view.asp?board_type=N&idx=3731",
+        "https://www.policemuseum.go.kr/pm_images/upload/2027magicdrawing2.png"
+      ],
+      "메모": "2027년 1월 16일 마술쇼, 1월 24일 드로잉 서커스쇼가 각각 14:00에 열립니다. 13:40까지 국립경찰박물관 4층 폴리스홀에 도착하세요. 매일 공연하거나 현장 접수하는 행사가 아닙니다. 1월 12일까지 공식 포스터의 공연별 QR코드로 신청하고, 추첨 결과는 1월 14일 17:00 이후 확인하세요.",
+      "fetchedAt": "2027-01-01",
+      "고정": true
+    },
     "tour_3439947": {
       "start": "2026-12-03",
       "end": "2026-12-27",

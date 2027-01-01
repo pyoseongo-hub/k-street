@@ -276,6 +276,7 @@ export default function MonthlyFestivalPanel({
       .map((f) => ({ f, d: guFestivalDate(f.id) }))
       .filter((x): x is { f: typeof x.f; d: NonNullable<typeof x.d> } => {
         if (!x.d || !overlaps(window_, x.d.start, x.d.end)) return false;
+        if (x.d.occurrences?.length && !x.d.occurrences.some((day) => overlaps(window_, day, day))) return false;
         // 📅 「매주 일요일」처럼 요일이 적힌 행사는 그 요일이 기간에 없으면 뺀다(whenWindow.ts 참고).
         const only = onlyOnWeekdays(x.d.time) ?? onlyOnWeekdays(x.f.dateLabel);
         return !only || only.some((w) => days.has(w));

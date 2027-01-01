@@ -886,8 +886,13 @@ export const FESTIVALS_NIGHT_MARKET: Place[] = [
 ];
 
 // Keep the disputed event's detail URL, not a recommendation.
-export const isArchivedFestival = (id: string) => id === "fs_564";
-export const ARCHIVED_FESTIVALS = FESTIVALS_FROM_FUNSEOUL.filter((p) => isArchivedFestival(p.id));
+// Exact ended editions remain as archive detail URLs, not active recommendations.
+const ENDED_EDITION_ARCHIVES: Record<string, Place> = {
+  "tour_3439947": {"id":"tour_3439947","gu":"강남구","name":"강남 미디어 윈터페스타","addr":"삼성역 5번 출구·코엑스 일대","officialUrl":"https://www.gangnam.go.kr/board/B_000031/1075661/view.do?mid=ID01_0313","note":"2026년 강남아이즈 미디어 윈터페스타는 12월 3일~27일 12:00~22:00에 열렸으며 종료됐습니다. 이 페이지는 지난 회차 기록입니다.","startMonth":12,"endMonth":12,"category":"festival","city":"seoul","confirmed":true,"monthSource":"주최 기관 공식 지난 회차 기록"},
+  "cf_364875": {"id":"cf_364875","gu":"종로구","name":"2026 국립경찰박물관 겨울방학 문화행사 '온 가족이 함께하는 드로잉 서커스쇼'","addr":"경찰박물관 4층 폴리스홀","officialUrl":"https://www.policemuseum.go.kr/pm_images/upload/2025drawingcircus3.png","note":"2026년 1월 31일 국립경찰박물관 드로잉 서커스쇼는 종료된 지난 회차입니다. 2027년 행사가 아닙니다.","startMonth":1,"endMonth":1,"category":"festival","city":"seoul","confirmed":true,"monthSource":"주최 기관 공식 지난 회차 기록"},
+  "cf_357252": {"id":"cf_357252","gu":"종로구","name":"제22회 서울 아시테지 겨울축제","addr":"대학로극장 쿼드, 종로 아이들극장, NC문화재단, 한예극장","officialUrl":"https://assitejkorea.org/business_festival_winter_info.html","note":"제22회 서울 아시테지 겨울축제는 2025년 12월 26일~2026년 1월 4일 열렸으며 종료됐습니다. 2027년 겨울 일정으로 확인된 행사가 아닙니다.","startMonth":12,"endMonth":1,"category":"festival","city":"seoul","confirmed":true,"monthSource":"주최 기관 공식 지난 회차 기록"},
+};
+export const isArchivedFestival = (id: string) => id === "fs_564" || Object.prototype.hasOwnProperty.call(ENDED_EDITION_ARCHIVES, id);
 
 const ALL_PLACES_RAW: Place[] = [
   ...FESTIVALS,
@@ -926,7 +931,7 @@ const ALL_PLACES_RAW: Place[] = [
   ...CITY_PLACES_2026_10_05,
   // 🎪 전국 축제 357곳 (한국문화정보원). 🚨 **여기에 안 넣으면 한 곳도 안 보인다** —
   //    2026-10-05에 자료 파일만 만들고 빠뜨려 「화면 0곳」이 났던 것과 같은 자리다.
-  ...CULTURE_FESTIVAL_PLACES,
+  ...CULTURE_FESTIVAL_PLACES.map((p) => p.id === "cf_414484" ? { ...p, note: "2027년 1월 16일 마술쇼, 1월 24일 드로잉 서커스쇼가 각각 14:00에 열립니다. 13:40까지 국립경찰박물관 4층 폴리스홀에 도착하세요. 매일 공연하거나 현장 접수하는 행사가 아닙니다. 1월 12일까지 공식 포스터의 공연별 QR코드로 신청하고, 추첨 결과는 1월 14일 17:00 이후 확인하세요.", officialUrl: "https://www.policemuseum.go.kr/pm_promotion_new/notice_view.asp?board_type=N&idx=3731" } : p),
   // 🛣️ 서울시 「관광거리」 128곳 (2026-10-03). 피맛골 · 명동거리 · 삼청동문화거리 ·
   //    논현동포차골목 · 먹자골목 여섯 군데 — 2026-09-14에 받아 두고 **앱에 넣는
   //    단계를 안 해서** 134곳 중 128곳이 잠들어 있었다.
@@ -1201,6 +1206,12 @@ function withTextOnlyPlaces(list: Place[]): Place[] {
 /** 🙈 사람이 「관광 앱에 안 맞다」고 정한 곳 — place-hide-list.json (이유가 거기 적혀 있다). */
 const HIDE = (hiddenPlaces as { 곳?: Record<string, string> })["곳"] ?? {};
 export const ALL_PLACES: Place[] = withTextOnlyPlaces(ALL_PLACES_PREP.filter((p) => !HIDE[p.id] && !isArchivedFestival(p.id))).map(withOverview);
+export const ARCHIVED_FESTIVALS: Place[] = [
+  ...FESTIVALS_FROM_FUNSEOUL.filter((p) => p.id === "fs_564"),
+  ...Object.values(ENDED_EDITION_ARCHIVES).map((archive) => ({
+    ...ALL_PLACES_PREP.find((p) => p.id === archive.id), ...archive,
+  })),
+];
 const SHOWN_IDS = new Set(ALL_PLACES.map((p) => p.id));
 
 /** 사진이 없어 가려진 곳 — 2026-10-26 부터는 이름이 겹쳐 빠진 쌍둥이만 남는다. */

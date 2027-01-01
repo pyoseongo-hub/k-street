@@ -176,6 +176,7 @@ function upcomingEventDates(p: Place): { startDate: string; endDate?: string } |
   //    🚫 관광공사 쪽(아래)은 이렇게 하지 않는다. 그쪽은 end 를 **늘 함께 주므로**
   //       비어 있다면 자료가 깨진 것이고, 그때 시작일로 메우면 **없는 사실을 지어내는**
   //       꼴이 된다. (실제로 126건 전부 end 가 있다 — 2026-10-09 확인.)
+  if (sure?.occurrences?.length) return undefined; // separate sessions, not a continuous scheduled event
   if (sure) return { startDate: sure.start, endDate: sure.end ?? sure.start };
   if (!p.id.startsWith("tour_")) return undefined;
   const rec = FESTIVAL_DATES[p.id.slice("tour_".length)];
@@ -681,7 +682,8 @@ function pageFor(p: Place, sameGu: Place[], lang: Language = "en"): string {
   const reviewed = lang === "en" ? REVIEWED_EVENT_EN[p.id] : undefined;
   const title = reviewed?.title ?? translateText(p.name, lang);
   const archived = isArchivedFestival(p.id);
-  const note = archived ? (COUNTDOWN_WARNING[lang] ?? COUNTDOWN_WARNING.en ?? "") : reviewed?.note ?? (p.note ? translateText(p.note, lang) : "");
+  const disputed = p.id === "fs_564";
+  const note = disputed ? (COUNTDOWN_WARNING[lang] ?? COUNTDOWN_WARNING.en ?? "") : reviewed?.note ?? (p.note ? translateText(p.note, lang) : "");
   // 갈래 이름 — 영어는 곳 페이지에 어울리는 단수형(「Traditional market」)을 쓰고,
   // 나머지 언어는 앱이 이미 가진 딱지를 그대로 쓴다(시장·축제·박물관…).
   const kind =
@@ -727,7 +729,7 @@ function pageFor(p: Place, sameGu: Place[], lang: Language = "en"): string {
   const desc =
     reviewed?.meta ?? (raw.length <= 160 ? raw : raw.slice(0, 160).replace(/\s+\S*$/, "") + "…");
 
-  const when = whenLabel(p, lang);
+  const when = archived && !disputed ? "" : whenLabel(p, lang);
 
   // 🔗 같은 구의 다른 곳으로 이어 준다. 크롤러는 링크를 타고 다니므로,
   //    페이지들이 서로 이어져 있어야 **다 발견된다.** 섬처럼 떨어져 있으면
@@ -912,7 +914,7 @@ ${
     : ""
 }
 
-${archived ? `<aside class="note" aria-label="${lang === "ko" ? "개최 미확인" : "Event not confirmed"}"><strong>⚠ ${esc(note)}</strong><br><a href="${esc(COUNTDOWN_COUNCIL)}" rel="noopener">${lang === "ko" ? "마포구의회 회의록" : "Mapo District Council minutes"}</a></aside>` : note ? `<p class="note">${esc(note)}</p>` : ""}
+${disputed ? `<aside class="note" aria-label="${lang === "ko" ? "개최 미확인" : "Event not confirmed"}"><strong>⚠ ${esc(note)}</strong><br><a href="${esc(COUNTDOWN_COUNCIL)}" rel="noopener">${lang === "ko" ? "마포구의회 회의록" : "Mapo District Council minutes"}</a></aside>` : note ? `<p class="note">${esc(note)}</p>` : ""}
 
 ${reviewed ? `<p class="note">Source: <a href="${esc(reviewed.source)}" rel="nofollow noopener">Official program announcement</a></p>` : ""}
 <dl>
@@ -967,7 +969,7 @@ ${
   // 🗓️ 이름에 지난 연도가 박힌 행사 — **아는 것만 말한다.**
   //    「2025년에 열렸다」는 아는 사실이고, 「2026년에도 열린다」는 모르는 일이다.
   //    지우지도 않고 올해 것처럼 보여 주지도 않는다.
-  pastYear
+  pastYear && !archived
     ? `<dt>${esc(S.when)}</dt><dd><strong>${esc(S.pastEdition(pastYear))}</strong></dd>`
     : ""
 }
