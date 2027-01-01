@@ -1297,7 +1297,7 @@ export const ALL_FESTIVALS: Place[] = (() => {
   //       그래서 화면 쪽에 **「날짜가 아직 안 적힌 축제」 자리**를 따로 뒀다.
   //       지어내서 아무 달에나 넣지 않는다.
   const 서울밖축제 = ALL_PLACES_RAW.filter(
-    (p) => p.category === "festival" && (p.city ?? "seoul") !== "seoul",
+    (p) => p.category === "festival" && ((p.city ?? "seoul") !== "seoul" || p.id === "cf_414484"),
   );
   const 이미있음 = new Set([...merged, ...tourFestivals].map((p) => p.id));
   return [
