@@ -4,7 +4,7 @@
   "이번 달 축제 중 날짜가 확정 안 된 곳을 관광공사·서울시 문화포털·공식 누리집에 물어본 결과다.",
   "🚨 여기 적힌 날짜를 그대로 앱에 넣지 않는다 — 이름 맞추기가 느슨해 남의 축제가 걸릴 수 있다. 사람이 보고 정한다."
  ],
- "checkedAt": "2026-12-31T23:24:11.325Z",
+ "checkedAt": "2027-01-01T23:23:41.029Z",
  "month": 1,
  "items": [
   {
@@ -20,134 +20,6 @@
    "official": {
     "url": "",
     "state": "없음"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "cf_350954",
-   "name": "2025 서면 빛 축제",
-   "city": "busan",
-   "gu": "부산진구",
-   "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=350954",
-   "freshness": 3,
-   "found": false,
-   "tour": [],
-   "portal": "서울 아님",
-   "official": {
-    "url": "https://www.culture.go.kr/wday/detailView.do?seq=350954",
-    "state": "이름 없는 페이지"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "cf_359654",
-   "name": "2025 영종하늘도시 <밤하늘 빛담길 산책>",
-   "city": "incheon",
-   "gu": "영종구",
-   "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=359654",
-   "freshness": 3,
-   "found": false,
-   "tour": [],
-   "portal": "서울 아님",
-   "official": {
-    "url": "https://www.culture.go.kr/wday/detailView.do?seq=359654",
-    "state": "이름 없는 페이지"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "cf_359656",
-   "name": "2025 크리스마스 트리축제 점등행사",
-   "city": "incheon",
-   "gu": "제물포구",
-   "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=359656",
-   "freshness": 3,
-   "found": false,
-   "tour": [],
-   "portal": "서울 아님",
-   "official": {
-    "url": "https://www.culture.go.kr/wday/detailView.do?seq=359656",
-    "state": "이름 없는 페이지"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "cf_359657",
-   "name": "2025 크리스마스 트리축제 점등행사(영종)",
-   "city": "incheon",
-   "gu": "영종구",
-   "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=359657",
-   "freshness": 3,
-   "found": false,
-   "tour": [],
-   "portal": "서울 아님",
-   "official": {
-    "url": "https://www.culture.go.kr/wday/detailView.do?seq=359657",
-    "state": "이름 없는 페이지"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "cf_364755",
-   "name": "2025 함평 겨울빛축제",
-   "city": "jeonnam",
-   "gu": "함평군",
-   "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=364755",
-   "freshness": 3,
-   "found": false,
-   "tour": [],
-   "portal": "서울 아님",
-   "official": {
-    "url": "https://www.culture.go.kr/wday/detailView.do?seq=364755",
-    "state": "이름 없는 페이지"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "cf_361807",
-   "name": "강릉 하슬라아트월드 연말연시 특별 행사 [Winter Greeting:기억을 기록하며]",
-   "city": "gangwon",
-   "gu": "강릉시",
-   "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=361807",
-   "freshness": 1,
-   "found": false,
-   "tour": [],
-   "portal": "서울 아님",
-   "official": {
-    "url": "https://www.culture.go.kr/wday/detailView.do?seq=361807",
-    "state": "이름 없는 페이지"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "cf_359173",
-   "name": "제13회 거창크리스마스 트리문화축제",
-   "city": "gyeongnam",
-   "gu": "거창군",
-   "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=359173",
-   "freshness": 1,
-   "found": false,
-   "tour": [],
-   "portal": "서울 아님",
-   "official": {
-    "url": "https://www.culture.go.kr/wday/detailView.do?seq=359173",
-    "state": "이름 없는 페이지"
-   },
-   "naver": "못 물어봄(열쇠 없음)"
-  },
-  {
-   "id": "cf_363860",
-   "name": "2026 인천수봉문화회관 기획공연 & 기획전시 공모",
-   "city": "incheon",
-   "gu": "미추홀구",
-   "officialUrl": "https://www.culture.go.kr/wday/detailView.do?seq=363860",
-   "freshness": 1,
-   "found": false,
-   "tour": [],
-   "portal": "서울 아님",
-   "official": {
-    "url": "https://www.culture.go.kr/wday/detailView.do?seq=363860",
-    "state": "이름 없는 페이지"
    },
    "naver": "못 물어봄(열쇠 없음)"
   }
